@@ -1,34 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="102" height="34" viewBox="0 0 102 34" role="img" aria-label="Jump to Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34" role="img" aria-label="Jump to Stack">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A0E16"/><stop offset="100%" stop-color="#05070C"/></linearGradient>
-    <clipPath id="cl"><rect width="102" height="34" rx="17"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D101B"/><stop offset="100%" stop-color="#06070E"/></linearGradient>
+    <clipPath id="cl"><rect width="104" height="34" rx="17"/></clipPath>
     
-    <linearGradient id="cg_nv4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="101" y2="33">
-      <stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
+    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+    <linearGradient id="bbGrad_nv4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="103" y2="33">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
       
-      .cg_nv4 {
-        stroke-dasharray: 42.6 194.0;
+      .bb_nv4 {
+        stroke-dasharray: 52.9 187.6;
         stroke-dashoffset: 0;
-        animation: cgOrb_nv4 15.2s linear -6.00s infinite;
+        animation: bbOrbit_nv4 7.4s linear -3.20s infinite;
       }
-      @keyframes cgOrb_nv4 {
+      @keyframes bbOrbit_nv4 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -236.5; }
+        to { stroke-dashoffset: -240.5; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="102" height="34" fill="url(#bg)"/>
-    <circle cx="17" cy="17" r="2.4" fill="#9DC0DF" opacity="0.9"/>
-    <text x="57.0" y="20.8" text-anchor="middle" fill="#DCE5F0" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.5">Stack</text>
+    <rect width="104" height="34" fill="url(#bg)"/>
+    <circle cx="18" cy="17" r="3" fill="#22D3EE" filter="url(#glowSoft)"/>
+    <text x="59.0" y="21" text-anchor="middle" fill="#E2E8F0" class="sans" font-size="11.5" font-weight="600" letter-spacing="0.3">Stack</text>
     
-    <path d="M17.00,1.00 H85.00 A16.00,16.00 0 0 1 101.00,17.00 V17.00 A16.00,16.00 0 0 1 85.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
-    <path class="cg_nv4" d="M17.00,1.00 H85.00 A16.00,16.00 0 0 1 101.00,17.00 V17.00 A16.00,16.00 0 0 1 85.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#cg_nv4)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
+    <path d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
+    <path class="bb_nv4" d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#bbGrad_nv4)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
   </g>
 </svg>

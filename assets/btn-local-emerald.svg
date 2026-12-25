@@ -1,42 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="38" viewBox="0 0 160 38" role="img" aria-label="Local OS Engine">
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="38" viewBox="0 0 158 38" role="img" aria-label="Local OS Engine">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B1019"/><stop offset="100%" stop-color="#05070C"/></linearGradient>
-    <clipPath id="cl"><rect width="160" height="38" rx="19"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E111E"/><stop offset="100%" stop-color="#05060C"/></linearGradient>
+    <clipPath id="cl"><rect width="158" height="38" rx="19"/></clipPath>
     
-    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="cg_bt5" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="159" y2="37">
-      <stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
+    <linearGradient id="bbGrad_bt5" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="157" y2="37">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .br { animation: b 4.2s ease-in-out infinite; }
-      @keyframes b { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .pg { transform-box: fill-box; transform-origin: center; animation: p 2.2s ease-out infinite; }
+      @keyframes p { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.6); opacity: 0; } }
       
-      .cg_bt5 {
-        stroke-dasharray: 71.4 285.7;
+      .bb_bt5 {
+        stroke-dasharray: 88.3 264.8;
         stroke-dashoffset: 0;
-        animation: cgOrb_bt5 11.0s linear -7.00s infinite;
+        animation: bbOrbit_bt5 5.2s linear -4.50s infinite;
       }
-      @keyframes cgOrb_bt5 {
+      @keyframes bbOrbit_bt5 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -357.1; }
+        to { stroke-dashoffset: -353.1; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="160" height="38" fill="url(#bg)"/>
-    <path d="M22,13.0 L27.5,15.5 V20.0 C27.5,23.5 25,25.5 22,26.8 C19,25.5 16.5,23.5 16.5,20.0 V15.5 Z" fill="#9DC0DF" fill-opacity="0.22" stroke="#DCE9F5" stroke-width="1.1"/>
-    <text x="36" y="23.0" fill="#EEF2F7" class="sans" font-size="12" font-weight="600" letter-spacing="0.3">Local OS Engine</text>
-    <text x="144" y="23.0" text-anchor="end" fill="#9DC0DF" class="sans" font-size="12">↗</text>
+    <rect width="158" height="38" fill="url(#bg)"/>
+    <rect width="158" height="38" fill="#10B981" fill-opacity="0.09"/>
+    <path d="M22,12.5 L27.5,15.0 V20.0 C27.5,23.5 25,25.8 22,27.0 C19,25.8 16.5,23.5 16.5,20.0 V15.0 Z" fill="#10B981" fill-opacity="0.5" stroke="#A7F3D0" stroke-width="1.2"/>
+    <text x="36" y="23.2" fill="#F8FAFC" class="sans" font-size="12" font-weight="700" letter-spacing="0.2">Local OS Engine</text>
+    <text x="140" y="23.0" text-anchor="end" fill="#34D399" class="sans" font-size="12" font-weight="700">↗</text>
     
-    <path d="M19.00,1.00 H141.00 A18.00,18.00 0 0 1 159.00,19.00 V19.00 A18.00,18.00 0 0 1 141.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
-    <path class="cg_bt5" d="M19.00,1.00 H141.00 A18.00,18.00 0 0 1 159.00,19.00 V19.00 A18.00,18.00 0 0 1 141.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="url(#cg_bt5)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
+    <path d="M19.00,1.00 H139.00 A18.00,18.00 0 0 1 157.00,19.00 V19.00 A18.00,18.00 0 0 1 139.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
+    <path class="bb_bt5" d="M19.00,1.00 H139.00 A18.00,18.00 0 0 1 157.00,19.00 V19.00 A18.00,18.00 0 0 1 139.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="url(#bbGrad_bt5)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
   </g>
 </svg>

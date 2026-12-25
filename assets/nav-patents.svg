@@ -1,22 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="34" viewBox="0 0 150 34" role="img" aria-label="Jump to Patents &amp; IEEE">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A0E16"/><stop offset="100%" stop-color="#05070C"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D101B"/><stop offset="100%" stop-color="#06070E"/></linearGradient>
     <clipPath id="cl"><rect width="150" height="34" rx="17"/></clipPath>
     
-    <linearGradient id="cg_nv3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="149" y2="33">
-      <stop offset="0%" stop-color="#E8B872" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
+    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+    <linearGradient id="bbGrad_nv3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="149" y2="33">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
       
-      .cg_nv3 {
-        stroke-dasharray: 59.9 272.7;
+      .bb_nv3 {
+        stroke-dasharray: 73.2 259.4;
         stroke-dashoffset: 0;
-        animation: cgOrb_nv3 14.4s linear -4.50s infinite;
+        animation: bbOrbit_nv3 7.05s linear -2.40s infinite;
       }
-      @keyframes cgOrb_nv3 {
+      @keyframes bbOrbit_nv3 {
         from { stroke-dashoffset: 0; }
         to { stroke-dashoffset: -332.5; }
       }
@@ -25,10 +30,10 @@
   </defs>
   <g clip-path="url(#cl)">
     <rect width="150" height="34" fill="url(#bg)"/>
-    <circle cx="17" cy="17" r="2.4" fill="#E8B872" opacity="0.9"/>
-    <text x="81.0" y="20.8" text-anchor="middle" fill="#DCE5F0" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.5">Patents &amp; IEEE</text>
+    <circle cx="18" cy="17" r="3" fill="#F59E0B" filter="url(#glowSoft)"/>
+    <text x="82.0" y="21" text-anchor="middle" fill="#E2E8F0" class="sans" font-size="11.5" font-weight="600" letter-spacing="0.3">Patents &amp; IEEE</text>
     
-    <path d="M17.00,1.00 H133.00 A16.00,16.00 0 0 1 149.00,17.00 V17.00 A16.00,16.00 0 0 1 133.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
-    <path class="cg_nv3" d="M17.00,1.00 H133.00 A16.00,16.00 0 0 1 149.00,17.00 V17.00 A16.00,16.00 0 0 1 133.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#cg_nv3)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
+    <path d="M17.00,1.00 H133.00 A16.00,16.00 0 0 1 149.00,17.00 V17.00 A16.00,16.00 0 0 1 133.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
+    <path class="bb_nv3" d="M17.00,1.00 H133.00 A16.00,16.00 0 0 1 149.00,17.00 V17.00 A16.00,16.00 0 0 1 133.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#bbGrad_nv3)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
   </g>
 </svg>
