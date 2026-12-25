@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34" role="img" aria-label="Jump to About">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D101B"/><stop offset="100%" stop-color="#06070E"/></linearGradient>
+    <clipPath id="cl"><rect width="104" height="34" rx="17"/></clipPath>
+    
+    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+    <linearGradient id="bbGrad_nv0" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="103" y2="33">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      
+      .bb_nv0 {
+        stroke-dasharray: 52.9 187.6;
+        stroke-dashoffset: 0;
+        animation: bbOrbit_nv0 6.0s linear 0.00s infinite;
+      }
+      @keyframes bbOrbit_nv0 {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -240.5; }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#cl)">
+    <rect width="104" height="34" fill="url(#bg)"/>
+    <circle cx="18" cy="17" r="3" fill="#38BDF8" filter="url(#glowSoft)"/>
+    <text x="59.0" y="21" text-anchor="middle" fill="#E2E8F0" class="sans" font-size="11.5" font-weight="600" letter-spacing="0.3">About</text>
+    
+    <path d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
+    <path class="bb_nv0" d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#bbGrad_nv0)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+  </g>
+</svg>
