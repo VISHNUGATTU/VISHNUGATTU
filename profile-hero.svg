@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="500" viewBox="0 0 1400 500" role="img" aria-labelledby="title desc">
+  <title id="title">Vishnu Phani Gattu — AI and systems engineering</title>
+  <desc id="desc">A cinematic technical scene with a glowing computational core, orbital data paths, and project modules for BioSync AI, VisOra, and OMNI-CHECK.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090b18"/>
+      <stop offset=".52" stop-color="#111327"/>
+      <stop offset="1" stop-color="#071b24"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".58" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <linearGradient id="violetCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset=".52" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="amberPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <radialGradient id="coreFill">
+      <stop offset="0" stop-color="#a5f3fc" stop-opacity=".33"/>
+      <stop offset=".42" stop-color="#8b5cf6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#0b1020" stop-opacity=".02"/>
+    </radialGradient>
+    <radialGradient id="ambient">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2540" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#101827" stop-opacity=".88"/>
+    </linearGradient>
+    <pattern id="microGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8ba3c7" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#a5f3fc" fill-opacity=".22"/>
+    </pattern>
+    <filter id="blur16" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="blur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sceneClip"><rect width="1400" height="500" rx="24"/></clipPath>
+    <style>
+      .orbitA{transform-origin:1094px 246px;animation:spin 34s linear infinite}
+      .orbitB{transform-origin:1094px 246px;animation:spinBack 26s linear infinite}
+      .orbitC{transform-origin:1094px 246px;animation:spin 48s linear infinite}
+      .flow{stroke-dasharray:8 15;animation:flow 8s linear infinite}
+      .flowSlow{stroke-dasharray:3 13;animation:flow 13s linear infinite}
+      .float1{animation:float 7s ease-in-out infinite}
+      .float2{animation:float 8.5s ease-in-out -2s infinite}
+      .float3{animation:float 7.8s ease-in-out -4s infinite}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}
+      .twinkle{animation:twinkle 4s ease-in-out infinite}
+      .scan{animation:scan 7s ease-in-out infinite}
+      .corePulse{transform-box:fill-box;transform-origin:center;animation:corePulse 4s ease-in-out infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes spinBack{to{transform:rotate(-360deg)}}
+      @keyframes flow{to{stroke-dashoffset:-184}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      @keyframes pulse{0%,100%{opacity:.45;transform:scale(.88)}50%{opacity:1;transform:scale(1.13)}}
+      @keyframes twinkle{0%,100%{opacity:.2}50%{opacity:.9}}
+      @keyframes scan{0%,100%{transform:translateY(0);opacity:0}15%,75%{opacity:.72}90%{transform:translateY(150px);opacity:0}}
+      @keyframes corePulse{0%,100%{transform:scale(.96);opacity:.72}50%{transform:scale(1.06);opacity:1}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <g clip-path="url(#sceneClip)">
+    <rect width="1400" height="500" fill="url(#bg)"/>
+    <rect width="1400" height="500" fill="url(#microGrid)"/>
+    <ellipse cx="1090" cy="240" rx="390" ry="310" fill="url(#ambient)"/>
+    <ellipse cx="130" cy="60" rx="360" ry="240" fill="#0ea5e9" opacity=".075" filter="url(#blur16)"/>
+    <path d="M0 392 C240 335 420 468 660 400 S1030 320 1400 382" fill="none" stroke="#67e8f9" stroke-opacity=".08" stroke-width="1.4"/>
+    <path d="M0 416 C230 360 440 492 690 422 S1110 350 1400 405" fill="none" stroke="#a78bfa" stroke-opacity=".1" stroke-width="1.2"/>
+
+    <!-- Sparse starfield -->
+    <g fill="#dbeafe">
+      <circle class="twinkle" cx="64" cy="80" r="1.5"/><circle class="twinkle" cx="320" cy="48" r="1.2"/>
+      <circle class="twinkle" cx="566" cy="94" r="1.4"/><circle class="twinkle" cx="730" cy="48" r="1.2"/>
+      <circle class="twinkle" cx="1325" cy="60" r="1.6"/><circle class="twinkle" cx="1370" cy="260" r="1.2"/>
+      <circle class="twinkle" cx="755" cy="420" r="1.3"/><circle class="twinkle" cx="70" cy="350" r="1.1"/>
+      <circle cx="470" cy="340" r="1" opacity=".4"/><circle cx="780" cy="180" r="1" opacity=".45"/>
+      <circle cx="1260" cy="445" r="1" opacity=".55"/><circle cx="118" cy="250" r="1" opacity=".4"/>
+    </g>
+
+    <!-- Perspective data plane -->
+    <g opacity=".22" stroke="#55718f" stroke-width="1" fill="none">
+      <path d="M710 500L1050 310L1400 500M810 500L1080 310L1400 458M930 500L1100 310L1400 420M1080 500L1120 310L1400 390"/>
+      <path d="M690 442H1400M760 405H1400M840 372H1400M930 344H1400"/>
+    </g>
+
+    <!-- Left identity panel -->
+    <g>
+      <rect x="72" y="72" width="4" height="22" rx="2" fill="url(#amberPink)"/>
+      <text x="92" y="88" fill="#a5f3fc" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">SYSTEMS ENGINEER  /  HYDERABAD, INDIA</text>
+      <text x="72" y="190" fill="url(#titleGrad)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2.4">VISHNU PHANI</text>
+      <text x="72" y="258" fill="url(#titleGrad)" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="800" letter-spacing="-2.8">GATTU<tspan fill="#67e8f9">.</tspan></text>
+      <text x="76" y="302" fill="#c4b5fd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.2">AI / ML SYSTEMS  •  COMPUTER VISION</text>
+      <text x="76" y="331" fill="#9caec6" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.1">FULL-STACK ENGINEERING  /  APPLIED RESEARCH</text>
+      <path d="M76 363H615" stroke="#64748b" stroke-opacity=".45"/>
+      <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.25">
+        <rect x="76" y="385" width="174" height="34" rx="8" fill="#151c31" stroke="#8b5cf6" stroke-opacity=".62"/>
+        <circle cx="91" cy="402" r="3.5" fill="#a78bfa" filter="url(#glow)"/><text x="103" y="406" fill="#e9d5ff">PATENT RESEARCH</text>
+        <rect x="261" y="385" width="140" height="34" rx="8" fill="#151c31" stroke="#22d3ee" stroke-opacity=".55"/>
+        <circle cx="276" cy="402" r="3.5" fill="#67e8f9" filter="url(#glow)"/><text x="288" y="406" fill="#cffafe">IEEE AUTHOR</text>
+        <rect x="412" y="385" width="205" height="34" rx="8" fill="#151c31" stroke="#f59e0b" stroke-opacity=".5"/>
+        <circle cx="427" cy="402" r="3.5" fill="#fbbf24" filter="url(#glow)"/><text x="439" y="406" fill="#fef3c7">RESEARCH → SHIP</text>
+      </g>
+      <text x="76" y="458" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">BUILDING INTELLIGENT SYSTEMS FROM FIRST PRINCIPLES</text>
+    </g>
+
+    <!-- Animated signal paths connecting work to the core -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M770 145 C850 145 900 196 1005 220" stroke="#a78bfa" stroke-opacity=".42" stroke-width="1.8"/>
+      <path d="M1240 154 C1200 170 1180 194 1172 218" stroke="#67e8f9" stroke-opacity=".38" stroke-width="1.8"/>
+      <path d="M875 360 C950 330 985 300 1030 282" stroke="#fbbf24" stroke-opacity=".35" stroke-width="1.8"/>
+      <path class="flow" d="M770 145 C850 145 900 196 1005 220" stroke="#c4b5fd" stroke-width="2.2"/>
+      <path class="flow" d="M1240 154 C1200 170 1180 194 1172 218" stroke="#a5f3fc" stroke-width="2.2"/>
+      <path class="flowSlow" d="M875 360 C950 330 985 300 1030 282" stroke="#fde68a" stroke-width="2"/>
+    </g>
+
+    <!-- Central computational core -->
+    <g>
+      <circle cx="1094" cy="246" r="148" fill="#22d3ee" opacity=".045" filter="url(#blur16)"/>
+      <circle cx="1094" cy="246" r="119" fill="url(#coreFill)" stroke="#8b5cf6" stroke-opacity=".24"/>
+      <g class="orbitC" fill="none" stroke-linecap="round">
+        <ellipse cx="1094" cy="246" rx="155" ry="60" stroke="#a78bfa" stroke-opacity=".34" stroke-width="1.2" transform="rotate(-27 1094 246)"/>
+        <ellipse cx="1094" cy="246" rx="158" ry="58" stroke="#67e8f9" stroke-opacity=".28" stroke-width="1.1" transform="rotate(52 1094 246)"/>
+      </g>
+      <g class="orbitA" fill="none" stroke-linecap="round">
+        <ellipse cx="1094" cy="246" rx="132" ry="82" stroke="url(#violetCyan)" stroke-opacity=".78" stroke-width="1.5" transform="rotate(-31 1094 246)" stroke-dasharray="74 18 8 18"/>
+        <circle cx="1225" cy="246" r="4.5" fill="#67e8f9" stroke="none" filter="url(#glow)"/>
+        <circle cx="963" cy="246" r="3.5" fill="#c4b5fd" stroke="none" filter="url(#glow)"/>
+      </g>
+      <g class="orbitB" fill="none" stroke-linecap="round">
+        <ellipse cx="1094" cy="246" rx="104" ry="143" stroke="#fbbf24" stroke-opacity=".45" stroke-width="1.1" transform="rotate(39 1094 246)" stroke-dasharray="3 10"/>
+        <circle cx="1094" cy="103" r="3.5" fill="#fbbf24" stroke="none" filter="url(#glow)"/>
+      </g>
+      <circle class="corePulse" cx="1094" cy="246" r="69" fill="#15213a" fill-opacity=".88" stroke="url(#violetCyan)" stroke-width="1.6"/>
+      <circle cx="1094" cy="246" r="56" fill="none" stroke="#dbeafe" stroke-opacity=".16" stroke-width="1"/>
+      <circle cx="1094" cy="246" r="43" fill="none" stroke="#67e8f9" stroke-opacity=".24" stroke-dasharray="2 7"/>
+      <circle cx="1094" cy="246" r="31" fill="#0b1428" stroke="#a5f3fc" stroke-opacity=".42"/>
+      <path d="M1078 246L1088 256L1112 230" fill="none" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+      <text x="1094" y="292" text-anchor="middle" fill="#dbeafe" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2">INTELLIGENCE CORE</text>
+      <circle class="pulse" cx="1094" cy="246" r="5" fill="#fff" filter="url(#glow)"/>
+    </g>
+
+    <!-- Project module: BioSync AI -->
+    <g class="float1">
+      <rect x="782" y="72" width="218" height="94" rx="13" fill="url(#panel)" stroke="#a78bfa" stroke-opacity=".62"/>
+      <path d="M782 96H1000" stroke="#a78bfa" stroke-opacity=".32"/>
+      <rect x="796" y="85" width="23" height="23" rx="7" fill="#8b5cf6" fill-opacity=".22" stroke="#a78bfa" stroke-opacity=".7"/>
+      <g stroke="#c4b5fd" stroke-width="1.2" fill="none"><circle cx="807.5" cy="96.5" r="5"/><path d="M807 89V92M807 101V104M800 96H803M812 96H815"/></g>
+      <text x="829" y="100" fill="#e9d5ff" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">BIOSYNC AI</text>
+      <text x="797" y="130" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="10.5">CLINICAL DIGITAL TWINS</text>
+      <path d="M797 147H827L834 139L841 151L850 134L858 147H985" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linejoin="round" opacity=".9"/>
+      <circle cx="985" cy="147" r="2.4" fill="#c4b5fd" class="pulse"/>
+    </g>
+
+    <!-- Project module: VisOra -->
+    <g class="float2">
+      <rect x="1194" y="76" width="174" height="103" rx="13" fill="url(#panel)" stroke="#67e8f9" stroke-opacity=".58"/>
+      <path d="M1194 100H1368" stroke="#67e8f9" stroke-opacity=".28"/>
+      <rect x="1208" y="88" width="23" height="23" rx="7" fill="#06b6d4" fill-opacity=".2" stroke="#67e8f9" stroke-opacity=".65"/>
+      <g fill="none" stroke="#a5f3fc" stroke-width="1.1"><path d="M1211 99Q1219 90 1228 99Q1219 108 1211 99Z"/><circle cx="1219.5" cy="99" r="3"/></g>
+      <text x="1240" y="103" fill="#cffafe" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">VISORA</text>
+      <text x="1209" y="130" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="10.5">BIOMETRIC VISION</text>
+      <g transform="translate(1209 143)"><rect width="8" height="8" rx="2" fill="#67e8f9" opacity=".9"/><rect x="13" width="8" height="8" rx="2" fill="#67e8f9" opacity=".55"/><rect x="26" width="8" height="8" rx="2" fill="#67e8f9" opacity=".3"/><rect x="39" width="8" height="8" rx="2" fill="#67e8f9" opacity=".7"/><path d="M56 4H143" stroke="#67e8f9" stroke-opacity=".45" stroke-dasharray="3 5"/></g>
+    </g>
+
+    <!-- Project module: OMNI-CHECK -->
+    <g class="float3">
+      <rect x="847" y="342" width="229" height="91" rx="13" fill="url(#panel)" stroke="#fbbf24" stroke-opacity=".56"/>
+      <path d="M847 366H1076" stroke="#fbbf24" stroke-opacity=".28"/>
+      <rect x="861" y="354" width="23" height="23" rx="7" fill="#f59e0b" fill-opacity=".16" stroke="#fbbf24" stroke-opacity=".62"/>
+      <path d="M867 365L871 369L879 360" fill="none" stroke="#fde68a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="893" y="369" fill="#fef3c7" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">OMNI-CHECK</text>
+      <text x="862" y="395" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="10.5">AGENTIC COMPLIANCE SYSTEMS</text>
+      <g font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing=".7">
+        <rect x="862" y="405" width="56" height="16" rx="5" fill="#14532d" fill-opacity=".55"/><text x="890" y="416" text-anchor="middle" fill="#86efac">PASS</text>
+        <rect x="925" y="405" width="67" height="16" rx="5" fill="#713f12" fill-opacity=".55"/><text x="958" y="416" text-anchor="middle" fill="#fde68a">REVIEW</text>
+        <rect x="999" y="405" width="63" height="16" rx="5" fill="#4c1d2a" fill-opacity=".55"/><text x="1030" y="416" text-anchor="middle" fill="#fda4af">FLAG</text>
+      </g>
+    </g>
+
+    <!-- Moving scan beam and telemetry markers -->
+    <g class="scan"><path d="M730 62H1385" stroke="#67e8f9" stroke-opacity=".35" stroke-width="1.2"/><path d="M730 62H1385" stroke="#67e8f9" stroke-opacity=".1" stroke-width="12" filter="url(#blur6)"/></g>
+    <g filter="url(#glow)"><circle cx="1005" cy="220" r="3" fill="#c4b5fd"/><circle cx="1172" cy="218" r="3" fill="#67e8f9"/><circle cx="1030" cy="282" r="3" fill="#fcd34d"/></g>
+
+    <!-- Fine frame details -->
+    <path d="M28 28H190M28 28V88M1372 28H1210M1372 28V88M28 472H190M28 472V412M1372 472H1210M1372 472V412" stroke="#9fb5d2" stroke-opacity=".28" fill="none"/>
+    <text x="1326" y="476" text-anchor="end" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.8">VPG / 2026</text>
+  </g>
+</svg>
