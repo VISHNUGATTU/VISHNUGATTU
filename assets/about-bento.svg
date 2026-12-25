@@ -1,182 +1,180 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="abTitle abDesc">
-  <title id="abTitle">Engineering Identity and Core Specializations</title>
-  <desc id="abDesc">Frosted obsidian glass code prism paired with four sculpted animated domain specialization icons.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="abT abD">
+  <title id="abT">Engineering Identity and Core Specializations</title>
+  <desc id="abD">Forged carbon tactical Python terminal paired with four armored domain modules.</desc>
   <defs>
-    <linearGradient id="glassPane" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B0D19"/>
-      <stop offset="100%" stop-color="#04050B"/>
-    </linearGradient>
-    <radialGradient id="codeAura" cx="15%" cy="12%" r="70%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#04050B" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="pillarAura" cx="85%" cy="85%" r="72%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#10B981" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#04050B" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clL"><rect x="10" y="10" width="584" height="340" rx="20"/></clipPath>
-    <clipPath id="clR"><rect x="612" y="10" width="578" height="340" rx="20"/></clipPath>
+    
+    <pattern id="cAb" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#060709"/>
+      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
+      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="pane" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0C1017" stop-opacity="0.92"/><stop offset="100%" stop-color="#05070A" stop-opacity="0.96"/></linearGradient>
+    <clipPath id="clL"><path d="M26.00,10.00 H578.00 L594.00,26.00 V334.00 L578.00,350.00 H26.00 L10.00,334.00 V26.00 Z"/></clipPath>
+    <clipPath id="clR"><path d="M628.00,10.00 H1174.00 L1190.00,26.00 V334.00 L1174.00,350.00 H628.00 L612.00,334.00 V26.00 Z"/></clipPath>
     
     <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="bbGrad_abL" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="594" y2="350">
-      <stop offset="0%" stop-color="#38BDF8"/>
+    <linearGradient id="sbG_abL" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="594" y2="350">
+      <stop offset="0%" stop-color="#00D4FF"/>
       <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
     
-    <linearGradient id="bbGrad_abR" gradientUnits="userSpaceOnUse" x1="612" y1="10" x2="1190" y2="350">
-      <stop offset="0%" stop-color="#C084FC"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#10B981"/>
+    <linearGradient id="sbG_abR" gradientUnits="userSpaceOnUse" x1="612" y1="10" x2="1190" y2="350">
+      <stop offset="0%" stop-color="#FF6B00"/>
+      <stop offset="50%" stop-color="#FFB020"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace; }
-      .lineGlow { animation: lgScan 8s cubic-bezier(0.45,0.05,0.55,0.95) infinite; }
-      .curBlk { animation: cb 1.05s steps(2, start) infinite; }
-      .irisRot { animation: ir 11s linear infinite; }
-      .orbRot { animation: ir 7.5s linear infinite; }
-      .stackLev { animation: sl 3.2s ease-in-out infinite; }
-      @keyframes lgScan { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(236px); opacity: 0.85; } }
+      .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, Menlo, monospace; }
+      .scan { animation: sc 7.5s ease-in-out infinite; }
+      .cur  { animation: cb 1.05s steps(2, start) infinite; }
+      .rot  { animation: rt 10s linear infinite; }
+      .rotR { animation: rtR 8s linear infinite; }
+      .lev  { animation: lv 3s ease-in-out infinite; }
+      .ecg  { stroke-dasharray: 64; stroke-dashoffset: 64; animation: ed 2.4s linear infinite; }
+      @keyframes sc { 0%, 100% { transform: translateY(0); opacity: 0.35; } 50% { transform: translateY(234px); opacity: 0.85; } }
       @keyframes cb { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes ir { to { transform: rotate(360deg); } }
-      @keyframes sl { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+      @keyframes rt { to { transform: rotate(360deg); } }
+      @keyframes rtR { to { transform: rotate(-360deg); } }
+      @keyframes lv { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+      @keyframes ed { 0% { stroke-dashoffset: 64; } 70% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -64; } }
       
-      .bb_abL {
-        stroke-dasharray: 290.2 1523.5;
+      .sb_abL {
+        stroke-dasharray: 289.7 1520.8;
         stroke-dashoffset: 0;
-        animation: bbOrbit_abL 8.5s linear 0.00s infinite;
+        animation: sbRun_abL 7.6s linear 0.00s infinite;
       }
-      @keyframes bbOrbit_abL {
+      @keyframes sbRun_abL {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -1813.7; }
+        to { stroke-dashoffset: -1810.5; }
       }
       
-      .bb_abR {
-        stroke-dasharray: 288.3 1513.4;
+      .sb_abR {
+        stroke-dasharray: 287.8 1510.7;
         stroke-dashoffset: 0;
-        animation: bbOrbit_abR 9.2s linear -3.00s infinite;
+        animation: sbRun_abR 8.2s linear -3.00s infinite;
       }
-      @keyframes bbOrbit_abR {
+      @keyframes sbRun_abR {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -1801.7; }
+        to { stroke-dashoffset: -1798.5; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <!-- LEFT: Frosted Obsidian Glass Code Prism -->
+  <!-- LEFT: Tactical Command Terminal -->
   <g clip-path="url(#clL)">
-    <rect x="10" y="10" width="584" height="340" fill="url(#glassPane)"/>
-    <rect x="10" y="10" width="584" height="340" fill="url(#codeAura)"/>
-    <!-- Window Chrome -->
-    <rect x="10" y="10" width="584" height="40" fill="#FFFFFF" fill-opacity="0.03"/>
-    <line x1="10" y1="50" x2="594" y2="50" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <circle cx="34" cy="30" r="5" fill="#FB7185" fill-opacity="0.85"/>
-    <circle cx="52" cy="30" r="5" fill="#FBBF24" fill-opacity="0.85"/>
-    <circle cx="70" cy="30" r="5" fill="#34D399" fill-opacity="0.85"/>
-    <text x="94" y="34" fill="#94A3B8" class="mono" font-size="11">vishnu.architecture.py</text>
-    <text x="572" y="34" text-anchor="end" fill="#34D399" class="mono" font-size="9.5" font-weight="700">● COMPILING IDEAS</text>
+    <rect x="10" y="10" width="584" height="340" fill="url(#cAb)"/>
+    <rect x="10" y="10" width="584" height="340" fill="url(#pane)"/>
+    <rect x="10" y="10" width="584" height="38" fill="#131922"/>
+    <line x1="10" y1="48" x2="594" y2="48" stroke="#263140" stroke-width="1"/>
+    <rect x="28" y="24" width="10" height="10" fill="#EF4444"/>
+    <rect x="44" y="24" width="10" height="10" fill="#FFB020"/>
+    <rect x="60" y="24" width="10" height="10" fill="#00E676"/>
+    <text x="84" y="33" fill="#CBD5E1" class="mono" font-size="11" font-weight="700">VISHNU_GATTU.PY // SYSTEM_SPEC</text>
+    <text x="572" y="33" text-anchor="end" fill="#00E676" class="mono" font-size="9.5" font-weight="700">[ACTIVE]</text>
 
-    <!-- Ambient active line beam -->
-    <rect class="lineGlow" x="22" y="62" width="560" height="22" rx="6" fill="#38BDF8" fill-opacity="0.09"/>
+    <rect class="scan" x="20" y="60" width="564" height="22" fill="#00D4FF" fill-opacity="0.08"/>
 
+    <!-- Pure Masculine Syntax Palette: Titanium White, Cryo-Cyan, Tungsten-Gold, Tactical-Emerald -->
     <g class="mono" font-size="12.2">
       <g fill="#475569" text-anchor="end">
-        <text x="44" y="77">01</text><text x="44" y="99">02</text><text x="44" y="121">03</text>
-        <text x="44" y="143">04</text><text x="44" y="165">05</text><text x="44" y="187">06</text>
-        <text x="44" y="209">07</text><text x="44" y="231">08</text><text x="44" y="253">09</text>
-        <text x="44" y="275">10</text><text x="44" y="297">11</text><text x="44" y="319">12</text>
+        <text x="44" y="76">01</text><text x="44" y="98">02</text><text x="44" y="120">03</text>
+        <text x="44" y="142">04</text><text x="44" y="164">05</text><text x="44" y="186">06</text>
+        <text x="44" y="208">07</text><text x="44" y="230">08</text><text x="44" y="252">09</text>
+        <text x="44" y="274">10</text><text x="44" y="296">11</text><text x="44" y="318">12</text>
       </g>
-      <text x="60"  y="77"><tspan fill="#C084FC" font-weight="700">class</tspan> <tspan fill="#FFFFFF" font-weight="700">VishnuPhaniGattu</tspan><tspan fill="#64748B">:</tspan></text>
-      <text x="82"  y="99"><tspan fill="#CBD5E1">degree   </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#6EE7B7">"B.Tech CSE (Data Science) @ VNR VJIET"</tspan></text>
-      <text x="82"  y="121"><tspan fill="#CBD5E1">cgpa     </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#FDE047">9.33</tspan>  <tspan fill="#64748B"># Hyderabad, India · 2023–2027</tspan></text>
-      <text x="82"  y="143"><tspan fill="#CBD5E1">ip_vault </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#94A3B8">{</tspan><tspan fill="#6EE7B7">"patents"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE047">5</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#6EE7B7">"ieee_scopus"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE047">1</tspan><tspan fill="#94A3B8">}</tspan></text>
-      <text x="82"  y="165"><tspan fill="#CBD5E1">systems  </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#94A3B8">[</tspan></text>
-      <text x="106" y="187"><tspan fill="#7DD3FC">"BioSync AI"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FDE68A">"OMNI-CHECK"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#67E8F9">"VisOra"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="106" y="209"><tspan fill="#6EE7B7">"St. Ann's ERP (48+)"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"Nexus AI"</tspan></text>
-      <text x="82"  y="231"><tspan fill="#94A3B8">]</tspan></text>
-      <text x="82"  y="253"><tspan fill="#CBD5E1">certs    </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#6EE7B7">"Oracle OCI Data Science · NPTEL AI"</tspan></text>
-      <text x="82"  y="275"><tspan fill="#CBD5E1">rank     </tspan><tspan fill="#38BDF8">=</tspan> <tspan fill="#6EE7B7">"Top 1.1% Smart Interviews (#606)"</tspan></text>
-      <text x="82"  y="297"><tspan fill="#C084FC" font-weight="700">def</tspan> <tspan fill="#38BDF8">ethos</tspan><tspan fill="#94A3B8">(</tspan><tspan fill="#FB7185">self</tspan><tspan fill="#94A3B8">) -&gt; </tspan><tspan fill="#67E8F9">str</tspan><tspan fill="#94A3B8">:</tspan></text>
-      <text x="106" y="319"><tspan fill="#C084FC" font-weight="700">return</tspan> <tspan fill="#FDE68A">"Research -&gt; Architect -&gt; Ship."</tspan></text>
-      <rect class="curBlk" x="394" y="307" width="8" height="14" rx="2" fill="#38BDF8" filter="url(#glowSoft)"/>
+      <text x="60"  y="76"><tspan fill="#FF6B00" font-weight="700">class</tspan> <tspan fill="#FFFFFF" font-weight="800">VishnuPhaniGattu</tspan><tspan fill="#64748B">:</tspan></text>
+      <text x="82"  y="98"><tspan fill="#CBD5E1">degree   </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#00E676">"B.Tech CSE (Data Science) @ VNR VJIET"</tspan></text>
+      <text x="82"  y="120"><tspan fill="#CBD5E1">cgpa     </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#FFB020">9.33</tspan>  <tspan fill="#64748B"># Hyderabad, IN · 2023–2027</tspan></text>
+      <text x="82"  y="142"><tspan fill="#CBD5E1">ip_vault </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#94A3B8">{</tspan><tspan fill="#00E676">"patents"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FFB020">5</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#00E676">"ieee_scopus"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FFB020">1</tspan><tspan fill="#94A3B8">}</tspan></text>
+      <text x="82"  y="164"><tspan fill="#CBD5E1">systems  </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#94A3B8">[</tspan></text>
+      <text x="106" y="186"><tspan fill="#38BDF8">"BioSync AI"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FFB020">"OMNI-CHECK"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#00D4FF">"VisOra"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="106" y="208"><tspan fill="#00E676">"St. Ann's ERP (48+)"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"Nexus AI"</tspan></text>
+      <text x="82"  y="230"><tspan fill="#94A3B8">]</tspan></text>
+      <text x="82"  y="252"><tspan fill="#CBD5E1">certs    </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#00E676">"Oracle OCI Data Science · NPTEL AI"</tspan></text>
+      <text x="82"  y="274"><tspan fill="#CBD5E1">ranking  </tspan><tspan fill="#00D4FF">=</tspan> <tspan fill="#00E676">"Top 1.1% Smart Interviews (#606)"</tspan></text>
+      <text x="82"  y="296"><tspan fill="#FF6B00" font-weight="700">def</tspan> <tspan fill="#00D4FF">ethos</tspan><tspan fill="#94A3B8">(</tspan><tspan fill="#FFB020">self</tspan><tspan fill="#94A3B8">) -&gt; </tspan><tspan fill="#38BDF8">str</tspan><tspan fill="#94A3B8">:</tspan></text>
+      <text x="106" y="318"><tspan fill="#FF6B00" font-weight="700">return</tspan> <tspan fill="#FDE68A">"Research -&gt; Architect -&gt; Ship."</tspan></text>
+      <rect class="cur" x="394" y="306" width="8" height="14" fill="#FF6B00" filter="url(#glowSoft)"/>
     </g>
     
-    <path d="M30.00,10.00 H574.00 A20.00,20.00 0 0 1 594.00,30.00 V330.00 A20.00,20.00 0 0 1 574.00,350.00 H30.00 A20.00,20.00 0 0 1 10.00,330.00 V30.00 A20.00,20.00 0 0 1 30.00,10.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_abL" d="M30.00,10.00 H574.00 A20.00,20.00 0 0 1 594.00,30.00 V330.00 A20.00,20.00 0 0 1 574.00,350.00 H30.00 A20.00,20.00 0 0 1 10.00,330.00 V30.00 A20.00,20.00 0 0 1 30.00,10.00 Z" fill="none" stroke="url(#bbGrad_abL)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M26.00,10.00 H578.00 L594.00,26.00 V334.00 L578.00,350.00 H26.00 L10.00,334.00 V26.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_abL" d="M26.00,10.00 H578.00 L594.00,26.00 V334.00 L578.00,350.00 H26.00 L10.00,334.00 V26.00 Z" fill="none" stroke="url(#sbG_abL)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 
-  <!-- RIGHT: 4 Volumetric GOAT Domain Specialization Cards -->
+  <!-- RIGHT: 4 Armored Engineering Modules -->
   <g clip-path="url(#clR)">
-    <rect x="612" y="10" width="578" height="340" fill="url(#glassPane)"/>
-    <rect x="612" y="10" width="578" height="340" fill="url(#pillarAura)"/>
+    <rect x="612" y="10" width="578" height="340" fill="url(#cAb)"/>
+    <rect x="612" y="10" width="578" height="340" fill="url(#pane)"/>
 
-    <!-- Domain 1: Clinical & Scientific AI -->
+    <!-- Module 1: Clinical & Scientific AI (Cryo-Cyan Oscilloscope) -->
     <g transform="translate(632, 26)">
-      <rect width="538" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.032" stroke="#FFFFFF" stroke-opacity="0.09"/>
-      <g transform="translate(36, 35)">
-        <rect x="-22" y="-22" width="44" height="44" rx="12" fill="#7C3AED" fill-opacity="0.22" stroke="#C084FC" stroke-opacity="0.65" stroke-width="1.2"/>
-        <path fill="none" stroke="#E9D5FF" stroke-width="2" stroke-linecap="round" filter="url(#glowSoft)" d="M-16.0,2.9 C-15.7,3.3 -14.7,4.7 -14.0,5.0 C-13.3,5.3 -12.7,4.8 -12.0,4.9 C-11.3,4.9 -10.7,5.1 -10.0,5.4 C-9.3,5.6 -8.7,6.4 -8.0,6.3 C-7.3,6.1 -6.7,5.8 -6.0,4.5 C-5.3,3.2 -4.7,0.7 -4.0,-1.4 C-3.3,-3.5 -2.7,-6.7 -2.0,-8.3 C-1.3,-9.9 -0.7,-11.1 0.0,-10.9 C0.7,-10.8 1.3,-9.0 2.0,-7.2 C2.7,-5.5 3.3,-2.4 4.0,-0.6 C4.7,1.3 5.3,3.1 6.0,4.0 C6.7,5.0 7.3,4.9 8.0,5.1 C8.7,5.2 9.3,4.8 10.0,4.9 C10.7,5.0 11.3,5.5 12.0,5.7 C12.7,5.9 13.3,6.6 14.0,6.1 C14.7,5.7 15.7,3.5 16.0,2.9">
-          <animate attributeName="d" values="M-16.0,2.9 C-15.7,3.3 -14.7,4.7 -14.0,5.0 C-13.3,5.3 -12.7,4.8 -12.0,4.9 C-11.3,4.9 -10.7,5.1 -10.0,5.4 C-9.3,5.6 -8.7,6.4 -8.0,6.3 C-7.3,6.1 -6.7,5.8 -6.0,4.5 C-5.3,3.2 -4.7,0.7 -4.0,-1.4 C-3.3,-3.5 -2.7,-6.7 -2.0,-8.3 C-1.3,-9.9 -0.7,-11.1 0.0,-10.9 C0.7,-10.8 1.3,-9.0 2.0,-7.2 C2.7,-5.5 3.3,-2.4 4.0,-0.6 C4.7,1.3 5.3,3.1 6.0,4.0 C6.7,5.0 7.3,4.9 8.0,5.1 C8.7,5.2 9.3,4.8 10.0,4.9 C10.7,5.0 11.3,5.5 12.0,5.7 C12.7,5.9 13.3,6.6 14.0,6.1 C14.7,5.7 15.7,3.5 16.0,2.9;M-16.0,4.9 C-15.7,4.2 -14.7,1.7 -14.0,0.7 C-13.3,-0.4 -12.7,-0.7 -12.0,-1.3 C-11.3,-1.8 -10.7,-1.9 -10.0,-2.6 C-9.3,-3.3 -8.7,-4.5 -8.0,-5.5 C-7.3,-6.5 -6.7,-8.2 -6.0,-8.6 C-5.3,-8.9 -4.7,-9.0 -4.0,-7.8 C-3.3,-6.7 -2.7,-4.1 -2.0,-1.8 C-1.3,0.5 -0.7,4.1 0.0,6.0 C0.7,8.0 1.3,9.7 2.0,10.0 C2.7,10.4 3.3,9.2 4.0,8.1 C4.7,7.0 5.3,4.7 6.0,3.3 C6.7,1.9 7.3,0.6 8.0,-0.2 C8.7,-1.0 9.3,-1.1 10.0,-1.6 C10.7,-2.2 11.3,-2.5 12.0,-3.4 C12.7,-4.2 13.3,-5.8 14.0,-6.7 C14.7,-7.6 15.7,-8.5 16.0,-8.9;M-16.0,-7.9 C-15.7,-7.5 -14.7,-6.4 -14.0,-5.7 C-13.3,-5.0 -12.7,-4.1 -12.0,-3.6 C-11.3,-3.1 -10.7,-3.2 -10.0,-2.7 C-9.3,-2.2 -8.7,-1.8 -8.0,-0.7 C-7.3,0.4 -6.7,2.5 -6.0,4.1 C-5.3,5.8 -4.7,8.3 -4.0,9.3 C-3.3,10.3 -2.7,10.9 -2.0,10.1 C-1.3,9.4 -0.7,7.0 0.0,4.8 C0.7,2.7 1.3,-0.8 2.0,-2.9 C2.7,-5.0 3.3,-6.9 4.0,-7.6 C4.7,-8.4 5.3,-7.8 6.0,-7.4 C6.7,-6.9 7.3,-5.5 8.0,-4.8 C8.7,-4.2 9.3,-3.7 10.0,-3.3 C10.7,-2.8 11.3,-3.0 12.0,-2.3 C12.7,-1.7 13.3,-0.8 14.0,0.6 C14.7,2.0 15.7,5.1 16.0,6.1;M-16.0,2.9 C-15.7,3.3 -14.7,4.7 -14.0,5.0 C-13.3,5.3 -12.7,4.8 -12.0,4.9 C-11.3,4.9 -10.7,5.1 -10.0,5.4 C-9.3,5.6 -8.7,6.4 -8.0,6.3 C-7.3,6.1 -6.7,5.8 -6.0,4.5 C-5.3,3.2 -4.7,0.7 -4.0,-1.4 C-3.3,-3.5 -2.7,-6.7 -2.0,-8.3 C-1.3,-9.9 -0.7,-11.1 0.0,-10.9 C0.7,-10.8 1.3,-9.0 2.0,-7.2 C2.7,-5.5 3.3,-2.4 4.0,-0.6 C4.7,1.3 5.3,3.1 6.0,4.0 C6.7,5.0 7.3,4.9 8.0,5.1 C8.7,5.2 9.3,4.8 10.0,4.9 C10.7,5.0 11.3,5.5 12.0,5.7 C12.7,5.9 13.3,6.6 14.0,6.1 C14.7,5.7 15.7,3.5 16.0,2.9" dur="3.6s" repeatCount="indefinite"/>
-        </path>
+      <path d="M10.00,0.00 H528.00 L538.00,10.00 V60.00 L528.00,70.00 H10.00 L0.00,60.00 V10.00 Z" fill="#10151E" stroke="#1E293B" stroke-width="1.1"/>
+      <rect x="0" y="12" width="3.5" height="46" fill="#00D4FF"/>
+      <g transform="translate(38, 35)">
+        <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#00D4FF" fill-opacity="0.14" stroke="#00D4FF" stroke-width="1.2"/>
+        <path d="M-14,0 H-7 L-4,-10 L0,11 L4,-7 L7,0 H14" fill="none" stroke="#00D4FF" stroke-opacity="0.35" stroke-width="1.6"/>
+        <path class="ecg" d="M-14,0 H-7 L-4,-10 L0,11 L4,-7 L7,0 H14" fill="none" stroke="#FFFFFF" stroke-width="2" filter="url(#glowSoft)"/>
       </g>
-      <text x="74" y="31" fill="#FFFFFF" class="sans" font-size="15" font-weight="700">Clinical &amp; Scientific AI</text>
-      <text x="74" y="51" fill="#94A3B8" class="mono" font-size="10.4">UVA-Padova 7-ODE · Sage-Husa EKF · YOLOv8 / OCR</text>
+      <text x="76" y="30" fill="#FFFFFF" class="sans" font-size="15" font-weight="800">CLINICAL &amp; SCIENTIFIC AI</text>
+      <text x="76" y="50" fill="#94A3B8" class="mono" font-size="10.2">UVA-Padova 7-ODE · Sage-Husa EKF · YOLOv8 / OCR</text>
     </g>
 
-    <!-- Domain 2: Biometric Computer Vision -->
+    <!-- Module 2: Biometric Computer Vision (Stealth Aperture) -->
     <g transform="translate(632, 106)">
-      <rect width="538" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.032" stroke="#FFFFFF" stroke-opacity="0.09"/>
-      <g transform="translate(36, 35)">
-        <rect x="-22" y="-22" width="44" height="44" rx="12" fill="#0891B2" fill-opacity="0.22" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.2"/>
-        <g class="irisRot" fill="none" stroke="#67E8F9" stroke-width="1.4">
-          <circle r="13" stroke-dasharray="11 5"/>
-          <path d="M0,-12 L4,-4 M12,0 L4,4 M0,12 L-4,4 M-12,0 L-4,-4" stroke-opacity="0.7"/>
+      <path d="M10.00,0.00 H528.00 L538.00,10.00 V60.00 L528.00,70.00 H10.00 L0.00,60.00 V10.00 Z" fill="#10151E" stroke="#1E293B" stroke-width="1.1"/>
+      <rect x="0" y="12" width="3.5" height="46" fill="#38BDF8"/>
+      <g transform="translate(38, 35)">
+        <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#0EA5E9" fill-opacity="0.15" stroke="#38BDF8" stroke-width="1.2"/>
+        <g class="rot" fill="none" stroke="#38BDF8" stroke-width="1.5">
+          <circle r="12" stroke-dasharray="10 5"/>
+          <path d="M0,-12 V-6 M12,0 H6 M0,12 V6 M-12,0 H-6"/>
         </g>
-        <circle r="4.2" fill="#FFFFFF" filter="url(#glowSoft)"/>
+        <circle r="3.5" fill="#FFFFFF" filter="url(#glowSoft)"/>
       </g>
-      <text x="74" y="31" fill="#FFFFFF" class="sans" font-size="15" font-weight="700">Biometric Computer Vision</text>
-      <text x="74" y="51" fill="#94A3B8" class="mono" font-size="10.4">512-D ArcFace · FAISS &lt;1ms Search · rPPG Anti-Spoofing</text>
+      <text x="76" y="30" fill="#FFFFFF" class="sans" font-size="15" font-weight="800">BIOMETRIC COMPUTER VISION</text>
+      <text x="76" y="50" fill="#94A3B8" class="mono" font-size="10.2">512-D ArcFace · FAISS &lt;1ms Indexing · rPPG Anti-Spoof</text>
     </g>
 
-    <!-- Domain 3: Agentic & Compliance Systems -->
+    <!-- Module 3: Agentic & Compliance Systems (Tungsten Vault) -->
     <g transform="translate(632, 186)">
-      <rect width="538" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.032" stroke="#FFFFFF" stroke-opacity="0.09"/>
-      <g transform="translate(36, 35)">
-        <rect x="-22" y="-22" width="44" height="44" rx="12" fill="#D97706" fill-opacity="0.22" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="1.2"/>
-        <g class="orbRot">
-          <circle cx="0" cy="-11" r="3.4" fill="#34D399" filter="url(#glowSoft)"/>
-          <circle cx="10" cy="7" r="3.4" fill="#FBBF24" filter="url(#glowSoft)"/>
-          <circle cx="-10" cy="7" r="3.4" fill="#FB7185" filter="url(#glowSoft)"/>
+      <path d="M10.00,0.00 H528.00 L538.00,10.00 V60.00 L528.00,70.00 H10.00 L0.00,60.00 V10.00 Z" fill="#10151E" stroke="#1E293B" stroke-width="1.1"/>
+      <rect x="0" y="12" width="3.5" height="46" fill="#FFB020"/>
+      <g transform="translate(38, 35)">
+        <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#FFB020" fill-opacity="0.14" stroke="#FFB020" stroke-width="1.2"/>
+        <g class="rotR">
+          <circle cx="0" cy="-11" r="3.2" fill="#00E676"/>
+          <circle cx="10" cy="7" r="3.2" fill="#FFB020"/>
+          <circle cx="-10" cy="7" r="3.2" fill="#EF4444"/>
         </g>
-        <polygon points="0,-5 4.5,3 -4.5,3" fill="#FFFFFF" fill-opacity="0.9"/>
+        <polygon points="0,-5 5,4 -5,4" fill="#FFFFFF"/>
       </g>
-      <text x="74" y="31" fill="#FFFFFF" class="sans" font-size="15" font-weight="700">Agentic &amp; Compliance Systems</text>
-      <text x="74" y="51" fill="#94A3B8" class="mono" font-size="10.4">Multi-Agent Orchestration · Policy Compiler · 3-Valued Logic</text>
+      <text x="76" y="30" fill="#FFFFFF" class="sans" font-size="15" font-weight="800">AGENTIC &amp; COMPLIANCE SYSTEMS</text>
+      <text x="76" y="50" fill="#94A3B8" class="mono" font-size="10.2">Multi-Agent Orchestration · Policy Compiler · 3-Valued Logic</text>
     </g>
 
-    <!-- Domain 4: Full-Stack Production Systems -->
+    <!-- Module 4: Full-Stack Production Engineering (Emerald Server Core) -->
     <g transform="translate(632, 266)">
-      <rect width="538" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.032" stroke="#FFFFFF" stroke-opacity="0.09"/>
-      <g transform="translate(36, 35)">
-        <rect x="-22" y="-22" width="44" height="44" rx="12" fill="#059669" fill-opacity="0.22" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2"/>
-        <g class="stackLev"><polygon points="0,-13 13,-7 0,-1 -13,-7" fill="#A7F3D0" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="0.9"/></g>
-        <polygon points="0,-4 13,2 0,8 -13,2" fill="#34D399" fill-opacity="0.65" stroke="#D1FAE5" stroke-width="0.9"/>
-        <polygon points="0,5 13,11 0,17 -13,11" fill="#059669" fill-opacity="0.85" stroke="#34D399" stroke-width="0.9"/>
+      <path d="M10.00,0.00 H528.00 L538.00,10.00 V60.00 L528.00,70.00 H10.00 L0.00,60.00 V10.00 Z" fill="#10151E" stroke="#1E293B" stroke-width="1.1"/>
+      <rect x="0" y="12" width="3.5" height="46" fill="#00E676"/>
+      <g transform="translate(38, 35)">
+        <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#00E676" fill-opacity="0.14" stroke="#00E676" stroke-width="1.2"/>
+        <g class="lev"><polygon points="0,-13 13,-7 0,-1 -13,-7" fill="#00E676" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="0.9"/></g>
+        <polygon points="0,-4 13,2 0,8 -13,2" fill="#10B981" fill-opacity="0.65" stroke="#A7F3D0" stroke-width="0.9"/>
+        <polygon points="0,5 13,11 0,17 -13,11" fill="#047857" fill-opacity="0.85" stroke="#00E676" stroke-width="0.9"/>
       </g>
-      <text x="74" y="31" fill="#FFFFFF" class="sans" font-size="15" font-weight="700">Full-Stack Production Engineering</text>
-      <text x="74" y="51" fill="#94A3B8" class="mono" font-size="10.4">48+ Module ERPs · FastAPI/Celery · MERN &amp; React Native</text>
+      <text x="76" y="30" fill="#FFFFFF" class="sans" font-size="15" font-weight="800">FULL-STACK PRODUCTION SYSTEMS</text>
+      <text x="76" y="50" fill="#94A3B8" class="mono" font-size="10.2">48+ Module ERPs · FastAPI/Celery · MERN &amp; React Native</text>
     </g>
 
     
-    <path d="M632.00,10.00 H1170.00 A20.00,20.00 0 0 1 1190.00,30.00 V330.00 A20.00,20.00 0 0 1 1170.00,350.00 H632.00 A20.00,20.00 0 0 1 612.00,330.00 V30.00 A20.00,20.00 0 0 1 632.00,10.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_abR" d="M632.00,10.00 H1170.00 A20.00,20.00 0 0 1 1190.00,30.00 V330.00 A20.00,20.00 0 0 1 1170.00,350.00 H632.00 A20.00,20.00 0 0 1 612.00,330.00 V30.00 A20.00,20.00 0 0 1 632.00,10.00 Z" fill="none" stroke="url(#bbGrad_abR)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M628.00,10.00 H1174.00 L1190.00,26.00 V334.00 L1174.00,350.00 H628.00 L612.00,334.00 V26.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_abR" d="M628.00,10.00 H1174.00 L1190.00,26.00 V334.00 L1174.00,350.00 H628.00 L612.00,334.00 V26.00 Z" fill="none" stroke="url(#sbG_abR)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 </svg>

@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34" role="img" aria-label="Jump to Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34" role="img" aria-label="Jump to STACK">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D101B"/><stop offset="100%" stop-color="#06070E"/></linearGradient>
-    <clipPath id="cl"><rect width="104" height="34" rx="17"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1218"/><stop offset="100%" stop-color="#06080B"/></linearGradient>
+    <clipPath id="cl"><path d="M8.00,0.00 H96.00 L104.00,8.00 V26.00 L96.00,34.00 H8.00 L0.00,26.00 V8.00 Z"/></clipPath>
     
     <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feGaussianBlur stdDeviation="2.0" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="bbGrad_nv4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="103" y2="33">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
+    <linearGradient id="sbG_nv4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="103" y2="33">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
       
-      .bb_nv4 {
-        stroke-dasharray: 52.9 187.6;
+      .sb_nv4 {
+        stroke-dasharray: 55.4 196.2;
         stroke-dashoffset: 0;
-        animation: bbOrbit_nv4 7.4s linear -3.20s infinite;
+        animation: sbRun_nv4 6.8s linear -3.20s infinite;
       }
-      @keyframes bbOrbit_nv4 {
+      @keyframes sbRun_nv4 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -240.5; }
+        to { stroke-dashoffset: -251.6; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
     <rect width="104" height="34" fill="url(#bg)"/>
-    <circle cx="18" cy="17" r="3" fill="#22D3EE" filter="url(#glowSoft)"/>
-    <text x="59.0" y="21" text-anchor="middle" fill="#E2E8F0" class="sans" font-size="11.5" font-weight="600" letter-spacing="0.3">Stack</text>
+    <rect x="11" y="11" width="3.5" height="12" fill="#0EA5E9" filter="url(#glowSoft)"/>
+    <text x="58.0" y="20.5" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1">STACK</text>
     
-    <path d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_nv4" d="M17.00,1.00 H87.00 A16.00,16.00 0 0 1 103.00,17.00 V17.00 A16.00,16.00 0 0 1 87.00,33.00 H17.00 A16.00,16.00 0 0 1 1.00,17.00 V17.00 A16.00,16.00 0 0 1 17.00,1.00 Z" fill="none" stroke="url(#bbGrad_nv4)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M8.00,1.00 H96.00 L103.00,8.00 V26.00 L96.00,33.00 H8.00 L1.00,26.00 V8.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_nv4" d="M8.00,1.00 H96.00 L103.00,8.00 V26.00 L96.00,33.00 H8.00 L1.00,26.00 V8.00 Z" fill="none" stroke="url(#sbG_nv4)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 </svg>

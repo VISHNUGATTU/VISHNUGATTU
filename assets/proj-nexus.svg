@@ -1,82 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" role="img" aria-label="Nexus AI — Privacy-First Local OS Engine">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#03090B"/><stop offset="55%" stop-color="#051417"/><stop offset="100%" stop-color="#041914"/></linearGradient>
-    <radialGradient id="aura" cx="78%" cy="50%" r="58%"><stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/><stop offset="55%" stop-color="#06B6D4" stop-opacity="0.1"/><stop offset="100%" stop-color="#03090B" stop-opacity="0"/></radialGradient>
-    <linearGradient id="acG" gradientUnits="userSpaceOnUse" x1="24" y1="164" x2="368" y2="164"><stop offset="0%" stop-color="#10B981" stop-opacity="0.2"/><stop offset="50%" stop-color="#34D399"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
-    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.82"/><stop offset="100%" stop-color="#059669" stop-opacity="0.55"/></linearGradient>
-    <linearGradient id="cLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/><stop offset="100%" stop-color="#022C22" stop-opacity="0.9"/></linearGradient>
-    <linearGradient id="cRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0891B2" stop-opacity="0.55"/><stop offset="100%" stop-color="#041E2B" stop-opacity="0.9"/></linearGradient>
-    <clipPath id="cl"><rect width="600" height="256" rx="20"/></clipPath>
+    
+    <pattern id="cp4" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#060709"/>
+      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
+      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#050908" stop-opacity="0.9"/><stop offset="100%" stop-color="#051410" stop-opacity="0.96"/></linearGradient>
+    <radialGradient id="au" cx="80%" cy="50%" r="54%"><stop offset="0%" stop-color="#00E676" stop-opacity="0.24"/><stop offset="100%" stop-color="#050908" stop-opacity="0"/></radialGradient>
+    <linearGradient id="nL" gradientUnits="userSpaceOnUse" x1="28" y1="162" x2="368" y2="162"><stop offset="0%" stop-color="#00E676"/><stop offset="60%" stop-color="#34D399"/><stop offset="100%" stop-color="#00D4FF"/></linearGradient>
+    <linearGradient id="cT" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.88"/><stop offset="100%" stop-color="#059669" stop-opacity="0.65"/></linearGradient>
+    <linearGradient id="cL" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10B981" stop-opacity="0.6"/><stop offset="100%" stop-color="#022C22" stop-opacity="0.94"/></linearGradient>
+    <linearGradient id="cR" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284C7" stop-opacity="0.58"/><stop offset="100%" stop-color="#041926" stop-opacity="0.94"/></linearGradient>
+    <clipPath id="cl"><path d="M16.00,0.00 H584.00 L600.00,16.00 V240.00 L584.00,256.00 H16.00 L0.00,240.00 V16.00 Z"/></clipPath>
     
     <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="bbGrad_p4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="599" y2="255">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#22D3EE"/>
+    <linearGradient id="sbG_p4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="599" y2="255">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#00E676"/>
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
-      .cubeLev { animation: clv 4.4s ease-in-out infinite; }
-      .ringExp { transform-box: fill-box; transform-origin: center; animation: re 3.2s cubic-bezier(0,0,0.2,1) infinite; }
-      .ringExp2 { transform-box: fill-box; transform-origin: center; animation: re 3.2s cubic-bezier(0,0,0.2,1) -1.6s infinite; }
-      @keyframes clv { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
-      @keyframes re { 0% { transform: scale(0.75); opacity: 0.75; } 100% { transform: scale(1.48); opacity: 0; } }
+      .disp { font-family: 'Segoe UI', -apple-system, 'Arial Black', Helvetica, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
+      .cLv { animation: clv 4s ease-in-out infinite; }
+      .rE1 { transform-box: fill-box; transform-origin: center; animation: re 3s cubic-bezier(0,0,0.2,1) infinite; }
+      .rE2 { transform-box: fill-box; transform-origin: center; animation: re 3s cubic-bezier(0,0,0.2,1) -1.5s infinite; }
+      @keyframes clv { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes re { 0% { transform: scale(0.75); opacity: 0.78; } 100% { transform: scale(1.48); opacity: 0; } }
       
-      .bb_p4 {
-        stroke-dasharray: 300.8 1370.5;
+      .sb_p4 {
+        stroke-dasharray: 300.4 1368.5;
         stroke-dashoffset: 0;
-        animation: bbOrbit_p4 7.4s linear -5.00s infinite;
+        animation: sbRun_p4 7.0s linear -4.80s infinite;
       }
-      @keyframes bbOrbit_p4 {
+      @keyframes sbRun_p4 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -1671.4; }
+        to { stroke-dashoffset: -1668.9; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
+    <rect width="600" height="256" fill="url(#cp4)"/>
     <rect width="600" height="256" fill="url(#bg)"/>
-    <rect width="600" height="256" fill="url(#aura)"/>
+    <rect width="600" height="256" fill="url(#au)"/>
 
-    <!-- Morphing Voice-to-Action Acoustic Silk -->
-    <path fill="none" stroke="url(#acG)" stroke-width="2.2" filter="url(#glowSoft)" d="M24.0,172.8 C26.0,173.5 32.2,176.5 36.3,176.9 C40.4,177.2 44.5,175.3 48.6,175.1 C52.7,174.9 56.8,175.0 60.9,175.7 C65.0,176.4 69.0,178.9 73.1,179.4 C77.2,179.9 81.3,180.7 85.4,178.6 C89.5,176.5 93.6,171.8 97.7,166.7 C101.8,161.6 105.9,153.2 110.0,148.1 C114.1,142.9 118.2,137.2 122.3,135.8 C126.4,134.3 130.5,136.1 134.6,139.3 C138.7,142.6 142.8,150.0 146.9,155.2 C151.0,160.5 155.0,167.2 159.1,170.8 C163.2,174.3 167.3,176.0 171.4,176.8 C175.5,177.6 179.6,175.8 183.7,175.5 C187.8,175.2 191.9,174.6 196.0,175.2 C200.1,175.7 204.2,178.0 208.3,178.7 C212.4,179.5 216.5,181.0 220.6,179.6 C224.7,178.1 228.8,174.6 232.9,170.0 C237.0,165.3 241.0,157.2 245.1,151.7 C249.2,146.3 253.3,139.5 257.4,137.1 C261.5,134.7 265.6,134.9 269.7,137.3 C273.8,139.8 277.9,146.5 282.0,151.6 C286.1,156.8 290.2,164.1 294.3,168.3 C298.4,172.4 302.5,175.1 306.6,176.4 C310.7,177.7 314.8,176.2 318.9,175.9 C323.0,175.7 327.0,174.5 331.1,174.9 C335.2,175.2 339.3,177.1 343.4,177.9 C347.5,178.8 351.6,180.9 355.7,180.1 C359.8,179.2 366.0,174.0 368.0,172.8">
-      <animate attributeName="d" values="M24.0,172.8 C26.0,173.5 32.2,176.5 36.3,176.9 C40.4,177.2 44.5,175.3 48.6,175.1 C52.7,174.9 56.8,175.0 60.9,175.7 C65.0,176.4 69.0,178.9 73.1,179.4 C77.2,179.9 81.3,180.7 85.4,178.6 C89.5,176.5 93.6,171.8 97.7,166.7 C101.8,161.6 105.9,153.2 110.0,148.1 C114.1,142.9 118.2,137.2 122.3,135.8 C126.4,134.3 130.5,136.1 134.6,139.3 C138.7,142.6 142.8,150.0 146.9,155.2 C151.0,160.5 155.0,167.2 159.1,170.8 C163.2,174.3 167.3,176.0 171.4,176.8 C175.5,177.6 179.6,175.8 183.7,175.5 C187.8,175.2 191.9,174.6 196.0,175.2 C200.1,175.7 204.2,178.0 208.3,178.7 C212.4,179.5 216.5,181.0 220.6,179.6 C224.7,178.1 228.8,174.6 232.9,170.0 C237.0,165.3 241.0,157.2 245.1,151.7 C249.2,146.3 253.3,139.5 257.4,137.1 C261.5,134.7 265.6,134.9 269.7,137.3 C273.8,139.8 277.9,146.5 282.0,151.6 C286.1,156.8 290.2,164.1 294.3,168.3 C298.4,172.4 302.5,175.1 306.6,176.4 C310.7,177.7 314.8,176.2 318.9,175.9 C323.0,175.7 327.0,174.5 331.1,174.9 C335.2,175.2 339.3,177.1 343.4,177.9 C347.5,178.8 351.6,180.9 355.7,180.1 C359.8,179.2 366.0,174.0 368.0,172.8;M24.0,175.3 C26.0,173.5 32.2,167.0 36.3,164.6 C40.4,162.2 44.5,161.8 48.6,160.9 C52.7,160.0 56.8,160.7 60.9,159.4 C65.0,158.1 69.0,155.8 73.1,153.2 C77.2,150.6 81.3,145.9 85.4,143.9 C89.5,141.8 93.6,139.7 97.7,141.1 C101.8,142.5 105.9,147.0 110.0,152.2 C114.1,157.5 118.2,166.5 122.3,172.5 C126.4,178.5 130.5,185.4 134.6,188.1 C138.7,190.9 142.8,190.7 146.9,189.0 C151.0,187.3 155.0,181.7 159.1,177.9 C163.2,174.1 167.3,169.0 171.4,166.2 C175.5,163.4 179.6,162.2 183.7,161.2 C187.8,160.1 191.9,160.9 196.0,159.9 C200.1,158.9 204.2,157.3 208.3,154.9 C212.4,152.5 216.5,148.0 220.6,145.6 C224.7,143.2 228.8,140.1 232.9,140.6 C237.0,141.2 241.0,144.3 245.1,148.9 C249.2,153.5 253.3,162.2 257.4,168.3 C261.5,174.5 265.6,182.4 269.7,186.0 C273.8,189.6 277.9,191.0 282.0,190.1 C286.1,189.2 290.2,184.2 294.3,180.6 C298.4,176.9 302.5,171.2 306.6,168.1 C310.7,164.9 314.8,163.0 318.9,161.7 C323.0,160.4 327.0,161.1 331.1,160.3 C335.2,159.4 339.3,158.5 343.4,156.4 C347.5,154.3 351.6,150.1 355.7,147.5 C359.8,144.8 366.0,141.9 368.0,140.7;M24.0,143.8 C26.0,144.9 32.2,148.5 36.3,150.5 C40.4,152.6 44.5,154.9 48.6,156.0 C52.7,157.1 56.8,156.4 60.9,157.0 C65.0,157.6 69.0,157.3 73.1,159.5 C77.2,161.6 81.3,165.6 85.4,169.7 C89.5,173.9 93.6,180.7 97.7,184.4 C101.8,188.1 105.9,191.9 110.0,191.8 C114.1,191.7 118.2,188.2 122.3,183.6 C126.4,179.1 130.5,170.3 134.6,164.3 C138.7,158.3 142.8,151.0 146.9,147.5 C151.0,144.0 155.0,142.9 159.1,143.2 C163.2,143.4 167.3,147.0 171.4,149.0 C175.5,151.0 179.6,154.0 183.7,155.3 C187.8,156.7 191.9,156.4 196.0,157.0 C200.1,157.5 204.2,156.8 208.3,158.5 C212.4,160.1 216.5,163.2 220.6,167.0 C224.7,170.9 228.8,177.6 232.9,181.6 C237.0,185.7 241.0,190.7 245.1,191.5 C249.2,192.3 253.3,190.4 257.4,186.5 C261.5,182.7 265.6,174.5 269.7,168.5 C273.8,162.4 277.9,154.3 282.0,150.0 C286.1,145.8 290.2,143.4 294.3,143.0 C298.4,142.6 302.5,145.6 306.6,147.5 C310.7,149.4 314.8,152.9 318.9,154.4 C323.0,156.0 327.0,156.4 331.1,156.9 C335.2,157.5 339.3,156.5 343.4,157.8 C347.5,159.0 351.6,161.1 355.7,164.6 C359.8,168.1 366.0,176.3 368.0,178.7;M24.0,172.8 C26.0,173.5 32.2,176.5 36.3,176.9 C40.4,177.2 44.5,175.3 48.6,175.1 C52.7,174.9 56.8,175.0 60.9,175.7 C65.0,176.4 69.0,178.9 73.1,179.4 C77.2,179.9 81.3,180.7 85.4,178.6 C89.5,176.5 93.6,171.8 97.7,166.7 C101.8,161.6 105.9,153.2 110.0,148.1 C114.1,142.9 118.2,137.2 122.3,135.8 C126.4,134.3 130.5,136.1 134.6,139.3 C138.7,142.6 142.8,150.0 146.9,155.2 C151.0,160.5 155.0,167.2 159.1,170.8 C163.2,174.3 167.3,176.0 171.4,176.8 C175.5,177.6 179.6,175.8 183.7,175.5 C187.8,175.2 191.9,174.6 196.0,175.2 C200.1,175.7 204.2,178.0 208.3,178.7 C212.4,179.5 216.5,181.0 220.6,179.6 C224.7,178.1 228.8,174.6 232.9,170.0 C237.0,165.3 241.0,157.2 245.1,151.7 C249.2,146.3 253.3,139.5 257.4,137.1 C261.5,134.7 265.6,134.9 269.7,137.3 C273.8,139.8 277.9,146.5 282.0,151.6 C286.1,156.8 290.2,164.1 294.3,168.3 C298.4,172.4 302.5,175.1 306.6,176.4 C310.7,177.7 314.8,176.2 318.9,175.9 C323.0,175.7 327.0,174.5 331.1,174.9 C335.2,175.2 339.3,177.1 343.4,177.9 C347.5,178.8 351.6,180.9 355.7,180.1 C359.8,179.2 366.0,174.0 368.0,172.8" dur="3.8s" repeatCount="indefinite"/>
+    <path fill="none" stroke="url(#nL)" stroke-width="2.2" filter="url(#glowSoft)" d="M28.0,162.0 L37.4,163.0 L46.9,163.9 L56.3,164.5 L65.8,165.9 L75.2,167.9 L84.7,168.9 L94.1,166.1 L103.6,158.5 L113.0,148.9 L122.4,142.4 L131.9,143.1 L141.3,151.1 L150.8,162.0 L160.2,170.3 L169.7,173.2 L179.1,172.4 L188.6,171.8 L198.0,173.7 L207.4,176.2 L216.9,175.0 L226.3,167.3 L235.8,154.9 L245.2,143.8 L254.7,139.6 L264.1,144.1 L273.6,153.8 L283.0,163.2 L292.4,168.2 L301.9,168.6 L311.3,167.1 L320.8,166.2 L330.2,166.2 L339.7,165.7 L349.1,164.2 L358.6,162.3 L368.0,162.0">
+      <animate attributeName="d" values="M28.0,162.0 L37.4,163.0 L46.9,163.9 L56.3,164.5 L65.8,165.9 L75.2,167.9 L84.7,168.9 L94.1,166.1 L103.6,158.5 L113.0,148.9 L122.4,142.4 L131.9,143.1 L141.3,151.1 L150.8,162.0 L160.2,170.3 L169.7,173.2 L179.1,172.4 L188.6,171.8 L198.0,173.7 L207.4,176.2 L216.9,175.0 L226.3,167.3 L235.8,154.9 L245.2,143.8 L254.7,139.6 L264.1,144.1 L273.6,153.8 L283.0,163.2 L292.4,168.2 L301.9,168.6 L311.3,167.1 L320.8,166.2 L330.2,166.2 L339.7,165.7 L349.1,164.2 L358.6,162.3 L368.0,162.0;M28.0,162.0 L37.4,162.2 L46.9,161.6 L56.3,161.2 L65.8,160.3 L75.2,157.7 L84.7,153.5 L94.1,150.0 L103.6,150.8 L113.0,157.9 L122.4,169.1 L131.9,179.0 L141.3,182.5 L150.8,178.4 L160.2,170.2 L169.7,163.0 L179.1,159.7 L188.6,158.7 L198.0,156.4 L207.4,150.9 L216.9,144.3 L226.3,141.8 L235.8,146.9 L245.2,158.8 L254.7,171.9 L264.1,179.8 L273.6,179.8 L283.0,173.9 L292.4,166.7 L301.9,162.2 L311.3,160.7 L320.8,160.5 L330.2,159.9 L339.7,158.8 L349.1,158.7 L358.6,160.2 L368.0,162.0;M28.0,162.0 L37.4,160.8 L46.9,160.5 L56.3,160.3 L65.8,159.9 L75.2,160.4 L84.7,163.7 L94.1,170.1 L103.6,176.7 L113.0,179.2 L122.4,174.5 L131.9,163.8 L141.3,152.3 L150.8,145.4 L160.2,145.4 L169.7,149.8 L179.1,154.0 L188.6,155.6 L198.0,156.0 L207.4,159.0 L216.9,166.9 L226.3,177.2 L235.8,184.3 L245.2,183.5 L254.7,174.5 L264.1,161.9 L273.6,152.2 L283.0,148.8 L292.4,151.1 L301.9,155.2 L311.3,158.2 L320.8,159.3 L330.2,160.0 L339.7,161.5 L349.1,163.1 L358.6,163.5 L368.0,162.0;M28.0,162.0 L37.4,163.0 L46.9,163.9 L56.3,164.5 L65.8,165.9 L75.2,167.9 L84.7,168.9 L94.1,166.1 L103.6,158.5 L113.0,148.9 L122.4,142.4 L131.9,143.1 L141.3,151.1 L150.8,162.0 L160.2,170.3 L169.7,173.2 L179.1,172.4 L188.6,171.8 L198.0,173.7 L207.4,176.2 L216.9,175.0 L226.3,167.3 L235.8,154.9 L245.2,143.8 L254.7,139.6 L264.1,144.1 L273.6,153.8 L283.0,163.2 L292.4,168.2 L301.9,168.6 L311.3,167.1 L320.8,166.2 L330.2,166.2 L339.7,165.7 L349.1,164.2 L358.6,162.3 L368.0,162.0" dur="3.6s" repeatCount="indefinite"/>
     </path>
 
-    <g transform="translate(28, 28)">
-      <rect width="154" height="24" rx="12" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.55"/>
-      <text x="77" y="15.5" text-anchor="middle" fill="#A7F3D0" class="mono" font-size="9.5" font-weight="700">04 · ZERO CLOUD</text>
-      <text x="0" y="64" fill="#FFFFFF" class="sans" font-size="30" font-weight="800" letter-spacing="-1">Nexus AI</text>
-      <text x="0" y="86" fill="#6EE7B7" class="sans" font-size="13" font-weight="600">Privacy-First Local OS Automation &amp; LLM Engine</text>
+    <g transform="translate(28, 26)">
+      <path d="M6.00,0.00 H152.00 L158.00,6.00 V18.00 L152.00,24.00 H6.00 L0.00,18.00 V6.00 Z" fill="#06281E" stroke="#00E676" stroke-opacity="0.6"/>
+      <text x="79" y="15.5" text-anchor="middle" fill="#A7F3D0" class="mono" font-size="9.5" font-weight="800">04 // AIR-GAPPED OS</text>
+      <text x="0" y="64" fill="#FFFFFF" class="disp" font-size="30" font-weight="900" letter-spacing="-0.8">NEXUS AI</text>
+      <text x="0" y="86" fill="#00E676" class="mono" font-size="11.5" font-weight="700">ZERO-CLOUD LOCAL OS AUTOMATION ENGINE</text>
     </g>
 
-    <g class="mono" font-size="9.5" font-weight="700" transform="translate(28, 212)">
-      <rect width="104" height="24" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#34D399" stroke-opacity="0.45"/><text x="52" y="15.5" text-anchor="middle" fill="#A7F3D0">LOCAL LLM</text>
-      <rect x="114" width="116" height="24" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.45"/><text x="172" y="15.5" text-anchor="middle" fill="#A5F3FC">OS SUBPROCESS</text>
-      <rect x="240" width="98" height="24" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#34D399" stroke-opacity="0.45"/><text x="289" y="15.5" text-anchor="middle" fill="#6EE7B7">0 KB EGRESS</text>
+    <g class="mono" font-size="9.2" font-weight="700" transform="translate(28, 212)">
+      <path d="M5.00,0.00 H97.00 L102.00,5.00 V19.00 L97.00,24.00 H5.00 L0.00,19.00 V5.00 Z" fill="#0E1520" stroke="#00E676" stroke-opacity="0.5"/><text x="51" y="15.5" text-anchor="middle" fill="#A7F3D0">LOCAL LLM</text>
+      <path d="M115.00,0.00 H223.00 L228.00,5.00 V19.00 L223.00,24.00 H115.00 L110.00,19.00 V5.00 Z" fill="#0E1520" stroke="#00D4FF" stroke-opacity="0.5"/><text x="169" y="15.5" text-anchor="middle" fill="#BAE6FD">OS SUBPROCESS</text>
+      <path d="M241.00,0.00 H335.00 L340.00,5.00 V19.00 L335.00,24.00 H241.00 L236.00,19.00 V5.00 Z" fill="#0E1520" stroke="#FFB020" stroke-opacity="0.5"/><text x="288" y="15.5" text-anchor="middle" fill="#FDE68A">0 KB EGRESS</text>
     </g>
 
-    <!-- RIGHT: Levitating 3D Isometric Obsidian Quantum Cube + Privacy Pulse Waves -->
+    <!-- RIGHT: Armored Isometric Quantum Monolith Cube -->
     <g>
-      <circle class="ringExp" cx="486" cy="134" r="52" fill="none" stroke="#34D399" stroke-width="1.4"/>
-      <circle class="ringExp2" cx="486" cy="134" r="52" fill="none" stroke="#22D3EE" stroke-width="1.4"/>
-      <g class="cubeLev">
-        <!-- Isometric 3D Cube centered at (486, 134) -->
-        <polygon points="486,86 530,111 486,136 442,111" fill="url(#cTop)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.1"/>
-        <polygon points="442,111 486,136 486,184 442,159" fill="url(#cLeft)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.1"/>
-        <polygon points="530,111 486,136 486,184 530,159" fill="url(#cRight)" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.1"/>
-        <!-- Inner Glowing Core -->
+      <polygon class="rE1" points="486,82 534,108 534,160 486,186 438,160 438,108" fill="none" stroke="#00E676" stroke-width="1.5"/>
+      <polygon class="rE2" points="486,82 534,108 534,160 486,186 438,160 438,108" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+      <g class="cLv">
+        <polygon points="486,86 530,111 486,136 442,111" fill="url(#cT)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2"/>
+        <polygon points="442,111 486,136 486,184 442,159" fill="url(#cL)" stroke="#00E676" stroke-opacity="0.7" stroke-width="1.2"/>
+        <polygon points="530,111 486,136 486,184 530,159" fill="url(#cR)" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1.2"/>
         <circle cx="486" cy="136" r="7" fill="#FFFFFF" filter="url(#glowSoft)"/>
       </g>
     </g>
 
     
-    <path d="M20.00,1.00 H580.00 A19.00,19.00 0 0 1 599.00,20.00 V236.00 A19.00,19.00 0 0 1 580.00,255.00 H20.00 A19.00,19.00 0 0 1 1.00,236.00 V20.00 A19.00,19.00 0 0 1 20.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_p4" d="M20.00,1.00 H580.00 A19.00,19.00 0 0 1 599.00,20.00 V236.00 A19.00,19.00 0 0 1 580.00,255.00 H20.00 A19.00,19.00 0 0 1 1.00,236.00 V20.00 A19.00,19.00 0 0 1 20.00,1.00 Z" fill="none" stroke="url(#bbGrad_p4)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M16.00,1.00 H584.00 L599.00,16.00 V240.00 L584.00,255.00 H16.00 L1.00,240.00 V16.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_p4" d="M16.00,1.00 H584.00 L599.00,16.00 V240.00 L584.00,255.00 H16.00 L1.00,240.00 V16.00 Z" fill="none" stroke="url(#sbG_p4)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 </svg>

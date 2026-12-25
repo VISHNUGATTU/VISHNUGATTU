@@ -1,43 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="38" viewBox="0 0 136 38" role="img" aria-label="Live Demo">
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="38" viewBox="0 0 138 38" role="img" aria-label="LIVE DEMO">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E111E"/><stop offset="100%" stop-color="#05060C"/></linearGradient>
-    <clipPath id="cl"><rect width="136" height="38" rx="19"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#11161F"/><stop offset="100%" stop-color="#06080C"/></linearGradient>
+    <clipPath id="cl"><path d="M9.00,0.00 H129.00 L138.00,9.00 V29.00 L129.00,38.00 H9.00 L0.00,29.00 V9.00 Z"/></clipPath>
     
     <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="bbGrad_bt1" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="135" y2="37">
-      <stop offset="0%" stop-color="#A855F7"/>
+    <linearGradient id="sbG_bt1" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="137" y2="37">
+      <stop offset="0%" stop-color="#00D4FF"/>
       <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
       .pg { transform-box: fill-box; transform-origin: center; animation: p 2.2s ease-out infinite; }
       @keyframes p { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.6); opacity: 0; } }
       
-      .bb_bt1 {
-        stroke-dasharray: 77.3 231.8;
+      .sb_bt1 {
+        stroke-dasharray: 78.1 247.2;
         stroke-dashoffset: 0;
-        animation: bbOrbit_bt1 5.2s linear -0.90s infinite;
+        animation: sbRun_bt1 4.8s linear -0.80s infinite;
       }
-      @keyframes bbOrbit_bt1 {
+      @keyframes sbRun_bt1 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -309.1; }
+        to { stroke-dashoffset: -325.3; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="136" height="38" fill="url(#bg)"/>
-    <rect width="136" height="38" fill="#A855F7" fill-opacity="0.09"/>
-    <circle class="pg" cx="22" cy="19.0" r="3.6" fill="#A855F7"/><circle cx="22" cy="19.0" r="3.2" fill="#FFFFFF" filter="url(#glowSoft)"/>
-    <text x="35" y="23.2" fill="#F8FAFC" class="sans" font-size="12" font-weight="700" letter-spacing="0.2">Live Demo</text>
-    <text x="118" y="23.0" text-anchor="end" fill="#38BDF8" class="sans" font-size="12" font-weight="700">↗</text>
+    <rect width="138" height="38" fill="url(#bg)"/>
+    <rect width="138" height="38" fill="#00D4FF" fill-opacity="0.08"/>
+    <circle class="pg" cx="21" cy="19.0" r="3.6" fill="#00D4FF"/><circle cx="21" cy="19.0" r="3.2" fill="#FFFFFF" filter="url(#glowSoft)"/>
+    <text x="35" y="23.0" fill="#F8FAFC" class="mono" font-size="10.5" font-weight="800" letter-spacing="0.8">LIVE DEMO</text>
+    <text x="123" y="23.0" text-anchor="end" fill="#00E676" class="mono" font-size="12" font-weight="800">↗</text>
     
-    <path d="M19.00,1.00 H117.00 A18.00,18.00 0 0 1 135.00,19.00 V19.00 A18.00,18.00 0 0 1 117.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_bt1" d="M19.00,1.00 H117.00 A18.00,18.00 0 0 1 135.00,19.00 V19.00 A18.00,18.00 0 0 1 117.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="url(#bbGrad_bt1)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M9.00,1.00 H129.00 L137.00,9.00 V29.00 L129.00,37.00 H9.00 L1.00,29.00 V9.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_bt1" d="M9.00,1.00 H129.00 L137.00,9.00 V29.00 L129.00,37.00 H9.00 L1.00,29.00 V9.00 Z" fill="none" stroke="url(#sbG_bt1)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 </svg>

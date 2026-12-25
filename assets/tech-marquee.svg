@@ -1,422 +1,477 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="tmT tmD">
-  <title id="tmT">Infinite Engineering Tech Stack Marquee</title>
-  <desc id="tmD">Three counter-scrolling silk-smooth infinite marquee rows showcasing 30 bespoke vector icons across AI/ML, Full-Stack Distributed Systems, and Cloud/BI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-label="Full-Stack AI Tech Arsenal">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#04050B"/><stop offset="50%" stop-color="#080B17"/><stop offset="100%" stop-color="#040A13"/></linearGradient>
-    <radialGradient id="mesh" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/><stop offset="55%" stop-color="#06B6D4" stop-opacity="0.06"/><stop offset="100%" stop-color="#04050B" stop-opacity="0"/></radialGradient>
-
-    <!-- Feathered Horizontal Edge Fade Mask -->
-    <linearGradient id="edgeFade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#000000"/>
-      <stop offset="10%" stop-color="#FFFFFF"/>
-      <stop offset="90%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#000000"/>
-    </linearGradient>
+    
+    <pattern id="cTm" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#060709"/>
+      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
+      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06080C" stop-opacity="0.92"/><stop offset="100%" stop-color="#090D14" stop-opacity="0.96"/></linearGradient>
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#000"/><stop offset="10%" stop-color="#FFF"/><stop offset="90%" stop-color="#FFF"/><stop offset="100%" stop-color="#000"/></linearGradient>
     <mask id="fadeMask"><rect width="1200" height="316" fill="url(#edgeFade)"/></mask>
-    <clipPath id="cl"><rect width="1200" height="316" rx="22"/></clipPath>
+    <clipPath id="cl"><path d="M18.00,0.00 H1182.00 L1200.00,18.00 V298.00 L1182.00,316.00 H18.00 L0.00,298.00 V18.00 Z"/></clipPath>
     
     <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3.0" result="b"/>
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="bbGrad_tm" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="1199" y2="315">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#A855F7"/>
+    <linearGradient id="sbG_tm" gradientUnits="userSpaceOnUse" x1="1.5" y1="1.5" x2="1198.5" y2="314.5">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#FFB020"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
-      .track_r1 { animation: scrollL_r1 28s linear infinite; } @keyframes scrollL_r1 { from { transform: translateX(0px); } to { transform: translateX(-1740px); } }.track_r2 { animation: scrollR_r2 32s linear infinite; } @keyframes scrollR_r2 { from { transform: translateX(-1740px); } to { transform: translateX(0px); } }.track_r3 { animation: scrollL_r3 30s linear infinite; } @keyframes scrollL_r3 { from { transform: translateX(0px); } to { transform: translateX(-1740px); } }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
+      .track_r1 { animation: scrollL_r1 28s linear infinite; } @keyframes scrollL_r1 { from { transform: translateX(0px); } to { transform: translateX(-1760px); } }.track_r2 { animation: scrollR_r2 32s linear infinite; } @keyframes scrollR_r2 { from { transform: translateX(-1760px); } to { transform: translateX(0px); } }.track_r3 { animation: scrollL_r3 30s linear infinite; } @keyframes scrollL_r3 { from { transform: translateX(0px); } to { transform: translateX(-1760px); } }
       
-      .bb_tm {
-        stroke-dasharray: 418.3 2569.6;
+      .sb_tm {
+        stroke-dasharray: 417.2 2562.9;
         stroke-dashoffset: 0;
-        animation: bbOrbit_tm 10.0s linear 0.00s infinite;
+        animation: sbRun_tm 9.2s linear 0.00s infinite;
       }
-      @keyframes bbOrbit_tm {
+      @keyframes sbRun_tm {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -2987.9; }
+        to { stroke-dashoffset: -2980.2; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
+    <rect width="1200" height="316" fill="url(#cTm)"/>
     <rect width="1200" height="316" fill="url(#bg)"/>
-    <rect width="1200" height="316" fill="url(#mesh)"/>
-
-    <!-- Header bar -->
-    <text x="34" y="39" fill="#94A3B8" class="mono" font-size="10.5" font-weight="700" letter-spacing="2.2">FULL-STACK AI ARSENAL  ·  LIVE CAPABILITY STREAM</text>
-    <text x="1166" y="39" text-anchor="end" fill="#64748B" class="mono" font-size="10">AI / CV  ·  DISTRIBUTED SYSTEMS  ·  CLOUD &amp; BI</text>
-
-    <!-- 3 Infinite Counter-Scrolling Silk Rows with Edge Fade -->
-    <g mask="url(#fadeMask)">
-      <g class="track_r1">
+    <text x="34" y="39" fill="#FFB020" class="mono" font-size="10.8" font-weight="800" letter-spacing="2.2">FULL-STACK AI ARSENAL // LIVE MODULE STREAM</text>
+    <text x="1166" y="39" text-anchor="end" fill="#64748B" class="mono" font-size="10" font-weight="700">AI &amp; CV  ·  DISTRIBUTED  ·  CLOUD &amp; BI</text>
+    <g mask="url(#fadeMask)"><g class="track_r1">
                   <g transform="translate(0, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-10 C5,-6 9,-1 9,4 C9,9 5,12 0,12 C-5,12 -9,9 -9,4 C-9,0 -6,-4 -2,-7" fill="none" stroke="#FB923C" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="-9" r="2.2" fill="#FDE047"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">PyTorch</text>
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-10 C5,-6 9,-1 9,4 C9,9 5,12 0,12 C-5,12 -9,9 -9,4 C-9,0 -6,-4 -2,-7" fill="none" stroke="#FF6B00" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="-9" r="2.2" fill="#FFB020"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">PyTorch</text>
                   </g>
-                  <g transform="translate(174, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-11 10,-5 10,-1 3,-5 3,11 -2,11 -2,-5 -10,-1 -10,-5" fill="#F97316"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">TensorFlow</text>
+                  <g transform="translate(176, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-11 10,-5 10,-1 3,-5 3,11 -2,11 -2,-5 -10,-1 -10,-5" fill="#FF6B00"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">TensorFlow</text>
                   </g>
-                  <g transform="translate(348, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="10 4"/><circle r="3.6" fill="#67E8F9"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">YOLOv8</text>
+                  <g transform="translate(352, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="-9" width="18" height="18" fill="none" stroke="#00D4FF" stroke-width="2" stroke-dasharray="10 4"/><circle r="3.6" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">YOLOv8</text>
                   </g>
-                  <g transform="translate(522, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="0" cy="-6" r="4.2" fill="none" stroke="#FB7185" stroke-width="2.4"/><circle cx="-6" cy="5" r="4.2" fill="none" stroke="#34D399" stroke-width="2.4"/><circle cx="6" cy="5" r="4.2" fill="none" stroke="#38BDF8" stroke-width="2.4"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">OpenCV</text>
+                  <g transform="translate(528, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="0" cy="-6" r="4.2" fill="none" stroke="#EF4444" stroke-width="2.4"/><circle cx="-6" cy="5" r="4.2" fill="none" stroke="#00E676" stroke-width="2.4"/><circle cx="6" cy="5" r="4.2" fill="none" stroke="#00D4FF" stroke-width="2.4"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">OpenCV</text>
                   </g>
-                  <g transform="translate(696, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="none" stroke="#A78BFA" stroke-width="1.8"/><circle cx="-3.5" cy="-1.5" r="1.5" fill="#E9D5FF"/><circle cx="3.5" cy="-1.5" r="1.5" fill="#E9D5FF"/><path d="M-4,4 Q0,7 4,4" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">InsightFace</text>
+                  <g transform="translate(704, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="none" stroke="#00D4FF" stroke-width="1.8"/><circle cx="-3.5" cy="-1.5" r="1.6" fill="#FFFFFF"/><circle cx="3.5" cy="-1.5" r="1.6" fill="#FFFFFF"/><line x1="-4" y1="4" x2="4" y2="4" stroke="#00D4FF" stroke-width="1.8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">InsightFace</text>
                   </g>
-                  <g transform="translate(870, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#38BDF8" fill-opacity="0.25" stroke="#67E8F9" stroke-width="1.8"/><circle r="2.8" fill="#FFFFFF"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">FAISS</text>
+                  <g transform="translate(880, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00D4FF" fill-opacity="0.24" stroke="#00D4FF" stroke-width="1.8"/><circle r="2.8" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">FAISS</text>
                   </g>
-                  <g transform="translate(1044, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="-3" cy="2" r="7" fill="#F59E0B" fill-opacity="0.75"/><circle cx="5" cy="-4" r="5" fill="#38BDF8" fill-opacity="0.85"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Scikit-Learn</text>
+                  <g transform="translate(1056, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="-3" cy="2" r="7" fill="#FF6B00" fill-opacity="0.8"/><circle cx="5" cy="-4" r="5" fill="#00D4FF" fill-opacity="0.9"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Scikit-Learn</text>
                   </g>
-                  <g transform="translate(1218, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-9,6 C-5,-8 5,-8 9,6" fill="none" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round"/><circle cx="0" cy="-4" r="2.6" fill="#FFFFFF"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">SciPy</text>
+                  <g transform="translate(1232, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-9,6 C-5,-8 5,-8 9,6" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/><circle cx="0" cy="-4" r="2.6" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">SciPy</text>
                   </g>
-                  <g transform="translate(1392, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 0,0 -9,-5" fill="#67E8F9"/><polygon points="-9,-5 0,0 0,10 -9,5" fill="#0284C7"/><polygon points="9,-5 0,0 0,10 9,5" fill="#38BDF8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">NumPy</text>
+                  <g transform="translate(1408, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 0,0 -9,-5" fill="#00D4FF"/><polygon points="-9,-5 0,0 0,10 -9,5" fill="#0284C7"/><polygon points="9,-5 0,0 0,10 9,5" fill="#38BDF8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">NumPy</text>
                   </g>
-                  <g transform="translate(1566, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-7" y="-9" width="3.5" height="18" rx="1.2" fill="#818CF8"/><rect x="-1.5" y="-5" width="3.5" height="14" rx="1.2" fill="#FBBF24"/><rect x="4" y="-9" width="3.5" height="18" rx="1.2" fill="#EC4899"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Pandas</text>
+                  <g transform="translate(1584, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-7" y="-9" width="3.6" height="18" fill="#00D4FF"/><rect x="-1.5" y="-5" width="3.6" height="14" fill="#FFB020"/><rect x="4" y="-9" width="3.6" height="18" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Pandas</text>
                   </g>
-                  <g transform="translate(1740, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-10 C5,-6 9,-1 9,4 C9,9 5,12 0,12 C-5,12 -9,9 -9,4 C-9,0 -6,-4 -2,-7" fill="none" stroke="#FB923C" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="-9" r="2.2" fill="#FDE047"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">PyTorch</text>
+                  <g transform="translate(1760, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-10 C5,-6 9,-1 9,4 C9,9 5,12 0,12 C-5,12 -9,9 -9,4 C-9,0 -6,-4 -2,-7" fill="none" stroke="#FF6B00" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="-9" r="2.2" fill="#FFB020"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">PyTorch</text>
                   </g>
-                  <g transform="translate(1914, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-11 10,-5 10,-1 3,-5 3,11 -2,11 -2,-5 -10,-1 -10,-5" fill="#F97316"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">TensorFlow</text>
+                  <g transform="translate(1936, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-11 10,-5 10,-1 3,-5 3,11 -2,11 -2,-5 -10,-1 -10,-5" fill="#FF6B00"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">TensorFlow</text>
                   </g>
-                  <g transform="translate(2088, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="10 4"/><circle r="3.6" fill="#67E8F9"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">YOLOv8</text>
+                  <g transform="translate(2112, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="-9" width="18" height="18" fill="none" stroke="#00D4FF" stroke-width="2" stroke-dasharray="10 4"/><circle r="3.6" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">YOLOv8</text>
                   </g>
-                  <g transform="translate(2262, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="0" cy="-6" r="4.2" fill="none" stroke="#FB7185" stroke-width="2.4"/><circle cx="-6" cy="5" r="4.2" fill="none" stroke="#34D399" stroke-width="2.4"/><circle cx="6" cy="5" r="4.2" fill="none" stroke="#38BDF8" stroke-width="2.4"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">OpenCV</text>
+                  <g transform="translate(2288, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="0" cy="-6" r="4.2" fill="none" stroke="#EF4444" stroke-width="2.4"/><circle cx="-6" cy="5" r="4.2" fill="none" stroke="#00E676" stroke-width="2.4"/><circle cx="6" cy="5" r="4.2" fill="none" stroke="#00D4FF" stroke-width="2.4"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">OpenCV</text>
                   </g>
-                  <g transform="translate(2436, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="none" stroke="#A78BFA" stroke-width="1.8"/><circle cx="-3.5" cy="-1.5" r="1.5" fill="#E9D5FF"/><circle cx="3.5" cy="-1.5" r="1.5" fill="#E9D5FF"/><path d="M-4,4 Q0,7 4,4" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">InsightFace</text>
+                  <g transform="translate(2464, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="none" stroke="#00D4FF" stroke-width="1.8"/><circle cx="-3.5" cy="-1.5" r="1.6" fill="#FFFFFF"/><circle cx="3.5" cy="-1.5" r="1.6" fill="#FFFFFF"/><line x1="-4" y1="4" x2="4" y2="4" stroke="#00D4FF" stroke-width="1.8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">InsightFace</text>
                   </g>
-                  <g transform="translate(2610, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#38BDF8" fill-opacity="0.25" stroke="#67E8F9" stroke-width="1.8"/><circle r="2.8" fill="#FFFFFF"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">FAISS</text>
+                  <g transform="translate(2640, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00D4FF" fill-opacity="0.24" stroke="#00D4FF" stroke-width="1.8"/><circle r="2.8" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">FAISS</text>
                   </g>
-                  <g transform="translate(2784, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="-3" cy="2" r="7" fill="#F59E0B" fill-opacity="0.75"/><circle cx="5" cy="-4" r="5" fill="#38BDF8" fill-opacity="0.85"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Scikit-Learn</text>
+                  <g transform="translate(2816, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="-3" cy="2" r="7" fill="#FF6B00" fill-opacity="0.8"/><circle cx="5" cy="-4" r="5" fill="#00D4FF" fill-opacity="0.9"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Scikit-Learn</text>
                   </g>
-                  <g transform="translate(2958, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-9,6 C-5,-8 5,-8 9,6" fill="none" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round"/><circle cx="0" cy="-4" r="2.6" fill="#FFFFFF"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">SciPy</text>
+                  <g transform="translate(2992, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-9,6 C-5,-8 5,-8 9,6" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/><circle cx="0" cy="-4" r="2.6" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">SciPy</text>
                   </g>
-                  <g transform="translate(3132, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 0,0 -9,-5" fill="#67E8F9"/><polygon points="-9,-5 0,0 0,10 -9,5" fill="#0284C7"/><polygon points="9,-5 0,0 0,10 9,5" fill="#38BDF8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">NumPy</text>
+                  <g transform="translate(3168, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 0,0 -9,-5" fill="#00D4FF"/><polygon points="-9,-5 0,0 0,10 -9,5" fill="#0284C7"/><polygon points="9,-5 0,0 0,10 9,5" fill="#38BDF8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">NumPy</text>
                   </g>
-                  <g transform="translate(3306, 68)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-7" y="-9" width="3.5" height="18" rx="1.2" fill="#818CF8"/><rect x="-1.5" y="-5" width="3.5" height="14" rx="1.2" fill="#FBBF24"/><rect x="4" y="-9" width="3.5" height="18" rx="1.2" fill="#EC4899"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Pandas</text>
+                  <g transform="translate(3344, 68)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#FF6B00"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#FF6B00" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-7" y="-9" width="3.6" height="18" fill="#00D4FF"/><rect x="-1.5" y="-5" width="3.6" height="14" fill="#FFB020"/><rect x="4" y="-9" width="3.6" height="18" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Pandas</text>
                   </g></g><g class="track_r2">
                   <g transform="translate(0, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-2,-10 H4 C7,-10 8,-8 8,-5 V0 H-4 C-7,0 -9,2 -9,5 V8 C-9,10 -7,11 -4,11 H2" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/><circle cx="-3" cy="-6" r="1.5" fill="#FDE047"/><circle cx="3" cy="6" r="1.5" fill="#38BDF8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Python</text>
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-2,-10 H4 C7,-10 8,-8 8,-5 V0 H-4 C-7,0 -9,2 -9,5 V8 C-9,10 -7,11 -4,11 H2" fill="none" stroke="#00D4FF" stroke-width="2.4" stroke-linecap="round"/><circle cx="-3" cy="-6" r="1.6" fill="#FFB020"/><circle cx="3" cy="6" r="1.6" fill="#00D4FF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Python</text>
                   </g>
-                  <g transform="translate(174, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="10" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-width="1.8"/><path d="M1,-7 L-5,1 H0 L-1,7 L5,-1 H0 Z" fill="#6EE7B7"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">FastAPI</text>
+                  <g transform="translate(176, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00E676" fill-opacity="0.22" stroke="#00E676" stroke-width="1.6"/><path d="M1,-7 L-5,1 H0 L-1,7 L5,-1 H0 Z" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">FastAPI</text>
                   </g>
-                  <g transform="translate(348, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="2.4" fill="#38BDF8"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(-60)"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">React.js</text>
+                  <g transform="translate(352, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="2.4" fill="#00D4FF"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4" transform="rotate(-60)"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">React.js</text>
                   </g>
-                  <g transform="translate(522, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="2.4" fill="#67E8F9"/><ellipse rx="10.5" ry="4" fill="none" stroke="#A78BFA" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#67E8F9" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#67E8F9" stroke-width="1.4" transform="rotate(-60)"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">React Native</text>
+                  <g transform="translate(528, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="2.4" fill="#38BDF8"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00E676" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(-60)"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">React Native</text>
                   </g>
-                  <g transform="translate(696, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#16A34A" fill-opacity="0.32" stroke="#4ADE80" stroke-width="1.8"/><text y="3.5" text-anchor="middle" fill="#DCFCE7" font-size="8" font-weight="800" font-family="monospace">JS</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Node.js</text>
+                  <g transform="translate(704, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00E676" fill-opacity="0.28" stroke="#00E676" stroke-width="1.8"/><text y="3.5" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="800" font-family="monospace">JS</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Node.js</text>
                   </g>
-                  <g transform="translate(870, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><text y="4" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="800" font-family="sans-serif">ex</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Express.js</text>
+                  <g transform="translate(880, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><text y="4" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="900" font-family="sans-serif">EX</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Express.js</text>
                   </g>
-                  <g transform="translate(1044, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,10 -9,-8 0,-4 9,-8" fill="#A855F7" stroke="#FDE047" stroke-width="1.3"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Vite</text>
+                  <g transform="translate(1056, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,10 -9,-8 0,-4 9,-8" fill="#FFB020" stroke="#FFFFFF" stroke-width="1.3"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Vite</text>
                   </g>
-                  <g transform="translate(1218, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-9,-1 C-7,-6 -3,-6 0,-2 C3,2 7,2 9,-3 M-9,5 C-7,0 -3,0 0,4 C3,8 7,8 9,3" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Tailwind</text>
+                  <g transform="translate(1232, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-9,-1 C-7,-6 -3,-6 0,-2 C3,2 7,2 9,-3 M-9,5 C-7,0 -3,0 0,4 C3,8 7,8 9,3" fill="none" stroke="#00D4FF" stroke-width="2.2" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Tailwind</text>
                   </g>
-                  <g transform="translate(1392, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="#22C55E" fill-opacity="0.2" stroke="#4ADE80" stroke-width="1.8"/><path d="M-3,4 C-3,-2 1,-6 5,-6" fill="none" stroke="#86EFAC" stroke-width="2.2" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Celery</text>
+                  <g transform="translate(1408, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="9" fill="#00E676" fill-opacity="0.2" stroke="#00E676" stroke-width="1.8"/><path d="M-3,4 C-3,-2 1,-6 5,-6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Celery</text>
                   </g>
-                  <g transform="translate(1566, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-9 10,-4 0,1 -10,-4" fill="#FB7185"/><polygon points="0,-2 10,3 0,8 -10,3" fill="#E11D48" fill-opacity="0.85"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Redis</text>
+                  <g transform="translate(1584, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-9 10,-4 0,1 -10,-4" fill="#EF4444"/><polygon points="0,-2 10,3 0,8 -10,3" fill="#B91C1C"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Redis</text>
                   </g>
-                  <g transform="translate(1740, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-2,-10 H4 C7,-10 8,-8 8,-5 V0 H-4 C-7,0 -9,2 -9,5 V8 C-9,10 -7,11 -4,11 H2" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/><circle cx="-3" cy="-6" r="1.5" fill="#FDE047"/><circle cx="3" cy="6" r="1.5" fill="#38BDF8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Python</text>
+                  <g transform="translate(1760, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-2,-10 H4 C7,-10 8,-8 8,-5 V0 H-4 C-7,0 -9,2 -9,5 V8 C-9,10 -7,11 -4,11 H2" fill="none" stroke="#00D4FF" stroke-width="2.4" stroke-linecap="round"/><circle cx="-3" cy="-6" r="1.6" fill="#FFB020"/><circle cx="3" cy="6" r="1.6" fill="#00D4FF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Python</text>
                   </g>
-                  <g transform="translate(1914, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="10" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-width="1.8"/><path d="M1,-7 L-5,1 H0 L-1,7 L5,-1 H0 Z" fill="#6EE7B7"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">FastAPI</text>
+                  <g transform="translate(1936, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00E676" fill-opacity="0.22" stroke="#00E676" stroke-width="1.6"/><path d="M1,-7 L-5,1 H0 L-1,7 L5,-1 H0 Z" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">FastAPI</text>
                   </g>
-                  <g transform="translate(2088, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="2.4" fill="#38BDF8"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(-60)"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">React.js</text>
+                  <g transform="translate(2112, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="2.4" fill="#00D4FF"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00D4FF" stroke-width="1.4" transform="rotate(-60)"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">React.js</text>
                   </g>
-                  <g transform="translate(2262, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="2.4" fill="#67E8F9"/><ellipse rx="10.5" ry="4" fill="none" stroke="#A78BFA" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#67E8F9" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#67E8F9" stroke-width="1.4" transform="rotate(-60)"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">React Native</text>
+                  <g transform="translate(2288, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="2.4" fill="#38BDF8"/><ellipse rx="10.5" ry="4" fill="none" stroke="#00E676" stroke-width="1.4"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(60)"/><ellipse rx="10.5" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.4" transform="rotate(-60)"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">React Native</text>
                   </g>
-                  <g transform="translate(2436, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#16A34A" fill-opacity="0.32" stroke="#4ADE80" stroke-width="1.8"/><text y="3.5" text-anchor="middle" fill="#DCFCE7" font-size="8" font-weight="800" font-family="monospace">JS</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Node.js</text>
+                  <g transform="translate(2464, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00E676" fill-opacity="0.28" stroke="#00E676" stroke-width="1.8"/><text y="3.5" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="800" font-family="monospace">JS</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Node.js</text>
                   </g>
-                  <g transform="translate(2610, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><text y="4" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="800" font-family="sans-serif">ex</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Express.js</text>
+                  <g transform="translate(2640, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><text y="4" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="900" font-family="sans-serif">EX</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Express.js</text>
                   </g>
-                  <g transform="translate(2784, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,10 -9,-8 0,-4 9,-8" fill="#A855F7" stroke="#FDE047" stroke-width="1.3"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Vite</text>
+                  <g transform="translate(2816, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,10 -9,-8 0,-4 9,-8" fill="#FFB020" stroke="#FFFFFF" stroke-width="1.3"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Vite</text>
                   </g>
-                  <g transform="translate(2958, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M-9,-1 C-7,-6 -3,-6 0,-2 C3,2 7,2 9,-3 M-9,5 C-7,0 -3,0 0,4 C3,8 7,8 9,3" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Tailwind</text>
+                  <g transform="translate(2992, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M-9,-1 C-7,-6 -3,-6 0,-2 C3,2 7,2 9,-3 M-9,5 C-7,0 -3,0 0,4 C3,8 7,8 9,3" fill="none" stroke="#00D4FF" stroke-width="2.2" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Tailwind</text>
                   </g>
-                  <g transform="translate(3132, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="#22C55E" fill-opacity="0.2" stroke="#4ADE80" stroke-width="1.8"/><path d="M-3,4 C-3,-2 1,-6 5,-6" fill="none" stroke="#86EFAC" stroke-width="2.2" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Celery</text>
+                  <g transform="translate(3168, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="9" fill="#00E676" fill-opacity="0.2" stroke="#00E676" stroke-width="1.8"/><path d="M-3,4 C-3,-2 1,-6 5,-6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Celery</text>
                   </g>
-                  <g transform="translate(3306, 148)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-9 10,-4 0,1 -10,-4" fill="#FB7185"/><polygon points="0,-2 10,3 0,8 -10,3" fill="#E11D48" fill-opacity="0.85"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Redis</text>
+                  <g transform="translate(3344, 148)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00D4FF"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-9 10,-4 0,1 -10,-4" fill="#EF4444"/><polygon points="0,-2 10,3 0,8 -10,3" fill="#B91C1C"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Redis</text>
                   </g></g><g class="track_r3">
                   <g transform="translate(0, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="#3B82F6" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1.8"/><path d="M-4,-3 C-4,-7 4,-7 4,-3 V4 C4,7 7,7 7,4" fill="none" stroke="#DBEAFE" stroke-width="1.8" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">PostgreSQL</text>
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="9" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.8"/><path d="M-4,-3 C-4,-7 4,-7 4,-3 V4 C4,7 7,7 7,4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">PostgreSQL</text>
                   </g>
-                  <g transform="translate(174, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-10 C5,-4 6,4 0,10 C-6,4 -5,-4 0,-10 Z" fill="#22C55E" stroke="#BBF7D0" stroke-width="1.1"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">MongoDB</text>
+                  <g transform="translate(176, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-10 C5,-4 6,4 0,10 C-6,4 -5,-4 0,-10 Z" fill="#00E676" stroke="#FFFFFF" stroke-width="1.1"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">MongoDB</text>
                   </g>
-                  <g transform="translate(348, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><ellipse cy="-5" rx="8" ry="3.5" fill="none" stroke="#38BDF8" stroke-width="1.8"/><path d="M-8,-5 V5 C-8,7 8,7 8,5 V-5" fill="none" stroke="#F59E0B" stroke-width="1.8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">MySQL</text>
+                  <g transform="translate(352, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><ellipse cy="-5" rx="8" ry="3.5" fill="none" stroke="#00D4FF" stroke-width="1.8"/><path d="M-8,-5 V5 C-8,7 8,7 8,5 V-5" fill="none" stroke="#FFB020" stroke-width="1.8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">MySQL</text>
                   </g>
-                  <g transform="translate(522, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="0" width="18" height="7" rx="3" fill="#0EA5E9"/><rect x="-6" y="-6" width="4" height="4" rx="1" fill="#7DD3FC"/><rect x="0" y="-6" width="4" height="4" rx="1" fill="#7DD3FC"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Docker</text>
+                  <g transform="translate(528, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="0" width="18" height="7" rx="2" fill="#0EA5E9"/><rect x="-6" y="-6" width="4" height="4" fill="#7DD3FC"/><rect x="0" y="-6" width="4" height="4" fill="#7DD3FC"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Docker</text>
                   </g>
-                  <g transform="translate(696, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-10" y="-5" width="20" height="10" rx="5" fill="none" stroke="#F87171" stroke-width="2.5"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Oracle OCI</text>
+                  <g transform="translate(704, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-10" y="-5" width="20" height="10" rx="5" fill="none" stroke="#EF4444" stroke-width="2.5"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Oracle OCI</text>
                   </g>
-                  <g transform="translate(870, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="-5" cy="-5" r="2.5" fill="#F97316"/><circle cx="5" cy="-5" r="2.5" fill="#38BDF8"/><circle cx="0" cy="6" r="2.5" fill="#C084FC"/><path d="M-5,-2.5 V2 L0,6 L5,2 V-2.5" fill="none" stroke="#E2E8F0" stroke-width="1.5"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Git &amp; GitHub</text>
+                  <g transform="translate(880, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="-5" cy="-5" r="2.5" fill="#FF6B00"/><circle cx="5" cy="-5" r="2.5" fill="#00D4FF"/><circle cx="0" cy="6" r="2.5" fill="#FFFFFF"/><path d="M-5,-2.5 V2 L0,6 L5,2 V-2.5" fill="none" stroke="#94A3B8" stroke-width="1.5"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Git &amp; GitHub</text>
                   </g>
-                  <g transform="translate(1044, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-9 V9 M-9,0 H9 M-5,-5 V-1 M-7,-3 H-3 M5,1 V5 M3,3 H7" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Tableau</text>
+                  <g transform="translate(1056, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-9 V9 M-9,0 H9 M-5,-5 V-1 M-7,-3 H-3 M5,1 V5 M3,3 H7" stroke="#FFB020" stroke-width="2" stroke-linecap="square"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Tableau</text>
                   </g>
-                  <g transform="translate(1218, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-8" y="1" width="4" height="8" rx="1" fill="#F59E0B"/><rect x="-2" y="-3" width="4" height="12" rx="1" fill="#FBBF24"/><rect x="4" y="-8" width="4" height="17" rx="1" fill="#FEF08A"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Power BI</text>
+                  <g transform="translate(1232, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-8" y="1" width="4" height="8" fill="#FF6B00"/><rect x="-2" y="-3" width="4" height="12" fill="#FFB020"/><rect x="4" y="-8" width="4" height="17" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Power BI</text>
                   </g>
-                  <g transform="translate(1392, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="#FACC15"/><text y="4" text-anchor="middle" fill="#09090B" font-size="9.5" font-weight="900" font-family="sans-serif">JS</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">JavaScript</text>
+                  <g transform="translate(1408, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="-9" width="18" height="18" fill="#FFB020"/><text y="4" text-anchor="middle" fill="#060709" font-size="9.5" font-weight="900" font-family="sans-serif">JS</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">JavaScript</text>
                   </g>
-                  <g transform="translate(1566, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,7 0,3 -9,7" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.2"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Antigravity</text>
+                  <g transform="translate(1584, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,7 0,3 -9,7" fill="#00D4FF" stroke="#FFFFFF" stroke-width="1.2"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Antigravity</text>
                   </g>
-                  <g transform="translate(1740, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle r="9" fill="#3B82F6" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1.8"/><path d="M-4,-3 C-4,-7 4,-7 4,-3 V4 C4,7 7,7 7,4" fill="none" stroke="#DBEAFE" stroke-width="1.8" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">PostgreSQL</text>
+                  <g transform="translate(1760, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle r="9" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.8"/><path d="M-4,-3 C-4,-7 4,-7 4,-3 V4 C4,7 7,7 7,4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">PostgreSQL</text>
                   </g>
-                  <g transform="translate(1914, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-10 C5,-4 6,4 0,10 C-6,4 -5,-4 0,-10 Z" fill="#22C55E" stroke="#BBF7D0" stroke-width="1.1"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">MongoDB</text>
+                  <g transform="translate(1936, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-10 C5,-4 6,4 0,10 C-6,4 -5,-4 0,-10 Z" fill="#00E676" stroke="#FFFFFF" stroke-width="1.1"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">MongoDB</text>
                   </g>
-                  <g transform="translate(2088, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><ellipse cy="-5" rx="8" ry="3.5" fill="none" stroke="#38BDF8" stroke-width="1.8"/><path d="M-8,-5 V5 C-8,7 8,7 8,5 V-5" fill="none" stroke="#F59E0B" stroke-width="1.8"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">MySQL</text>
+                  <g transform="translate(2112, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><ellipse cy="-5" rx="8" ry="3.5" fill="none" stroke="#00D4FF" stroke-width="1.8"/><path d="M-8,-5 V5 C-8,7 8,7 8,5 V-5" fill="none" stroke="#FFB020" stroke-width="1.8"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">MySQL</text>
                   </g>
-                  <g transform="translate(2262, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="0" width="18" height="7" rx="3" fill="#0EA5E9"/><rect x="-6" y="-6" width="4" height="4" rx="1" fill="#7DD3FC"/><rect x="0" y="-6" width="4" height="4" rx="1" fill="#7DD3FC"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Docker</text>
+                  <g transform="translate(2288, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="0" width="18" height="7" rx="2" fill="#0EA5E9"/><rect x="-6" y="-6" width="4" height="4" fill="#7DD3FC"/><rect x="0" y="-6" width="4" height="4" fill="#7DD3FC"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Docker</text>
                   </g>
-                  <g transform="translate(2436, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-10" y="-5" width="20" height="10" rx="5" fill="none" stroke="#F87171" stroke-width="2.5"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Oracle OCI</text>
+                  <g transform="translate(2464, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-10" y="-5" width="20" height="10" rx="5" fill="none" stroke="#EF4444" stroke-width="2.5"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Oracle OCI</text>
                   </g>
-                  <g transform="translate(2610, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><circle cx="-5" cy="-5" r="2.5" fill="#F97316"/><circle cx="5" cy="-5" r="2.5" fill="#38BDF8"/><circle cx="0" cy="6" r="2.5" fill="#C084FC"/><path d="M-5,-2.5 V2 L0,6 L5,2 V-2.5" fill="none" stroke="#E2E8F0" stroke-width="1.5"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Git &amp; GitHub</text>
+                  <g transform="translate(2640, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><circle cx="-5" cy="-5" r="2.5" fill="#FF6B00"/><circle cx="5" cy="-5" r="2.5" fill="#00D4FF"/><circle cx="0" cy="6" r="2.5" fill="#FFFFFF"/><path d="M-5,-2.5 V2 L0,6 L5,2 V-2.5" fill="none" stroke="#94A3B8" stroke-width="1.5"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Git &amp; GitHub</text>
                   </g>
-                  <g transform="translate(2784, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><path d="M0,-9 V9 M-9,0 H9 M-5,-5 V-1 M-7,-3 H-3 M5,1 V5 M3,3 H7" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Tableau</text>
+                  <g transform="translate(2816, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><path d="M0,-9 V9 M-9,0 H9 M-5,-5 V-1 M-7,-3 H-3 M5,1 V5 M3,3 H7" stroke="#FFB020" stroke-width="2" stroke-linecap="square"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Tableau</text>
                   </g>
-                  <g transform="translate(2958, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-8" y="1" width="4" height="8" rx="1" fill="#F59E0B"/><rect x="-2" y="-3" width="4" height="12" rx="1" fill="#FBBF24"/><rect x="4" y="-8" width="4" height="17" rx="1" fill="#FEF08A"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Power BI</text>
+                  <g transform="translate(2992, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-8" y="1" width="4" height="8" fill="#FF6B00"/><rect x="-2" y="-3" width="4" height="12" fill="#FFB020"/><rect x="4" y="-8" width="4" height="17" fill="#FFFFFF"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Power BI</text>
                   </g>
-                  <g transform="translate(3132, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="#FACC15"/><text y="4" text-anchor="middle" fill="#09090B" font-size="9.5" font-weight="900" font-family="sans-serif">JS</text></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">JavaScript</text>
+                  <g transform="translate(3168, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><rect x="-9" y="-9" width="18" height="18" fill="#FFB020"/><text y="4" text-anchor="middle" fill="#060709" font-size="9.5" font-weight="900" font-family="sans-serif">JS</text></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">JavaScript</text>
                   </g>
-                  <g transform="translate(3306, 228)">
-                    <rect width="158" height="56" rx="15" fill="#FFFFFF" fill-opacity="0.042" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.1"/>
-                    <rect x="8" y="8" width="40" height="40" rx="11" fill="#090C18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-                    <g transform="translate(28, 28)"><polygon points="0,-10 9,7 0,3 -9,7" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.2"/></g>
-                    <text x="58" y="33" fill="#F8FAFC" class="sans" font-size="13" font-weight="600">Antigravity</text>
-                  </g></g>
-    </g>
-
+                  <g transform="translate(3344, 228)">
+                    <path d="M9.00,0.00 H151.00 L160.00,9.00 V47.00 L151.00,56.00 H9.00 L0.00,47.00 V9.00 Z" fill="#0E131B" stroke="#243040" stroke-width="1.2"/>
+                    <rect x="0" y="12" width="3" height="32" fill="#00E676"/>
+                    <path d="M16.00,8.00 H44.00 L50.00,14.00 V42.00 L44.00,48.00 H16.00 L10.00,42.00 V14.00 Z" fill="#070A0F" stroke="#00E676" stroke-opacity="0.5" stroke-width="1"/>
+                    <g transform="translate(30, 28)"><polygon points="0,-10 9,7 0,3 -9,7" fill="#00D4FF" stroke="#FFFFFF" stroke-width="1.2"/></g>
+                    <text x="60" y="33" fill="#F8FAFC" class="mono" font-size="11.2" font-weight="700">Antigravity</text>
+                  </g></g></g>
     
-    <path d="M22.00,1.00 H1178.00 A21.00,21.00 0 0 1 1199.00,22.00 V294.00 A21.00,21.00 0 0 1 1178.00,315.00 H22.00 A21.00,21.00 0 0 1 1.00,294.00 V22.00 A21.00,21.00 0 0 1 22.00,1.00 Z" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.15"/>
-    <path class="bb_tm" d="M22.00,1.00 H1178.00 A21.00,21.00 0 0 1 1199.00,22.00 V294.00 A21.00,21.00 0 0 1 1178.00,315.00 H22.00 A21.00,21.00 0 0 1 1.00,294.00 V22.00 A21.00,21.00 0 0 1 22.00,1.00 Z" fill="none" stroke="url(#bbGrad_tm)" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <g fill="none" stroke="#FFB020" stroke-opacity="0.45" stroke-width="1.5">
+      <path d="M32,6 H20 L6,20 V32"/>
+      <path d="M1168,6 H1180 L1194,20 V32"/>
+      <path d="M32,310 H20 L6,296 V284"/>
+      <path d="M1168,310 H1180 L1194,296 V284"/>
+    </g>
+    
+    <path d="M18.50,1.50 H1181.50 L1198.50,18.50 V297.50 L1181.50,314.50 H18.50 L1.50,297.50 V18.50 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
+    <path class="sb_tm" d="M18.50,1.50 H1181.50 L1198.50,18.50 V297.50 L1181.50,314.50 H18.50 L1.50,297.50 V18.50 Z" fill="none" stroke="url(#sbG_tm)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
   </g>
 </svg>
