@@ -1,43 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="38" viewBox="0 0 168 38" role="img" aria-label="OPEN LIVE PORTAL">
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="38" viewBox="0 0 164 38" role="img" aria-label="Open Live Portal">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#11161F"/><stop offset="100%" stop-color="#06080C"/></linearGradient>
-    <clipPath id="cl"><path d="M9.00,0.00 H159.00 L168.00,9.00 V29.00 L159.00,38.00 H9.00 L0.00,29.00 V9.00 Z"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B1019"/><stop offset="100%" stop-color="#05070C"/></linearGradient>
+    <clipPath id="cl"><rect width="164" height="38" rx="19"/></clipPath>
     
-    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="sbG_bt4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="167" y2="37">
-      <stop offset="0%" stop-color="#00E676"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#00E676"/>
+    <linearGradient id="cg_bt4" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="163" y2="37">
+      <stop offset="0%" stop-color="#E8B872" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
     </linearGradient>
     <style>
-      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
-      .pg { transform-box: fill-box; transform-origin: center; animation: p 2.2s ease-out infinite; }
-      @keyframes p { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.6); opacity: 0; } }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .br { animation: b 4.2s ease-in-out infinite; }
+      @keyframes b { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
       
-      .sb_bt4 {
-        stroke-dasharray: 92.5 292.8;
+      .cg_bt4 {
+        stroke-dasharray: 73.0 292.1;
         stroke-dashoffset: 0;
-        animation: sbRun_bt4 4.8s linear -3.20s infinite;
+        animation: cgOrb_bt4 11.0s linear -5.60s infinite;
       }
-      @keyframes sbRun_bt4 {
+      @keyframes cgOrb_bt4 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -385.3; }
+        to { stroke-dashoffset: -365.1; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="168" height="38" fill="url(#bg)"/>
-    <rect width="168" height="38" fill="#00E676" fill-opacity="0.08"/>
-    <circle class="pg" cx="21" cy="19.0" r="3.6" fill="#00E676"/><circle cx="21" cy="19.0" r="3.2" fill="#FFFFFF" filter="url(#glowSoft)"/>
-    <text x="35" y="23.0" fill="#F8FAFC" class="mono" font-size="10.5" font-weight="800" letter-spacing="0.8">OPEN LIVE PORTAL</text>
-    <text x="153" y="23.0" text-anchor="end" fill="#00D4FF" class="mono" font-size="12" font-weight="800">↗</text>
+    <rect width="164" height="38" fill="url(#bg)"/>
+    <circle class="br" cx="22" cy="19.0" r="3.4" fill="#E8B872" filter="url(#softGlow)"/>
+    <text x="35" y="23.0" fill="#EEF2F7" class="sans" font-size="12" font-weight="600" letter-spacing="0.3">Open Live Portal</text>
+    <text x="148" y="23.0" text-anchor="end" fill="#E8B872" class="sans" font-size="12">↗</text>
     
-    <path d="M9.00,1.00 H159.00 L167.00,9.00 V29.00 L159.00,37.00 H9.00 L1.00,29.00 V9.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
-    <path class="sb_bt4" d="M9.00,1.00 H159.00 L167.00,9.00 V29.00 L159.00,37.00 H9.00 L1.00,29.00 V9.00 Z" fill="none" stroke="url(#sbG_bt4)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
+    <path d="M19.00,1.00 H145.00 A18.00,18.00 0 0 1 163.00,19.00 V19.00 A18.00,18.00 0 0 1 145.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
+    <path class="cg_bt4" d="M19.00,1.00 H145.00 A18.00,18.00 0 0 1 163.00,19.00 V19.00 A18.00,18.00 0 0 1 145.00,37.00 H19.00 A18.00,18.00 0 0 1 1.00,19.00 V19.00 A18.00,18.00 0 0 1 19.00,1.00 Z" fill="none" stroke="url(#cg_bt4)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
   </g>
 </svg>

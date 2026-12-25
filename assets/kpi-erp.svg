@@ -1,63 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="228" height="134" viewBox="0 0 228 134" role="img" aria-label="48+ LIVE ERP MODULES">
   <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090D15"/><stop offset="100%" stop-color="#04060A"/></linearGradient>
+    <radialGradient id="sp" cx="80%" cy="24%" r="62%"><stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.16"/><stop offset="100%" stop-color="#04060A" stop-opacity="0"/></radialGradient>
+    <clipPath id="cl"><rect width="228" height="134" rx="16"/></clipPath>
     
-    <pattern id="ck3" width="8" height="8" patternUnits="userSpaceOnUse">
-      <rect width="8" height="8" fill="#060709"/>
-      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
-      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
-    </pattern>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D1117" stop-opacity="0.9"/><stop offset="100%" stop-color="#050609" stop-opacity="0.96"/></linearGradient>
-    <radialGradient id="sp" cx="80%" cy="22%" r="60%"><stop offset="0%" stop-color="#00E676" stop-opacity="0.22"/><stop offset="100%" stop-color="#050609" stop-opacity="0"/></radialGradient>
-    <clipPath id="cl"><path d="M14.00,0.00 H214.00 L228.00,14.00 V120.00 L214.00,134.00 H14.00 L0.00,120.00 V14.00 Z"/></clipPath>
-    
-    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="2.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <linearGradient id="sbG_kp3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="227" y2="133">
-      <stop offset="0%" stop-color="#00E676"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#00E676"/>
+    <linearGradient id="cg_kp3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="227" y2="133">
+      <stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
     </linearGradient>
     <style>
-      .disp { font-family: 'Segoe UI', -apple-system, 'Arial Black', Helvetica, sans-serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
-      .spinS { animation: sp 14s linear infinite; }
-      .lev { animation: lv 3s ease-in-out infinite; }
-      .pls { transform-box: fill-box; transform-origin: center; animation: ps 2.4s ease-in-out infinite; }
-      @keyframes sp { to { transform: rotate(360deg); } }
-      @keyframes lv { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
-      @keyframes ps { 0%, 100% { transform: scale(0.92); opacity: 0.8; } 50% { transform: scale(1.1); opacity: 1; } }
+      .orbS { animation: oS 24s linear infinite; }
+      .breathe { transform-box: fill-box; transform-origin: center; animation: br 5s ease-in-out infinite; }
+      .tw1 { animation: tw 8s ease-in-out infinite; }
+      .tw2 { animation: tw 11s ease-in-out -4s infinite; }
+      .tw3 { animation: tw 14s ease-in-out -7s infinite; }
+      @keyframes oS { to { transform: rotate(360deg); } }
+      @keyframes br { 0%, 100% { transform: scale(0.92); opacity: 0.72; } 50% { transform: scale(1.06); opacity: 1; } }
+      @keyframes tw { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.75; } }
       
-      .sb_kp3 {
-        stroke-dasharray: 137.1 548.4;
+      .cg_kp3 {
+        stroke-dasharray: 110.4 579.8;
         stroke-dashoffset: 0;
-        animation: sbRun_kp3 7.0s linear -3.30s infinite;
+        animation: cgOrb_kp3 15.5s linear -6.00s infinite;
       }
-      @keyframes sbRun_kp3 {
+      @keyframes cgOrb_kp3 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -685.5; }
+        to { stroke-dashoffset: -690.2; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="228" height="134" fill="url(#ck3)"/>
     <rect width="228" height="134" fill="url(#bg)"/>
     <rect width="228" height="134" fill="url(#sp)"/>
-    <rect x="0" y="0" width="4" height="134" fill="#00E676" fill-opacity="0.85"/>
-    <g transform="translate(174, 36)">
-              <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#00E676" fill-opacity="0.14" stroke="#00E676" stroke-width="1.3"/>
-              <g class="lev"><polygon points="0,-13 13,-7 0,-1 -13,-7" fill="#00E676" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="0.9"/></g>
-              <polygon points="0,-4 13,2 0,8 -13,2" fill="#10B981" fill-opacity="0.65" stroke="#A7F3D0" stroke-width="0.9"/>
-              <polygon points="0,5 13,11 0,17 -13,11" fill="#047857" fill-opacity="0.85" stroke="#00E676" stroke-width="0.9"/>
+    <g><circle class="tw1" cx="20.3" cy="118.6" r="0.65" fill="#EFE1C6"/>
+      <circle cx="65.7" cy="68.8" r="0.65" fill="#C7D8EB" opacity="0.48"/>
+      <circle cx="130.5" cy="21.7" r="0.90" fill="#F7F6F2" opacity="0.55"/>
+      <circle cx="38.3" cy="55.0" r="0.90" fill="#F7F6F2" opacity="0.68"/>
+      <circle class="tw2" cx="149.0" cy="42.8" r="1.20" fill="#F5E6CC"/>
+      <circle cx="43.7" cy="34.9" r="0.65" fill="#F7F6F2" opacity="0.61"/>
+      <circle cx="179.4" cy="89.3" r="0.90" fill="#DCE9F5" opacity="0.51"/>
+      <circle cx="63.9" cy="100.3" r="1.20" fill="#F7F6F2" opacity="0.71"/>
+      <circle class="tw3" cx="189.5" cy="95.3" r="1.20" fill="#F5E6CC"/>
+      <circle cx="159.4" cy="19.9" r="1.55" fill="#C7D8EB" opacity="0.31"/></g>
+    <g transform="translate(174, 38)">
+              <circle r="20" fill="#9DC0DF" fill-opacity="0.08" stroke="#9DC0DF" stroke-opacity="0.32"/>
+              <g class="orbS" fill="none" stroke="#DCE9F5" stroke-opacity="0.7" stroke-width="1.3" stroke-dasharray="6 4">
+                <circle r="12.5"/>
+              </g>
+              <circle r="3.5" fill="#E8B872"/>
             </g>
-    <text x="20" y="56" fill="#FFFFFF" class="disp" font-size="38" font-weight="900" letter-spacing="-1.2">48+</text>
-    <text x="20" y="88" fill="#00E676" class="mono" font-size="10.2" font-weight="800" letter-spacing="1.2">LIVE ERP MODULES</text>
-    <text x="20" y="109" fill="#94A3B8" class="mono" font-size="9.6">Client Prod · 3 Roles</text>
+    <text x="20" y="56" fill="#F7F6F2" class="sans" font-size="36" font-weight="700" letter-spacing="-0.8">48+</text>
+    <text x="20" y="88" fill="#9DC0DF" class="mono" font-size="10" font-weight="700" letter-spacing="1.4">LIVE ERP MODULES</text>
+    <text x="20" y="109" fill="#8292A6" class="mono" font-size="9.5">Client Prod · 3 Roles</text>
     
-    <path d="M14.00,1.00 H214.00 L227.00,14.00 V120.00 L214.00,133.00 H14.00 L1.00,120.00 V14.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
-    <path class="sb_kp3" d="M14.00,1.00 H214.00 L227.00,14.00 V120.00 L214.00,133.00 H14.00 L1.00,120.00 V14.00 Z" fill="none" stroke="url(#sbG_kp3)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
+    <path d="M16.00,1.00 H212.00 A15.00,15.00 0 0 1 227.00,16.00 V118.00 A15.00,15.00 0 0 1 212.00,133.00 H16.00 A15.00,15.00 0 0 1 1.00,118.00 V16.00 A15.00,15.00 0 0 1 16.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
+    <path class="cg_kp3" d="M16.00,1.00 H212.00 A15.00,15.00 0 0 1 227.00,16.00 V118.00 A15.00,15.00 0 0 1 212.00,133.00 H16.00 A15.00,15.00 0 0 1 1.00,118.00 V16.00 A15.00,15.00 0 0 1 16.00,1.00 Z" fill="none" stroke="url(#cg_kp3)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
   </g>
 </svg>

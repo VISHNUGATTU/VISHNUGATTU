@@ -281,9 +281,9 @@
 
 <br /><br />
 
-<img src="https://img.shields.io/github/followers/VISHNUGATTU?style=flat-square&color=FF6B00&labelColor=080A0E&label=FOLLOWERS" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/followers/VISHNUGATTU?style=flat-square&color=C88A3B&labelColor=070B12&label=FOLLOWERS" alt="GitHub Followers" />
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=VISHNUGATTU&style=flat-square&color=00D4FF&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=VISHNUGATTU&style=flat-square&color=6082A6&label=PROFILE+VIEWS" alt="Profile Views" />
 
 <br /><br />
 

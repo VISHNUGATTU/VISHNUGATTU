@@ -1,257 +1,314 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="hTitle hDesc">
-  <title id="hTitle">Vishnu Phani Gattu — AI/ML Systems Architect &amp; Full-Stack Engineer</title>
-  <desc id="hDesc">Tactical stealth-titanium and forged carbon hero HUD with brushed metallic display typography and a rotating 3D armored arc-reactor turbine and radar display.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="hT hD">
+  <title id="hT">Vishnu Phani Gattu — AI/ML Systems Architect &amp; Full-Stack Engineer</title>
+  <desc id="hD">Serene Interstellar-inspired deep space hero featuring Gargantua with gravitational lensing, warm starlight accretion rings, twinkling stars, and calm editorial typography.</desc>
   <defs>
+    <linearGradient id="spaceVoid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030508"/>
+      <stop offset="52%" stop-color="#070B12"/>
+      <stop offset="100%" stop-color="#05080F"/>
+    </linearGradient>
+
+    <!-- Soft Natural Milky Way Cosmic Dust Glows -->
+    <radialGradient id="gargGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8B872" stop-opacity="0.24"/>
+      <stop offset="42%" stop-color="#B07A3C" stop-opacity="0.09"/>
+      <stop offset="72%" stop-color="#4A6B8A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#030508" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iceMist" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6082A6" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#2B425C" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#030508" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gargantua Accretion & Lensing Natural Gradients -->
+    <linearGradient id="diskAura" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C4F1D" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#C88A3B" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFF2D6" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#C88A3B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7C4F1D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="diskCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B5742D" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#E8B872" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="84%" stop-color="#E8B872" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B5742D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lensGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5D08A" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#B87A35" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#5C3A16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lensBright" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D99B4E" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#FFF7E6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D99B4E" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="photonRim" cx="50%" cy="50%" r="50%">
+      <stop offset="82%" stop-color="#010203" stop-opacity="1"/>
+      <stop offset="93%" stop-color="#FFF2D6" stop-opacity="0.92"/>
+      <stop offset="98%" stop-color="#D99B4E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#030508" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="starText" gradientUnits="userSpaceOnUse" x1="60" y1="110" x2="620" y2="230">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="62%" stop-color="#E5ECF4"/>
+      <stop offset="100%" stop-color="#AFC3D9"/>
+    </linearGradient>
+    <linearGradient id="calmRule" gradientUnits="userSpaceOnUse" x1="64" y1="276" x2="570" y2="276">
+      <stop offset="0%" stop-color="#E8B872" stop-opacity="0.82"/>
+      <stop offset="52%" stop-color="#9DC0DF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#9DC0DF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="heroClip"><rect width="1200" height="460" rx="20"/></clipPath>
     
-    <pattern id="carbonHero" width="8" height="8" patternUnits="userSpaceOnUse">
-      <rect width="8" height="8" fill="#060709"/>
-      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
-      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
-    </pattern>
-    <linearGradient id="metalBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#050608" stop-opacity="0.88"/>
-      <stop offset="52%" stop-color="#0B0E14" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#070B10" stop-opacity="0.92"/>
-    </linearGradient>
-
-    <radialGradient id="cryoSpot" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="tungstenSpot" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="corePlasma" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="32%" stop-color="#00D4FF"/>
-      <stop offset="68%" stop-color="#0369A1" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="titaniumText" gradientUnits="userSpaceOnUse" x1="60" y1="100" x2="640" y2="240">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="48%" stop-color="#E2E8F0"/>
-      <stop offset="78%" stop-color="#94A3B8"/>
-      <stop offset="100%" stop-color="#CBD5E1"/>
-    </linearGradient>
-
-    <linearGradient id="steelSheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="radarGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="tungstenRule" gradientUnits="userSpaceOnUse" x1="64" y1="274" x2="600" y2="274">
-      <stop offset="0%" stop-color="#FF6B00"/>
-      <stop offset="45%" stop-color="#FFB020"/>
-      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
-    </linearGradient>
-
-    <clipPath id="heroClip"><path d="M22.00,0.00 H1178.00 L1200.00,22.00 V438.00 L1178.00,460.00 H22.00 L0.00,438.00 V22.00 Z"/></clipPath>
-    <clipPath id="feedClip"><rect x="74" y="294" width="560" height="36"/></clipPath>
-
-    
-    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.6" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     
-    <filter id="glowHeavy" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="diskBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="11"/>
     </filter>
     
-    <linearGradient id="sbG_hero" gradientUnits="userSpaceOnUse" x1="1.5" y1="1.5" x2="1198.5" y2="458.5">
-      <stop offset="0%" stop-color="#00D4FF"/>
-      <stop offset="50%" stop-color="#FFB020"/>
-      <stop offset="100%" stop-color="#00D4FF"/>
+    <linearGradient id="cg_hero" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="1199" y2="459">
+      <stop offset="0%" stop-color="#E8B872" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#9DC0DF" stop-opacity="0.7"/>
     </linearGradient>
+
+    <path id="endOrbit" d="M690,188 A220,76 -11 1,1 1110,276 A220,76 -11 1,1 690,188"/>
 
     <style>
-      .disp { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Arial Black', Impact, Helvetica, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, Consolas, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, Menlo, monospace; }
 
-      .rotCW  { transform-origin: 930px 230px; animation: cw 24s linear infinite; }
-      .rotCCW { transform-origin: 930px 230px; animation: ccw 16s linear infinite; }
-      .rotFast { transform-origin: 930px 230px; animation: cw 5.6s linear infinite; }
-      .rotHex { transform-origin: 930px 230px; animation: ccw 30s linear infinite; }
+      .tw1 { animation: twk 7.5s ease-in-out 0s infinite; }
+      .tw2 { animation: twk 10.5s ease-in-out -3.5s infinite; }
+      .tw3 { animation: twk 13.0s ease-in-out -7.0s infinite; }
 
-      .ping { transform-box: fill-box; transform-origin: center; animation: pg 2.2s cubic-bezier(0,0,0.2,1) infinite; }
-      .corePulse { transform-box: fill-box; transform-origin: center; animation: cp 2.8s ease-in-out infinite; }
-      .metalSweep { animation: sw 7.5s ease-in-out infinite; }
+      .swirlA { stroke-dasharray: 95 55 40 70; animation: swFlow 18s linear infinite; }
+      .swirlB { stroke-dasharray: 70 65 30 85; animation: swFlow 24s linear infinite; }
+      .swirlC { stroke-dasharray: 50 75 25 60; animation: swFlow 30s linear infinite; }
 
-      .m1 { animation: mission 16s cubic-bezier(0.22,1,0.36,1) 0s infinite; }
-      .m2 { animation: mission 16s cubic-bezier(0.22,1,0.36,1) -12s infinite; }
-      .m3 { animation: mission 16s cubic-bezier(0.22,1,0.36,1) -8s infinite; }
-      .m4 { animation: mission 16s cubic-bezier(0.22,1,0.36,1) -4s infinite; }
+      .breath { animation: brt 6.5s ease-in-out infinite; }
+      .beacon { transform-box: fill-box; transform-origin: center; animation: bcn 4.8s ease-in-out infinite; }
 
-      .blip1 { animation: blp 5.6s ease-out -0.8s infinite; }
-      .blip2 { animation: blp 5.6s ease-out -2.6s infinite; }
-      .blip3 { animation: blp 5.6s ease-out -4.2s infinite; }
+      /* Serene slow crossfade mission lines (calm 20s cycle, instant visibility at t=0!) */
+      .m1 { animation: calmFade 20s ease-in-out 0s infinite; }
+      .m2 { animation: calmFade 20s ease-in-out -15s infinite; }
+      .m3 { animation: calmFade 20s ease-in-out -10s infinite; }
+      .m4 { animation: calmFade 20s ease-in-out -5s infinite; }
 
-      @keyframes cw  { to { transform: rotate(360deg); } }
-      @keyframes ccw { to { transform: rotate(-360deg); } }
-      @keyframes pg  { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(3.0); opacity: 0; } }
-      @keyframes cp  { 0%, 100% { transform: scale(0.92); opacity: 0.82; } 50% { transform: scale(1.08); opacity: 1; } }
-      @keyframes sw  { 0% { transform: translateX(-260px); opacity: 0; } 20% { opacity: 1; } 48% { transform: translateX(1320px); opacity: 0; } 100% { transform: translateX(1320px); opacity: 0; } }
-      @keyframes blp { 0% { opacity: 1; } 30% { opacity: 0.15; } 100% { opacity: 0.15; } }
-      @keyframes mission {
-        0%, 20% { opacity: 1; transform: translateY(0px); }
-        25%, 94% { opacity: 0; transform: translateY(-28px); }
-        95% { opacity: 0; transform: translateY(28px); }
-        100% { opacity: 1; transform: translateY(0px); }
+      @keyframes twk { 0%, 100% { opacity: 0.18; } 50% { opacity: 0.88; } }
+      @keyframes swFlow { to { stroke-dashoffset: -520; } }
+      @keyframes brt { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+      @keyframes bcn { 0%, 100% { opacity: 0.5; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.12); } }
+      @keyframes calmFade {
+        0%, 20% { opacity: 1; }
+        25%, 95% { opacity: 0; }
+        100% { opacity: 1; }
       }
       
-      .sb_hero {
-        stroke-dasharray: 456.2 2802.6;
+      .cg_hero {
+        stroke-dasharray: 459.1 2820.3;
         stroke-dashoffset: 0;
-        animation: sbRun_hero 8.2s linear 0.00s infinite;
+        animation: cgOrb_hero 16.0s linear 0.00s infinite;
       }
-      @keyframes sbRun_hero {
+      @keyframes cgOrb_hero {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -3258.8; }
+        to { stroke-dashoffset: -3279.4; }
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; }
-        .m1 { opacity: 1 !important; transform: none !important; }
+        .m1 { opacity: 1 !important; }
         .m2, .m3, .m4 { opacity: 0 !important; }
       }
     </style>
   </defs>
 
   <g clip-path="url(#heroClip)">
-    <!-- Forged Carbon Fiber Base + Brushed Dark Titanium Wash -->
-    <rect width="1200" height="460" fill="url(#carbonHero)"/>
-    <rect width="1200" height="460" fill="url(#metalBg)"/>
+    <!-- Deep Natural Space Vacuum -->
+    <rect width="1200" height="460" fill="url(#spaceVoid)"/>
 
-    <!-- Tactical Spotlight Blooms (Cryo-Blue Right + Tungsten Forge Bottom-Left) -->
-    <ellipse cx="930" cy="230" rx="340" ry="260" fill="url(#cryoSpot)"/>
-    <ellipse cx="170" cy="400" rx="380" ry="200" fill="url(#tungstenSpot)"/>
+    <!-- Subtle Atmospheric Ice Mist Left + Gargantua Solar Halo Right -->
+    <ellipse cx="180" cy="390" rx="410" ry="220" fill="url(#iceMist)"/>
+    <ellipse cx="900" cy="232" rx="340" ry="270" fill="url(#gargGlow)" class="breath"/>
 
-    <!-- Perspective Avionics Deck Grid -->
-    <g><line x1="738" y1="320" x2="490" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="786" y1="320" x2="600" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="834" y1="320" x2="710" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="882" y1="320" x2="820" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="930" y1="320" x2="930" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="978" y1="320" x2="1040" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="1026" y1="320" x2="1150" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="1074" y1="320" x2="1260" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="1122" y1="320" x2="1370" y2="460" stroke="#00D4FF" stroke-opacity="0.1" stroke-width="1"/><line x1="650" y1="345" x2="1200" y2="345" stroke="#00D4FF" stroke-opacity="0.09" stroke-width="1"/><line x1="650" y1="372" x2="1200" y2="372" stroke="#00D4FF" stroke-opacity="0.09" stroke-width="1"/><line x1="650" y1="402" x2="1200" y2="402" stroke="#00D4FF" stroke-opacity="0.09" stroke-width="1"/><line x1="650" y1="434" x2="1200" y2="434" stroke="#00D4FF" stroke-opacity="0.09" stroke-width="1"/></g>
+    <!-- Natural Deep-Space Starfield -->
+    <g><circle class="tw1" cx="383.6" cy="185.8" r="1.20" fill="#F5E6CC"/>
+      <circle cx="824.6" cy="22.0" r="0.65" fill="#F5E6CC" opacity="0.70"/>
+      <circle cx="774.3" cy="268.6" r="0.65" fill="#F5E6CC" opacity="0.36"/>
+      <circle cx="122.4" cy="118.0" r="0.65" fill="#DCE9F5" opacity="0.57"/>
+      <circle class="tw2" cx="492.8" cy="186.1" r="0.65" fill="#F5E6CC"/>
+      <circle cx="769.4" cy="312.3" r="0.65" fill="#C7D8EB" opacity="0.53"/>
+      <circle cx="711.3" cy="26.1" r="0.65" fill="#EFE1C6" opacity="0.23"/>
+      <circle cx="256.9" cy="373.3" r="0.90" fill="#DCE9F5" opacity="0.41"/>
+      <circle class="tw3" cx="188.3" cy="80.8" r="0.65" fill="#DCE9F5"/>
+      <circle cx="34.4" cy="120.2" r="0.65" fill="#EFE1C6" opacity="0.71"/>
+      <circle cx="103.9" cy="358.1" r="0.65" fill="#F5E6CC" opacity="0.45"/>
+      <circle cx="1061.7" cy="55.9" r="0.90" fill="#C7D8EB" opacity="0.62"/>
+      <circle class="tw1" cx="809.2" cy="200.9" r="0.65" fill="#C7D8EB"/>
+      <circle cx="467.3" cy="364.4" r="1.55" fill="#F7F6F2" opacity="0.76"/>
+      <circle cx="422.7" cy="404.4" r="1.55" fill="#DCE9F5" opacity="0.42"/>
+      <circle cx="560.9" cy="406.6" r="1.55" fill="#C7D8EB" opacity="0.58"/>
+      <circle class="tw2" cx="35.4" cy="144.9" r="0.90" fill="#EFE1C6"/>
+      <circle cx="115.4" cy="34.6" r="0.65" fill="#C7D8EB" opacity="0.37"/>
+      <circle cx="624.5" cy="88.3" r="0.65" fill="#C7D8EB" opacity="0.59"/>
+      <circle cx="863.0" cy="409.7" r="0.65" fill="#DCE9F5" opacity="0.41"/>
+      <circle class="tw3" cx="27.2" cy="60.0" r="0.65" fill="#F5E6CC"/>
+      <circle cx="136.1" cy="316.4" r="1.55" fill="#F5E6CC" opacity="0.38"/>
+      <circle cx="334.3" cy="73.8" r="1.20" fill="#F5E6CC" opacity="0.47"/>
+      <circle cx="375.9" cy="444.4" r="0.65" fill="#F7F6F2" opacity="0.61"/>
+      <circle class="tw1" cx="373.1" cy="352.8" r="0.90" fill="#EFE1C6"/>
+      <circle cx="838.2" cy="76.6" r="0.65" fill="#EFE1C6" opacity="0.67"/>
+      <circle cx="525.0" cy="390.4" r="1.20" fill="#DCE9F5" opacity="0.41"/>
+      <circle cx="377.6" cy="38.8" r="0.90" fill="#EFE1C6" opacity="0.40"/>
+      <circle class="tw2" cx="1091.9" cy="64.3" r="0.65" fill="#DCE9F5"/>
+      <circle cx="259.3" cy="223.4" r="0.65" fill="#EFE1C6" opacity="0.56"/>
+      <circle cx="1159.1" cy="158.7" r="0.65" fill="#EFE1C6" opacity="0.76"/>
+      <circle cx="261.0" cy="388.0" r="0.65" fill="#F5E6CC" opacity="0.25"/>
+      <circle class="tw3" cx="419.5" cy="422.0" r="0.90" fill="#F5E6CC"/>
+      <circle cx="1027.1" cy="335.9" r="1.20" fill="#C7D8EB" opacity="0.63"/>
+      <circle cx="389.0" cy="405.3" r="0.90" fill="#C7D8EB" opacity="0.29"/>
+      <circle cx="450.3" cy="413.9" r="0.90" fill="#C7D8EB" opacity="0.25"/>
+      <circle class="tw1" cx="695.3" cy="310.0" r="0.90" fill="#DCE9F5"/>
+      <circle cx="1057.9" cy="264.3" r="0.65" fill="#EFE1C6" opacity="0.62"/>
+      <circle cx="1096.0" cy="241.0" r="0.90" fill="#EFE1C6" opacity="0.56"/>
+      <circle cx="506.7" cy="231.7" r="0.90" fill="#F7F6F2" opacity="0.28"/>
+      <circle class="tw2" cx="788.3" cy="199.1" r="1.55" fill="#F7F6F2"/>
+      <circle cx="307.6" cy="238.9" r="0.90" fill="#F5E6CC" opacity="0.34"/>
+      <circle cx="434.3" cy="202.9" r="0.65" fill="#F7F6F2" opacity="0.34"/>
+      <circle cx="587.3" cy="231.9" r="0.65" fill="#EFE1C6" opacity="0.43"/>
+      <circle class="tw3" cx="204.6" cy="377.5" r="0.65" fill="#F7F6F2"/>
+      <circle cx="699.9" cy="75.1" r="0.65" fill="#EFE1C6" opacity="0.22"/>
+      <circle cx="1009.9" cy="352.1" r="0.90" fill="#C7D8EB" opacity="0.71"/>
+      <circle cx="1088.5" cy="151.1" r="0.90" fill="#EFE1C6" opacity="0.75"/>
+      <circle cx="429.3" cy="272.2" r="0.90" fill="#F5E6CC" opacity="0.37"/>
+      <circle cx="705.1" cy="195.0" r="1.20" fill="#DCE9F5" opacity="0.74"/>
+      <circle cx="178.7" cy="333.2" r="0.65" fill="#DCE9F5" opacity="0.65"/>
+      <circle class="tw2" cx="443.0" cy="310.1" r="0.90" fill="#C7D8EB"/>
+      <circle cx="242.5" cy="95.6" r="0.90" fill="#C7D8EB" opacity="0.56"/>
+      <circle cx="774.7" cy="341.6" r="0.65" fill="#F5E6CC" opacity="0.62"/>
+      <circle class="tw3" cx="605.4" cy="161.5" r="0.65" fill="#F5E6CC"/>
+      <circle cx="987.9" cy="248.1" r="0.65" fill="#F7F6F2" opacity="0.41"/>
+      <circle cx="359.1" cy="235.9" r="0.65" fill="#DCE9F5" opacity="0.44"/>
+      <circle cx="522.9" cy="208.1" r="1.20" fill="#DCE9F5" opacity="0.32"/>
+      <circle class="tw1" cx="446.3" cy="258.8" r="0.65" fill="#DCE9F5"/>
+      <circle cx="141.8" cy="384.8" r="1.20" fill="#EFE1C6" opacity="0.26"/>
+      <circle cx="579.7" cy="39.0" r="0.65" fill="#C7D8EB" opacity="0.35"/>
+      <circle class="tw2" cx="419.6" cy="150.3" r="0.65" fill="#F7F6F2"/>
+      <circle cx="599.4" cy="27.2" r="0.90" fill="#DCE9F5" opacity="0.59"/>
+      <circle cx="308.3" cy="152.8" r="0.65" fill="#DCE9F5" opacity="0.48"/>
+      <circle cx="757.6" cy="427.2" r="0.65" fill="#EFE1C6" opacity="0.46"/>
+      <circle class="tw3" cx="1003.0" cy="144.3" r="0.65" fill="#DCE9F5"/>
+      <circle cx="269.1" cy="439.8" r="0.90" fill="#C7D8EB" opacity="0.59"/>
+      <circle cx="1179.5" cy="319.0" r="0.90" fill="#C7D8EB" opacity="0.61"/>
+      <circle cx="1059.1" cy="128.2" r="1.20" fill="#F7F6F2" opacity="0.49"/>
+      <circle class="tw1" cx="794.8" cy="282.6" r="1.55" fill="#EFE1C6"/>
+      <circle cx="411.9" cy="222.4" r="0.65" fill="#C7D8EB" opacity="0.38"/>
+      <circle cx="413.4" cy="33.1" r="0.65" fill="#DCE9F5" opacity="0.34"/>
+      <circle cx="970.4" cy="78.0" r="0.90" fill="#EFE1C6" opacity="0.78"/>
+      <circle class="tw2" cx="547.7" cy="337.2" r="1.20" fill="#DCE9F5"/>
+      <circle cx="578.7" cy="267.1" r="1.20" fill="#DCE9F5" opacity="0.50"/>
+      <circle cx="744.3" cy="264.6" r="1.20" fill="#C7D8EB" opacity="0.66"/>
+      <circle cx="503.2" cy="432.6" r="1.20" fill="#F7F6F2" opacity="0.46"/>
+      <circle class="tw3" cx="578.4" cy="271.5" r="0.65" fill="#F7F6F2"/>
+      <circle cx="49.8" cy="320.8" r="0.65" fill="#EFE1C6" opacity="0.25"/>
+      <circle cx="674.4" cy="352.6" r="0.65" fill="#C7D8EB" opacity="0.59"/>
+      <circle class="tw1" cx="284.0" cy="432.2" r="0.90" fill="#EFE1C6"/>
+      <circle cx="738.9" cy="115.9" r="1.20" fill="#DCE9F5" opacity="0.58"/>
+      <circle cx="775.6" cy="244.3" r="0.65" fill="#C7D8EB" opacity="0.57"/>
+      <circle cx="578.6" cy="370.5" r="1.20" fill="#C7D8EB" opacity="0.74"/>
+      <circle class="tw2" cx="784.9" cy="440.1" r="0.65" fill="#EFE1C6"/>
+      <circle cx="478.4" cy="331.5" r="1.55" fill="#EFE1C6" opacity="0.30"/>
+      <circle cx="370.5" cy="382.6" r="0.65" fill="#F5E6CC" opacity="0.23"/>
+      <circle cx="387.5" cy="407.3" r="0.65" fill="#C7D8EB" opacity="0.25"/>
+      <circle cx="243.2" cy="226.9" r="0.90" fill="#F5E6CC" opacity="0.32"/>
+      <circle cx="1168.3" cy="357.7" r="0.65" fill="#F7F6F2" opacity="0.25"/></g>
 
-    <!-- Diagonal Stealth Armor Structural Seam Lines -->
-    <path d="M0 90 H54 L76 68 H640" fill="none" stroke="#1E293B" stroke-width="1"/>
-    <path d="M620 460 L672 408 H1200" fill="none" stroke="#1E293B" stroke-width="1"/>
+    <!-- Distant Subtle Inclined Orbital Trajectory -->
+    <use href="#endOrbit" fill="none" stroke="#9DC0DF" stroke-opacity="0.11" stroke-width="0.9" stroke-dasharray="3 7"/>
 
-    <!-- High-Speed Machined Metal Glint Sweep -->
-    <g class="metalSweep">
-      <polygon points="0,0 130,0 35,460 -95,460" fill="url(#steelSheen)"/>
+    <!-- GARGANTUA BLACK HOLE: Layer 1 (Back Disk & Lensed Einstein Halos) -->
+    
+      <g transform="rotate(-11 900 232)">
+        <!-- Back half of wide disk -->
+        <path d="M672,238 C780,202 1020,202 1128,238" fill="none" stroke="url(#diskAura)" stroke-width="22" stroke-linecap="round" opacity="0.45" filter="url(#diskBlur)"/>
+        <!-- Warped upper gravitational lensing arch (iconic Gargantua top halo!) -->
+        <path d="M756,234 C768,118 1032,118 1044,234" fill="none" stroke="url(#lensGold)" stroke-width="22" opacity="0.34" filter="url(#diskBlur)"/>
+        <path d="M784,234 C796,124 1004,124 1016,234" fill="none" stroke="url(#lensBright)" stroke-width="6.5" opacity="0.82" filter="url(#softGlow)"/>
+        <path class="swirlB" d="M802,234 C812,134 988,134 998,234" fill="none" stroke="#FFF8E7" stroke-width="2" opacity="0.88"/>
+        <!-- Warped lower gravitational lensing underside arch -->
+        <path d="M782,236 C800,336 1000,336 1018,236" fill="none" stroke="url(#lensGold)" stroke-width="15" opacity="0.28" filter="url(#diskBlur)"/>
+        <path d="M804,236 C818,326 982,326 996,236" fill="none" stroke="url(#lensBright)" stroke-width="4" opacity="0.68" filter="url(#softGlow)"/>
+      </g>
+
+    <!-- GARGANTUA BLACK HOLE: Layer 2 (Photon Ring & Velvety Black Event Horizon) -->
+    <circle cx="900" cy="232" r="74" fill="url(#photonRim)"/>
+    <circle cx="900" cy="232" r="61" fill="#010203"/>
+    <circle cx="900" cy="232" r="62.2" fill="none" stroke="#FFF4DC" stroke-opacity="0.65" stroke-width="1.1"/>
+
+    <!-- GARGANTUA BLACK HOLE: Layer 3 (Front Luminous Accretion Disk Crossing Horizon) -->
+    
+      <g transform="rotate(-11 900 232)">
+        <!-- Soft glowing warm accretion mist crossing in front -->
+        <path d="M672,238 C780,276 1020,276 1128,238" fill="none" stroke="url(#diskAura)" stroke-width="26" stroke-linecap="round" opacity="0.52" filter="url(#diskBlur)"/>
+        <path d="M690,236 C792,267 1008,267 1110,236" fill="none" stroke="url(#diskCore)" stroke-width="9" stroke-linecap="round" opacity="0.88" filter="url(#softGlow)"/>
+        <path class="swirlA" d="M696,235 C798,263 1002,263 1104,235" fill="none" stroke="#FFF9EB" stroke-width="2.6" stroke-linecap="round" opacity="0.92"/>
+        <path class="swirlB" d="M718,241 C814,268 986,268 1082,241" fill="none" stroke="#F5D08A" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+        <path class="swirlC" d="M746,245 C828,266 972,266 1054,245" fill="none" stroke="#E09F50" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+      </g>
+
+    <!-- Tiny Glowing Distant Explorer / Satellite Drifting Effortlessly on Orbit -->
+    <g filter="url(#softGlow)">
+      <circle r="2.6" fill="#FAF8F4">
+        <animateMotion dur="38s" begin="-14s" repeatCount="indefinite"><mpath href="#endOrbit"/></animateMotion>
+      </circle>
     </g>
 
-    <!-- RIGHT STAGE: GOD-LEVEL ARMORED ARC-REACTOR TURBINE & TACTICAL RADAR HUD -->
+    <!-- Subtle Astronomical Coordinates -->
+    <text x="1152" y="46" text-anchor="end" fill="#5D6B7A" class="mono" font-size="9.5" letter-spacing="2">17.385°N · 78.487°E</text>
+    <text x="1152" y="424" text-anchor="end" fill="#4B5765" class="mono" font-size="9" letter-spacing="2.4">DEEP SPACE TELEMETRY // HORIZON</text>
+
+    <!-- LEFT: Serene Interstellar Cinema Typography -->
     <g>
-      <!-- Outer Precision Compass Bezel -->
-      <g class="rotCW"><line x1="1082.0" y1="230.0" x2="1099.0" y2="230.0" stroke="#FFB020" stroke-opacity="0.85" stroke-width="1.8"/><line x1="1089.4" y1="243.9" x2="1098.4" y2="244.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1087.6" y1="257.8" x2="1096.4" y2="259.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1084.5" y1="271.4" x2="1093.2" y2="273.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1080.4" y1="284.7" x2="1088.8" y2="287.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1075.0" y1="297.6" x2="1083.2" y2="301.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1061.6" y1="306.0" x2="1076.4" y2="314.5" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="1061.1" y1="321.8" x2="1068.4" y2="326.9" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1052.6" y1="332.8" x2="1059.5" y2="338.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1043.1" y1="343.1" x2="1049.5" y2="349.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1032.8" y1="352.6" x2="1038.6" y2="359.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1021.8" y1="361.1" x2="1026.9" y2="368.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1006.0" y1="361.6" x2="1014.5" y2="376.4" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="997.6" y1="375.0" x2="1001.4" y2="383.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="984.7" y1="380.4" x2="987.8" y2="388.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="971.4" y1="384.5" x2="973.7" y2="393.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="957.8" y1="387.6" x2="959.3" y2="396.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="943.9" y1="389.4" x2="944.7" y2="398.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="930.0" y1="382.0" x2="930.0" y2="399.0" stroke="#FFB020" stroke-opacity="0.85" stroke-width="1.8"/><line x1="916.1" y1="389.4" x2="915.3" y2="398.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="902.2" y1="387.6" x2="900.7" y2="396.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="888.6" y1="384.5" x2="886.3" y2="393.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="875.3" y1="380.4" x2="872.2" y2="388.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="862.4" y1="375.0" x2="858.6" y2="383.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="854.0" y1="361.6" x2="845.5" y2="376.4" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="838.2" y1="361.1" x2="833.1" y2="368.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="827.2" y1="352.6" x2="821.4" y2="359.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="816.9" y1="343.1" x2="810.5" y2="349.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="807.4" y1="332.8" x2="800.5" y2="338.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="798.9" y1="321.8" x2="791.6" y2="326.9" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="798.4" y1="306.0" x2="783.6" y2="314.5" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="785.0" y1="297.6" x2="776.8" y2="301.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="779.6" y1="284.7" x2="771.2" y2="287.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="775.5" y1="271.4" x2="766.8" y2="273.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="772.4" y1="257.8" x2="763.6" y2="259.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="770.6" y1="243.9" x2="761.6" y2="244.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="778.0" y1="230.0" x2="761.0" y2="230.0" stroke="#FFB020" stroke-opacity="0.85" stroke-width="1.8"/><line x1="770.6" y1="216.1" x2="761.6" y2="215.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="772.4" y1="202.2" x2="763.6" y2="200.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="775.5" y1="188.6" x2="766.8" y2="186.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="779.6" y1="175.3" x2="771.2" y2="172.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="785.0" y1="162.4" x2="776.8" y2="158.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="798.4" y1="154.0" x2="783.6" y2="145.5" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="798.9" y1="138.2" x2="791.6" y2="133.1" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="807.4" y1="127.2" x2="800.5" y2="121.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="816.9" y1="116.9" x2="810.5" y2="110.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="827.2" y1="107.4" x2="821.4" y2="100.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="838.2" y1="98.9" x2="833.1" y2="91.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="854.0" y1="98.4" x2="845.5" y2="83.6" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="862.4" y1="85.0" x2="858.6" y2="76.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="875.3" y1="79.6" x2="872.2" y2="71.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="888.6" y1="75.5" x2="886.3" y2="66.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="902.2" y1="72.4" x2="900.7" y2="63.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="916.1" y1="70.6" x2="915.3" y2="61.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="930.0" y1="78.0" x2="930.0" y2="61.0" stroke="#FFB020" stroke-opacity="0.85" stroke-width="1.8"/><line x1="943.9" y1="70.6" x2="944.7" y2="61.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="957.8" y1="72.4" x2="959.3" y2="63.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="971.4" y1="75.5" x2="973.7" y2="66.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="984.7" y1="79.6" x2="987.8" y2="71.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="997.6" y1="85.0" x2="1001.4" y2="76.8" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1006.0" y1="98.4" x2="1014.5" y2="83.6" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="1021.8" y1="98.9" x2="1026.9" y2="91.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1032.8" y1="107.4" x2="1038.6" y2="100.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1043.1" y1="116.9" x2="1049.5" y2="110.5" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1052.6" y1="127.2" x2="1059.5" y2="121.4" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1061.1" y1="138.2" x2="1068.4" y2="133.1" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1061.6" y1="154.0" x2="1076.4" y2="145.5" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="1.8"/><line x1="1075.0" y1="162.4" x2="1083.2" y2="158.6" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1080.4" y1="175.3" x2="1088.8" y2="172.2" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1084.5" y1="188.6" x2="1093.2" y2="186.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1087.6" y1="202.2" x2="1096.4" y2="200.7" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/><line x1="1089.4" y1="216.1" x2="1098.4" y2="215.3" stroke="#475569" stroke-opacity="0.35" stroke-width="0.9"/></g>
-      <circle cx="930" cy="230" r="144" fill="#06090F" fill-opacity="0.65" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Calm Status Capsule -->
+      <rect x="64" y="46" width="356" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.035" stroke="#DCE9F5" stroke-opacity="0.14"/>
+      <circle class="beacon" cx="84" cy="61" r="3.6" fill="#E8B872" filter="url(#softGlow)"/>
+      <text x="98" y="65" fill="#D5DFE9" class="mono" font-size="10.2" letter-spacing="1.4">HYDERABAD, IN  ·  OPEN TO ROLES</text>
 
-      <!-- Crosshair Axis & Range Rings -->
-      <g stroke="#00D4FF" stroke-opacity="0.16" stroke-width="1" fill="none">
-        <circle cx="930" cy="230" r="118"/>
-        <circle cx="930" cy="230" r="76"/>
-        <line x1="776" y1="230" x2="1084" y2="230"/>
-        <line x1="930" y1="76" x2="930" y2="384"/>
-      </g>
+      <!-- Monumental Wide-Tracked Display Name -->
+      <text x="62" y="158" fill="url(#starText)" class="sans" font-size="56" font-weight="700" letter-spacing="1.8">VISHNU PHANI</text>
+      <text x="62" y="220" fill="url(#starText)" class="sans" font-size="60" font-weight="800" letter-spacing="2.2">GATTU<tspan fill="#E8B872">.</tspan></text>
 
-      <!-- Live Sweeping Tactical Radar Beam -->
-      <g class="rotFast">
-        <path d="M930,230 L1080,230 A150,150 0 0,0 1041.5,129.6 Z" fill="url(#radarGrad)"/>
-        <line x1="930" y1="230" x2="1080" y2="230" stroke="#00D4FF" stroke-width="2" filter="url(#glowSoft)"/>
-      </g>
-
-      <!-- Target Lock Radar Blips -->
-      <g filter="url(#glowSoft)">
-        <circle class="blip1" cx="1026" cy="168" r="4" fill="#00E676"/>
-        <circle class="blip2" cx="822" cy="182" r="4" fill="#FFB020"/>
-        <circle class="blip3" cx="994" cy="328" r="4" fill="#00D4FF"/>
-      </g>
-
-      <!-- Counter-Rotating Machined Stator Turbine Blades -->
-      <g class="rotCCW"><polygon points="1012.0,230.0 1044.0,230.0 1042.6,247.8 1011.0,242.8" fill="#1E293B" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="1007.1,258.0 1037.1,269.0 1029.7,285.3 1001.7,269.8" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="992.8,282.7 1017.3,303.3 1004.8,316.0 983.8,291.9" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="971.0,301.0 987.0,328.7 970.9,336.4 959.4,306.6" fill="#0F172A" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="944.2,310.8 949.8,342.3 932.0,344.0 931.4,312.0" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="915.8,310.8 910.2,342.3 892.9,337.8 903.3,307.5" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="889.0,301.0 873.0,328.7 858.3,318.6 878.4,293.7" fill="#1E293B" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="867.2,282.7 842.7,303.3 832.3,288.7 859.7,272.2" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="852.9,258.0 822.9,269.0 818.1,251.8 849.5,245.6" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="848.0,230.0 816.0,230.0 817.4,212.2 849.0,217.2" fill="#0F172A" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="852.9,202.0 822.9,191.0 830.3,174.7 858.3,190.2" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="867.2,177.3 842.7,156.7 855.2,144.0 876.2,168.1" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="889.0,159.0 873.0,131.3 889.1,123.6 900.6,153.4" fill="#1E293B" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="915.8,149.2 910.2,117.7 928.0,116.0 928.6,148.0" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="944.2,149.2 949.8,117.7 967.1,122.2 956.7,152.5" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="971.0,159.0 987.0,131.3 1001.7,141.4 981.6,166.3" fill="#0F172A" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1"/><polygon points="992.8,177.3 1017.3,156.7 1027.7,171.3 1000.3,187.8" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/><polygon points="1007.1,202.0 1037.1,191.0 1041.9,208.2 1010.5,214.4" fill="#0F172A" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/></g>
-
-      <!-- Segmented Heavy Titanium Armor Arcs -->
-      <g class="rotCW">
-      <circle cx="930" cy="230" r="134" fill="none" stroke="#00D4FF" stroke-opacity="0.72" stroke-width="3.2" stroke-dasharray="90 24 35 24 70 40"/>
-      <circle cx="930" cy="230" r="126" fill="none" stroke="#FFB020" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="40 16 12 16"/></g>
-
-      <!-- Armored Hexagonal Reactor Housing -->
-      <g class="rotHex">
-        <polygon points="978.5,202.0 978.5,258.0 930.0,286.0 881.5,258.0 881.5,202.0 930.0,174.0" fill="#0B111C" stroke="#00D4FF" stroke-opacity="0.85" stroke-width="2"/>
-        <polygon points="964.0,230.0 947.0,259.4 913.0,259.4 896.0,230.0 913.0,200.6 947.0,200.6" fill="#061422" stroke="#FFB020" stroke-opacity="0.85" stroke-width="1.5"/>
-      </g>
-
-      <!-- Pulsing Cryo-Plasma Reactor Core -->
-      <circle class="corePulse" cx="930" cy="230" r="26" fill="url(#corePlasma)" filter="url(#glowHeavy)"/>
-      <circle cx="930" cy="230" r="8" fill="#FFFFFF" filter="url(#glowSoft)"/>
-
-      <!-- HUD Azimuth Coordinates -->
-      <text x="930" y="44" text-anchor="middle" fill="#64748B" class="mono" font-size="9.5" font-weight="700" letter-spacing="2">CORE.TURBINE // 000° N</text>
-      <text x="930" y="428" text-anchor="middle" fill="#64748B" class="mono" font-size="9.5" font-weight="700" letter-spacing="2">LOCKED // 17.385°N  78.487°E</text>
-    </g>
-
-    <!-- LEFT STAGE: HEAVY TITANIUM ENGINEERING COMMAND HEADER -->
-    <g>
-      <!-- Top Tactical Status Plate -->
-      <path d="M72.00,38.00 H434.00 L442.00,46.00 V60.00 L434.00,68.00 H72.00 L64.00,60.00 V46.00 Z" fill="#0D1219" stroke="#00E676" stroke-opacity="0.48" stroke-width="1.1"/>
-      <circle class="ping" cx="84" cy="53" r="3.8" fill="#00E676"/>
-      <circle cx="84" cy="53" r="3.5" fill="#00E676" filter="url(#glowSoft)"/>
-      <text x="98" y="57" fill="#D1FAE5" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">SYS.ONLINE // HYDERABAD, IN · OPEN TO ROLES</text>
-
-      <!-- Heavy Machined Titanium Display Name -->
-      <text x="62" y="152" fill="url(#titaniumText)" class="disp" font-size="60" font-weight="900" letter-spacing="-1.6">VISHNU PHANI</text>
-      <text x="62" y="218" fill="url(#titaniumText)" class="disp" font-size="66" font-weight="900" letter-spacing="-2">GATTU<tspan fill="#FF6B00" filter="url(#glowSoft)"> //</tspan></text>
-
-      <!-- Crisp Tactical Rank Subtitle -->
-      <text x="64" y="254" fill="#94A3B8" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4">
-        AI/ML ARCHITECT <tspan fill="#FF6B00">·</tspan> FULL-STACK <tspan fill="#FF6B00">·</tspan> <tspan fill="#FFB020">5× PATENTS</tspan> <tspan fill="#FF6B00">·</tspan> <tspan fill="#00D4FF">IEEE AUTHOR</tspan>
+      <!-- Serene Subtitle -->
+      <text x="64" y="256" fill="#9EB0C4" class="sans" font-size="14.5" font-weight="500" letter-spacing="0.8">
+        AI/ML Systems Architect <tspan fill="#526173">·</tspan> Full-Stack Engineer <tspan fill="#526173">·</tspan> <tspan fill="#E8B872">5× Patents</tspan> <tspan fill="#526173">·</tspan> <tspan fill="#C4D9EC">IEEE Author</tspan>
       </text>
 
-      <!-- Molten Tungsten Divider Line -->
-      <line x1="64" y1="274" x2="600" y2="274" stroke="url(#tungstenRule)" stroke-width="2"/>
+      <!-- Delicate Starlight Horizon Hairline -->
+      <line x1="64" y1="276" x2="570" y2="276" stroke="url(#calmRule)" stroke-width="1.2"/>
 
-      <!-- Tactical Mission Telemetry Ticker -->
-      <path d="M72.00,290.00 H622.00 L630.00,298.00 V326.00 L622.00,334.00 H72.00 L64.00,326.00 V298.00 Z" fill="#0A0E15" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="64" y="298" width="4" height="28" fill="#FF6B00" filter="url(#glowSoft)"/>
-      <g clip-path="url(#feedClip)" class="mono" font-size="12.5" font-weight="700" fill="#F1F5F9">
-        <text class="m1" x="82" y="317"><tspan fill="#00D4FF">&gt;&gt;</tspan> CLINICAL DIGITAL TWINS  ·  7-ODE &amp; KALMAN SOLVERS</text>
-        <text class="m2" x="82" y="317"><tspan fill="#00D4FF">&gt;&gt;</tspan> BIOMETRIC NEURAL VISION  ·  512-D ARCFACE &amp; FAISS</text>
-        <text class="m3" x="82" y="317"><tspan fill="#FFB020">&gt;&gt;</tspan> AGENTIC COMPLIANCE KERNEL  ·  3-VALUED LOGIC</text>
-        <text class="m4" x="82" y="317"><tspan fill="#00E676">&gt;&gt;</tspan> FULL-STACK PRODUCTION  ·  RESEARCH -&gt; SHIP</text>
+      <!-- Calm Crossfading Focus Statement -->
+      <g class="sans" font-size="16.5" font-weight="400" fill="#E9EEF4" letter-spacing="0.3">
+        <text class="m1" x="64" y="312">Engineering Clinical Digital Twins &amp; 7-ODE Solvers</text>
+        <text class="m2" x="64" y="312">Building 512-D Biometric Vision &amp; rPPG Anti-Spoofing</text>
+        <text class="m3" x="64" y="312">Architecting Multi-Agent 3-Valued Logic Kernels</text>
+        <text class="m4" x="64" y="312">Taking First-Principles Research to Deployed Systems</text>
       </g>
 
-      <!-- Machined Engineering Spec Bar -->
-      <g transform="translate(64, 356)" class="mono" font-size="10.2" font-weight="700">
-        <path d="M7.00,0.00 H167.00 L174.00,7.00 V25.00 L167.00,32.00 H7.00 L0.00,25.00 V7.00 Z" fill="#0E131B" stroke="#FFB020" stroke-opacity="0.5"/>
-        <text x="87" y="19.5" text-anchor="middle" fill="#FDE68A">5× INDIAN PATENTS</text>
-
-        <path d="M193.00,0.00 H347.00 L354.00,7.00 V25.00 L347.00,32.00 H193.00 L186.00,25.00 V7.00 Z" fill="#0E131B" stroke="#00D4FF" stroke-opacity="0.5"/>
-        <text x="270" y="19.5" text-anchor="middle" fill="#BAE6FD">IEEE IC4-2027</text>
-
-        <path d="M373.00,0.00 H559.00 L566.00,7.00 V25.00 L559.00,32.00 H373.00 L366.00,25.00 V7.00 Z" fill="#0E131B" stroke="#00E676" stroke-opacity="0.5"/>
-        <text x="466" y="19.5" text-anchor="middle" fill="#A7F3D0">9.33 CGPA · VNR VJIET</text>
-      </g>
-
-      <text x="64" y="422" fill="#475569" class="mono" font-size="10" font-weight="700" letter-spacing="2.4">FIRST PRINCIPLES  //  ENGINEERED FOR REAL-WORLD DOMINANCE</text>
+      <!-- Quiet Minimalist Credentials Line -->
+      <text x="64" y="376" fill="#7D8C9E" class="mono" font-size="10.2" letter-spacing="2.4">RESEARCH  ·  ARCHITECT  ·  SHIP</text>
+      <text x="64" y="398" fill="#546273" class="mono" font-size="9.8" letter-spacing="1.4">B.TECH CSE (DATA SCIENCE) · VNR VJIET · 9.33 CGPA</text>
     </g>
 
     
-    <g fill="none" stroke="#00D4FF" stroke-opacity="0.55" stroke-width="1.5">
-      <path d="M40,6 H24 L6,24 V40"/>
-      <path d="M1160,6 H1176 L1194,24 V40"/>
-      <path d="M40,454 H24 L6,436 V420"/>
-      <path d="M1160,454 H1176 L1194,436 V420"/>
-    </g>
-    
-    <path d="M22.50,1.50 H1177.50 L1198.50,22.50 V437.50 L1177.50,458.50 H22.50 L1.50,437.50 V22.50 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
-    <path class="sb_hero" d="M22.50,1.50 H1177.50 L1198.50,22.50 V437.50 L1177.50,458.50 H22.50 L1.50,437.50 V22.50 Z" fill="none" stroke="url(#sbG_hero)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
+    <path d="M20.00,1.00 H1180.00 A19.00,19.00 0 0 1 1199.00,20.00 V440.00 A19.00,19.00 0 0 1 1180.00,459.00 H20.00 A19.00,19.00 0 0 1 1.00,440.00 V20.00 A19.00,19.00 0 0 1 20.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
+    <path class="cg_hero" d="M20.00,1.00 H1180.00 A19.00,19.00 0 0 1 1199.00,20.00 V440.00 A19.00,19.00 0 0 1 1180.00,459.00 H20.00 A19.00,19.00 0 0 1 1.00,440.00 V20.00 A19.00,19.00 0 0 1 20.00,1.00 Z" fill="none" stroke="url(#cg_hero)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
   </g>
 </svg>

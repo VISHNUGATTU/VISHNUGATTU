@@ -1,54 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" role="img" aria-label="REPOSITORIES">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" role="img" aria-label="Repositories">
   <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A0E16"/><stop offset="100%" stop-color="#05070C"/></linearGradient>
+    <radialGradient id="am" cx="16%" cy="50%" r="54%"><stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.14"/><stop offset="100%" stop-color="#05070C" stop-opacity="0"/></radialGradient>
+    <clipPath id="cl"><rect width="240" height="56" rx="14"/></clipPath>
     
-    <pattern id="cd3" width="8" height="8" patternUnits="userSpaceOnUse">
-      <rect width="8" height="8" fill="#060709"/>
-      <path d="M0,4 L4,0 L8,4 L4,8 Z" fill="#11151B" fill-opacity="0.55"/>
-      <path d="M0,0 L4,4 L0,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
-    </pattern>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1218" stop-opacity="0.9"/><stop offset="100%" stop-color="#06080B" stop-opacity="0.96"/></linearGradient>
-    <clipPath id="cl"><path d="M11.00,0.00 H229.00 L240.00,11.00 V45.00 L229.00,56.00 H11.00 L0.00,45.00 V11.00 Z"/></clipPath>
-    
-    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    
-    <linearGradient id="sbG_dk3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="239" y2="55">
-      <stop offset="0%" stop-color="#FFB020"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#FFB020"/>
+    <linearGradient id="cg_dk3" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="239" y2="55">
+      <stop offset="0%" stop-color="#9DC0DF" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F7F6F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE9F5" stop-opacity="0.7"/>
     </linearGradient>
     <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace; }
-      .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
-      .sh { animation: shRun 6s ease-in-out -3.9s infinite; }
-      @keyframes shRun { 0% { transform: translateX(-80px); opacity:0; } 22% { opacity:0.65; } 52% { transform: translateX(300px); opacity:0; } 100% { transform: translateX(300px); opacity:0; } }
       
-      .sb_dk3 {
-        stroke-dasharray: 123.3 437.2;
+      .cg_dk3 {
+        stroke-dasharray: 101.1 460.6;
         stroke-dashoffset: 0;
-        animation: sbRun_dk3 6.7s linear -3.60s infinite;
+        animation: cgOrb_dk3 14.3s linear -6.60s infinite;
       }
-      @keyframes sbRun_dk3 {
+      @keyframes cgOrb_dk3 {
         from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: -560.6; }
+        to { stroke-dashoffset: -561.7; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g clip-path="url(#cl)">
-    <rect width="240" height="56" fill="url(#cd3)"/>
     <rect width="240" height="56" fill="url(#bg)"/>
-    <rect class="sh" x="0" y="0" width="48" height="56" fill="#FFFFFF" fill-opacity="0.06" transform="skewX(-20)"/>
+    <rect width="240" height="56" fill="url(#am)"/>
+    <circle cx="196" cy="14" r="0.8" fill="#F5F3EE" opacity="0.45"/>
+    <circle cx="218" cy="42" r="0.7" fill="#DCE9F5" opacity="0.35"/>
+    <circle cx="28" cy="28" r="13.5" fill="#9DC0DF" fill-opacity="0.1" stroke="#9DC0DF" stroke-opacity="0.5" stroke-width="1"/>
+            <path fill="#F5F3EE" d="M28 18 C22.5 18 18 22.5 18 28 C18 32.4 20.8 36.1 24.8 37.4 C25.3 37.5 25.5 37.2 25.5 36.9 V35.1 C22.7 35.7 22.1 33.8 22.1 33.8 C21.7 32.6 21 32.3 21 32.3 C20.1 31.7 21.1 31.7 21.1 31.7 C22.1 31.8 22.6 32.8 22.6 32.8 C23.5 34.3 24.9 33.9 25.5 33.6 C25.6 32.9 25.9 32.5 26.2 32.2 C24 31.9 21.6 31.1 21.6 27.3 C21.6 26.2 22 25.4 22.6 24.7 C22.5 24.4 22.2 23.4 22.7 22 C22.7 22 23.6 21.7 25.5 23 C26.3 22.8 27.1 22.7 28 22.7 C28.9 22.7 29.7 22.8 30.5 23 C32.4 21.7 33.3 22 33.3 22 C33.8 23.4 33.5 24.4 33.4 24.7 C34 25.4 34.4 26.2 34.4 27.3 C34.4 31.1 32 31.9 29.8 32.2 C30.2 32.5 30.5 33.2 30.5 34.1 V36.9 C30.5 37.2 30.7 37.5 31.2 37.4 C35.2 36.1 38 32.4 38 28 C38 22.5 33.5 18 28 18 Z"/>
+    <text x="54" y="25" fill="#F5F3EE" class="sans" font-size="13.5" font-weight="600">Repositories</text>
+    <text x="54" y="41" fill="#8292A6" class="mono" font-size="9.4">github.com/VISHNUGATTU</text>
+    <text x="220" y="32" text-anchor="end" fill="#9DC0DF" class="sans" font-size="13" opacity="0.85">↗</text>
     
-            <path d="M12,18 L18,12 H38 L44,18 V38 L38,44 H18 L12,38 Z" fill="#FFB020" fill-opacity="0.14" stroke="#FFB020" stroke-width="1.3"/>
-            <path fill="#FFFFFF" d="M28 17.5 C22.2 17.5 17.5 22.2 17.5 28 C17.5 32.6 20.5 36.5 24.7 37.9 C25.2 38 25.4 37.7 25.4 37.4 V35.5 C22.5 36.1 21.9 34.1 21.9 34.1 C21.4 32.9 20.7 32.6 20.7 32.6 C19.8 32 20.8 32 20.8 32 C21.8 32.1 22.4 33.1 22.4 33.1 C23.3 34.7 24.8 34.2 25.4 33.9 C25.5 33.2 25.8 32.8 26.1 32.5 C23.8 32.2 21.3 31.3 21.3 27.3 C21.3 26.2 21.7 25.3 22.4 24.6 C22.3 24.3 21.9 23.2 22.5 21.8 C22.5 21.8 23.4 21.5 25.4 22.8 C26.2 22.6 27.1 22.5 28 22.5 C28.9 22.5 29.8 22.6 30.6 22.8 C32.6 21.5 33.5 21.8 33.5 21.8 C34.1 23.2 33.7 24.3 33.6 24.6 C34.3 25.3 34.7 26.2 34.7 27.3 C34.7 31.3 32.2 32.2 29.9 32.5 C30.3 32.8 30.6 33.5 30.6 34.5 V37.4 C30.6 37.7 30.8 38 31.3 37.9 C35.5 36.5 38.5 32.6 38.5 28 C38.5 22.2 33.8 17.5 28 17.5 Z"/>
-    <text x="54" y="25" fill="#F8FAFC" class="mono" font-size="11.5" font-weight="800" letter-spacing="0.9">REPOSITORIES</text>
-    <text x="54" y="41" fill="#94A3B8" class="mono" font-size="9.2">github.com/VISHNUGATTU</text>
-    <path d="M214,22 L222,28 L214,34" fill="none" stroke="#FFB020" stroke-width="2" stroke-linecap="square"/>
-    
-    <path d="M11.00,1.00 H229.00 L239.00,11.00 V45.00 L229.00,55.00 H11.00 L1.00,45.00 V11.00 Z" fill="none" stroke="#2A323D" stroke-width="1.2"/>
-    <path class="sb_dk3" d="M11.00,1.00 H229.00 L239.00,11.00 V45.00 L229.00,55.00 H11.00 L1.00,45.00 V11.00 Z" fill="none" stroke="url(#sbG_dk3)" stroke-width="2.1" stroke-linecap="square" filter="url(#glowSoft)"/>
+    <path d="M14.00,1.00 H226.00 A13.00,13.00 0 0 1 239.00,14.00 V42.00 A13.00,13.00 0 0 1 226.00,55.00 H14.00 A13.00,13.00 0 0 1 1.00,42.00 V14.00 A13.00,13.00 0 0 1 14.00,1.00 Z" fill="none" stroke="rgba(218,230,244,0.11)" stroke-width="1"/>
+    <path class="cg_dk3" d="M14.00,1.00 H226.00 A13.00,13.00 0 0 1 239.00,14.00 V42.00 A13.00,13.00 0 0 1 226.00,55.00 H14.00 A13.00,13.00 0 0 1 1.00,42.00 V14.00 A13.00,13.00 0 0 1 14.00,1.00 Z" fill="none" stroke="url(#cg_dk3)" stroke-width="1.35" stroke-linecap="round" opacity="0.82"/>
   </g>
 </svg>
