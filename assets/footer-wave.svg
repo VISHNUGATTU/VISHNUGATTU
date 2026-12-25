@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-labelledby="footTitle footDesc">
+  <title id="footTitle">Research, Architect, Ship — Vishnu Phani Gattu</title>
+  <desc id="footDesc">Animated kinetic aurora wave and luminous neural signal footer for Vishnu Phani Gattu.</desc>
+
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0C1326"/>
+      <stop offset="100%" stop-color="#061724"/>
+    </linearGradient>
+
+    <linearGradient id="waveA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="waveB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <linearGradient id="sigLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+
+    <filter id="fGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="footClip"><rect width="1200" height="152" rx="18"/></clipPath>
+
+    <path id="footCircuit" d="M0 76 H175 L220 44 H322 L364 76 H836 L878 44 H980 L1025 76 H1200"/>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      .w-slow { animation: waveDrift 14s linear infinite; }
+      .w-fast { animation: waveDriftRev 10s linear infinite; }
+      .c-dash { stroke-dasharray: 8 14; animation: cFlow 4.5s linear infinite; }
+      .b-dot  { transform-box: fill-box; transform-origin: center; animation: bBeat 2.8s ease-in-out infinite; }
+
+      @keyframes waveDrift { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+      @keyframes waveDriftRev { from { transform: translateX(-600px); } to { transform: translateX(0); } }
+      @keyframes cFlow { to { stroke-dashoffset: -88; } }
+      @keyframes bBeat { 0%, 100% { transform: scale(0.85); opacity: 0.45; } 50% { transform: scale(1.22); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="152" fill="url(#fBg)"/>
+
+    <!-- Dual Seamless Looping Aurora Waves -->
+    <g class="w-slow">
+      <path d="M0 104 Q150 72 300 104 T600 104 T900 104 T1200 104 T1500 104 T1800 104 V152 H0 Z" fill="url(#waveA)"/>
+    </g>
+    <g class="w-fast">
+      <path d="M0 116 Q150 90 300 116 T600 116 T900 116 T1200 116 T1500 116 T1800 116 V152 H0 Z" fill="url(#waveB)"/>
+    </g>
+
+    <!-- Circuit Signal Backbone -->
+    <use href="#footCircuit" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.4"/>
+    <use href="#footCircuit" class="c-dash" fill="none" stroke="url(#sigLine)" stroke-width="2" filter="url(#fGlow)"/>
+
+    <!-- Traveling photon -->
+    <circle r="4" fill="#67E8F9" filter="url(#fGlow)">
+      <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#footCircuit"/></animateMotion>
+    </circle>
+
+    <!-- Pulsing Circuit Junction Nodes -->
+    <g fill="#A5F3FC" filter="url(#fGlow)">
+      <circle class="b-dot" cx="175" cy="76" r="3.4"/>
+      <circle class="b-dot" cx="220" cy="44" r="3.2"/>
+      <circle class="b-dot" cx="980" cy="44" r="3.2"/>
+      <circle class="b-dot" cx="1025" cy="76" r="3.4"/>
+    </g>
+
+    <!-- Center Signature Capsule -->
+    <rect x="334" y="34" width="532" height="82" rx="18" fill="#091022" fill-opacity="0.94" stroke="url(#sigLine)" stroke-opacity="0.6" stroke-width="1.4"/>
+    <text x="600" y="67" text-anchor="middle" fill="#F8FAFC" class="mono" font-size="16" font-weight="800" letter-spacing="3.2">
+      RESEARCH <tspan fill="#A78BFA">→</tspan> ARCHITECT <tspan fill="#22D3EE">→</tspan> SHIP
+    </text>
+    <text x="600" y="92" text-anchor="middle" fill="#94A3B8" class="mono" font-size="9.8" letter-spacing="1.8">
+      VISHNU PHANI GATTU  ·  AI/ML SYSTEMS &amp; FULL-STACK  ·  HYDERABAD, IN
+    </text>
+
+    <!-- Subtle top highlight border -->
+    <rect x="1" y="1" width="1198" height="150" rx="17" fill="none" stroke="url(#sigLine)" stroke-opacity="0.38" stroke-width="1.2"/>
+  </g>
+</svg>
