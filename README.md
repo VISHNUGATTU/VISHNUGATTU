@@ -1,109 +1,70 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,75:1E3A8A,100:2563EB&height=230&section=header&text=Vishnu%20Phani%20Gattu&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=AI/ML%20Systems%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%205%C3%97%20Patent%20Applicant%20%E2%80%A2%20IEEE%20Author&descAlignY=57&descSize=16&animation=fadeIn" alt="Vishnu Phani Gattu Header" />
-
-<br />
-
 <a href="https://vishnuphani.vercel.app" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=880&lines=Clinical+Digital+Twins+%26+Biometric+Computer+Vision;Multi-Agent+Compliance+Kernels+%26+Production+ERPs;5+Indian+Patent+Applications+%E2%80%A2+IEEE+Xplore+%26+Scopus+Author;B.Tech+CSE+(Data+Science)+%40+VNR+VJIET+%E2%80%A2+9.33+CGPA" alt="Typing SVG" />
+  <img width="100%" src="./assets/hero-banner.svg" alt="Vishnu Phani Gattu — AI/ML Systems Engineer, Full-Stack Developer, 5x Patent Applicant, IEEE Author" />
 </a>
 
 <br /><br />
 
-<a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0F172A?style=for-the-badge" alt="About" /></a>
-<a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-0F172A?style=for-the-badge" alt="Experience" /></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/PROJECTS-0F172A?style=for-the-badge" alt="Projects" /></a>
-<a href="#research-and-patents"><img src="https://img.shields.io/badge/PATENTS_%26_IEEE-0F172A?style=for-the-badge" alt="Research and Patents" /></a>
-<a href="#tech-stack"><img src="https://img.shields.io/badge/STACK-0F172A?style=for-the-badge" alt="Tech Stack" /></a>
-<a href="#credentials"><img src="https://img.shields.io/badge/CREDENTIALS-0F172A?style=for-the-badge" alt="Credentials" /></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-0F172A?style=for-the-badge" alt="Connect" /></a>
+<a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0B1120?style=for-the-badge&logoColor=38BDF8" alt="About" /></a>
+<a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Experience" /></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/PROJECTS-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Projects" /></a>
+<a href="#research-and-patents"><img src="https://img.shields.io/badge/PATENTS_%26_IEEE-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Research and Patents" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/STACK-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Tech Stack" /></a>
+<a href="#credentials"><img src="https://img.shields.io/badge/CREDENTIALS-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Credentials" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-0B1120?style=for-the-badge&logoColor=38BDF8" alt="Connect" /></a>
 
 <br /><br />
 
-<a href="https://vishnuphani.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://vishnuphani.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-0EA5E9?style=flat-square&logo=vercel&logoColor=white&labelColor=0B1120" alt="Portfolio" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/PATENTS-5_PUBLISHED-1E3A8A?style=flat-square" alt="5 Patents Published" />
+<a href="https://www.linkedin.com/in/vishnuphani-gattu-0a2881294/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-6366F1?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/IEEE_XPLORE-SCOPUS_INDEXED-0284C7?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore" />
+<a href="mailto:gattuvishnuphani@gmail.com"><img src="https://img.shields.io/badge/EMAIL-10B981?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email" /></a>
 &nbsp;
-<img src="https://img.shields.io/github/followers/VISHNUGATTU?style=flat-square&color=1E3A8A&label=FOLLOWERS" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/followers/VISHNUGATTU?style=flat-square&color=8B5CF6&labelColor=0B1120&label=FOLLOWERS" alt="GitHub Followers" />
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=VISHNUGATTU&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=VISHNUGATTU&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile Views" />
+
+<br /><br />
+
+<img width="100%" src="./assets/metrics-strip.svg" alt="Impact Metrics: 5 Indian Patents, IEEE IC4-2027 Scopus Paper, 9.33 CGPA, 48+ Live ERP Modules, Top 1.1% Smart Interviews" />
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## About Me
 
-<table>
-<tr>
-<td width="56%" valign="top">
-
-### Hi, I'm Vishnu Phani Gattu
-
-I'm a **B.Tech CSE (Data Science)** undergraduate at **VNR VJIET** (**9.33 CGPA**) engineering production systems where **deep learning, mathematical modeling, and full-stack architecture** converge.
-
-My work focuses on taking research-grade ideas all the way to deployed software and intellectual property:
-
-- **Clinical & Scientific AI** — ODE metabolic digital twins, adaptive Kalman filtering, YOLOv8/OCR perception
-- **Biometric Computer Vision** — 512-D ArcFace identity pipelines, FAISS sub-millisecond indexing, rPPG anti-spoofing
-- **Agentic & Compliance Systems** — Multi-agent orchestration, policy-to-rule compilers, deterministic 3-valued logic
-- **Full-Stack Production Engineering** — Multi-role ERPs, FastAPI/Celery async microservices, MERN & React Native platforms
+<div align="center">
+  <img width="100%" src="./assets/about-terminal.svg" alt="Vishnu Phani Gattu — Profile Terminal and Core Engineering Pillars" />
+</div>
 
 <br />
 
-`5× Indian Patent Applications` · `IEEE IC4-2027 Author` · `Oracle OCI Data Science Certified` · `Top 1.1% Smart Interviews`
+> I am a **B.Tech CSE (Data Science)** undergraduate at **VNR VJIET** (**9.33 CGPA**) engineering production systems where **deep learning, mathematical modeling, and full-stack software architecture** converge — taking research-grade ideas all the way to deployed products and published intellectual property.
 
-</td>
-<td width="44%" valign="top">
-
-```python
-class VishnuPhaniGattu:
-    education   = "B.Tech CSE (Data Science), VNR VJIET"
-    cgpa        = 9.33
-    location    = "Hyderabad, India"
-
-    domains = [
-        "AI / ML & Computer Vision",
-        "Clinical Digital Twins",
-        "Multi-Agent Compliance Systems",
-        "Full-Stack & Mobile Engineering",
-    ]
-
-    ip_and_research = {
-        "patents": 5,       # Indian Patent Applications
-        "ieee_paper": 1,    # IEEE Xplore & Scopus (IC4-2027)
-    }
-
-    flagship_systems = [
-        "BioSync AI",
-        "OMNI-CHECK",
-        "VisOra",
-        "St. Ann's School ERP",
-        "Nexus AI",
-    ]
-
-    philosophy = "Research -> Architect -> Ship."
-```
-
-</td>
-</tr>
-</table>
-
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Experience
+
+<div align="center">
+  <a href="https://visora-sahs.vercel.app/" target="_blank">
+    <img width="100%" src="./assets/experience-architecture.svg" alt="St. Ann's High School ERP — Production Microservice Architecture" />
+  </a>
+</div>
+
+<br />
 
 <table>
 <tr>
 <td width="100%" valign="top">
 
 ### Freelance Software Developer — St. Ann's High School, Peddapalli
-**`Jun 2026 – Aug 2026`** &nbsp;·&nbsp; Production Client Deployment &nbsp;·&nbsp; <a href="https://visora-sahs.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/LIVE_PORTAL-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live School Portal" align="absmiddle" /></a>
+**`Jun 2026 – Aug 2026`** &nbsp;·&nbsp; Production Client Deployment &nbsp;·&nbsp; <a href="https://visora-sahs.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/OPEN_LIVE_PORTAL-0EA5E9?style=flat-square&logo=vercel&logoColor=white&labelColor=0B1120" alt="Live School Portal" align="absmiddle" /></a>
 
-- **Enterprise School ERP (48+ Modules, 3 Roles):** Architected and deployed a full-stack ERP for Administrators, Faculty, and Students/Parents managing admissions, examination results, fee collection, batch promotions, and statutory staff payroll (**EPF / ESI / PT**) with dynamic **PDF & Excel** report exports.
-- **Automated Parent Alert Microservice:** Built a dedicated **Python (FastAPI)** microservice dispatching real-time **WhatsApp and email** attendance notifications to parents, backed by secure **HTTP-only cookie JWT authentication**.
+- **Enterprise School ERP (48+ Modules, 3 Roles):** Architected and shipped a multi-role production ERP for Administrators, Faculty, and Students/Parents managing admissions, examination results, fee collection, batch promotions, and statutory staff payroll (**EPF / ESI / PT**) with dynamic **PDF & Excel** exports.
+- **Automated Parent Alert Microservice:** Engineered a dedicated **Python (FastAPI)** microservice dispatching real-time **WhatsApp & email** attendance alerts to parents, secured via **HTTP-only cookie JWT authentication**.
 
 `React.js` `Node.js` `Express.js` `MongoDB` `Python` `FastAPI` `JWT Auth` `PDF/Excel Exports`
 
@@ -111,7 +72,7 @@ class VishnuPhaniGattu:
 </tr>
 </table>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Featured Projects
 
@@ -119,132 +80,138 @@ class VishnuPhaniGattu:
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/VISHNUGATTU/BioSyncAI" target="_blank">
+  <img width="100%" src="./assets/proj-biosync.svg" alt="BioSync AI — Clinical Digital Twin Animated Telemetry" />
+</a>
+
 ### `01` &nbsp; BioSync AI
 **Clinical Digital Twin & Predictive Healthcare Platform** · *Nov 2026*
 
-- Engineered a multi-compartment **UVA-Padova 7-ODE metabolic solver (RK4)** coupled with **Windkessel hemodynamics** and circadian chronobiology to simulate real-time plasma glucose, blood pressure spikes, and CGM telemetry (**TIR, MAGE**).
-- Built **YOLOv8 / OCR perception AI** for multi-item meal decomposition alongside an adaptive **Sage-Husa Extended Kalman Filter (EKF)** for longitudinal insulin sensitivity recalibration.
-- Shipped an enterprise clinical suite (**React Native, Vite, Express**) featuring **SSE live GPS telemetry**, a tamper-evident **SHA-256 specimen custody ledger**, and dual-doctor STAT panic escalation.
+- Multi-compartment **UVA-Padova 7-ODE metabolic solver (RK4)** coupled with **Windkessel hemodynamics** and circadian chronobiology simulating real-time plasma glucose, BP spikes, and CGM telemetry (**TIR, MAGE**).
+- **YOLOv8 / OCR perception AI** for multi-item meal decomposition with an adaptive **Sage-Husa Extended Kalman Filter (EKF)** for longitudinal insulin sensitivity recalibration.
+- Enterprise clinical suite (**React Native, Vite, Express**) featuring **SSE live GPS telemetry**, a tamper-evident **SHA-256 specimen custody ledger**, and dual-doctor STAT escalation.
 
 `FastAPI` `PyTorch` `YOLOv8` `Node.js` `Express` `MongoDB` `React Native` `Docker`
 
 <br />
 
-<a href="https://github.com/VISHNUGATTU/BioSyncAI" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="BioSync AI Code" /></a>
+<a href="https://github.com/VISHNUGATTU/BioSyncAI" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="BioSync AI Code" /></a>
 &nbsp;
-<a href="https://biosyncadmin.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="BioSync AI Live" /></a>
+<a href="https://biosyncadmin.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1120" alt="BioSync AI Live" /></a>
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/VISHNUGATTU/OMNI-CHECK" target="_blank">
+  <img width="100%" src="./assets/proj-omnicheck.svg" alt="OMNI-CHECK — Agentic Compliance and 3-Valued Logic Pipeline" />
+</a>
+
 ### `02` &nbsp; OMNI-CHECK
 **AI-Powered Compliance & HR Assessment Platform** · *Sep 2026*
 
-- Built an enterprise AI platform unifying **document compliance auditing**, policy analysis, candidate competency evaluation, and structured executive reporting.
-- Designed a **policy-to-rule compilation pipeline** translating natural-language policies into validated structured rules evaluated with **deterministic three-valued logic** to separate compliance violations from insufficient evidence.
-- Implemented end-to-end **evidence traceability**, asynchronous **Celery / Redis** execution queues, and browser-based AI technical interviews.
+- Enterprise AI platform unifying **document compliance auditing**, policy analysis, candidate competency evaluation, and structured executive reporting.
+- **Policy-to-rule compilation pipeline** translating natural-language policies into validated structured rules evaluated with **deterministic three-valued logic** separating compliance violations from insufficient evidence.
+- End-to-end **evidence traceability**, asynchronous **Celery / Redis** execution queues, and browser-based AI technical interviews.
 
 `Python` `FastAPI` `Celery` `Redis` `PostgreSQL` `LLMs` `React` `Node.js`
 
 <br />
 
-<a href="https://github.com/VISHNUGATTU/OMNI-CHECK" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-CHECK Code" /></a>
+<a href="https://github.com/VISHNUGATTU/OMNI-CHECK" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-CHECK Code" /></a>
 &nbsp;
-<a href="https://omnicheckai.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="OMNI-CHECK Live" /></a>
+<a href="https://omnicheckai.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-D97706?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1120" alt="OMNI-CHECK Live" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/VISHNUGATTU/VisOra_FullWorking" target="_blank">
+  <img width="100%" src="./assets/proj-visora.svg" alt="VisOra — Biometric Neural Identity and rPPG Scanner" />
+</a>
+
 ### `03` &nbsp; VisOra
 **Biometric Neural Identity & Multi-Sensor Attendance Platform** · *Jan 2026*
 
-- Engineered an automated biometric identification pipeline using **RetinaFace landmark alignment** and **ArcFace deep CNN**, projecting faces into a **512-D L2-normalized embedding space** with vectorized cosine similarity (`τ ≥ 0.65`) for sub-second crowd inference.
-- Built a dual-layer anti-spoofing subsystem combining **rPPG capillary pulse extraction** (FFT/BVP spectral density, `SNR > 2.0 dB`) with **multi-sensor telemetry fusion** (Thermal IR, PIR) to defeat 2D/3D presentation attacks.
-- Designed continuous multi-target tracking and retrieval via **Kalman Filter (SORT)** and **FAISS** for sub-millisecond search across **6,000+ identities**.
+- Automated biometric pipeline using **RetinaFace landmark alignment** and **ArcFace deep CNN**, projecting faces into a **512-D L2-normalized embedding space** with vectorized cosine similarity (`τ ≥ 0.65`) for sub-second crowd inference.
+- Dual-layer anti-spoofing combining **rPPG capillary pulse extraction** (FFT/BVP spectral density, `SNR > 2.0 dB`) with **multi-sensor telemetry fusion** (Thermal IR, PIR) to defeat 2D/3D presentation attacks.
+- Continuous multi-target tracking and retrieval via **Kalman Filter (SORT)** and **FAISS** for sub-millisecond search across **6,000+ identities**.
 
 `Python` `InsightFace` `OpenCV` `FAISS` `PyTorch` `SciPy` `FastAPI` `React.js`
 
 <br />
 
-<a href="https://github.com/VISHNUGATTU/VisOra_FullWorking" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="VisOra Code" /></a>
+<a href="https://github.com/VISHNUGATTU/VisOra_FullWorking" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="VisOra Code" /></a>
 &nbsp;
-<a href="https://visora1.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="VisOra Live" /></a>
+<a href="https://visora1.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1120" alt="VisOra Live" /></a>
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/VISHNUGATTU/nexus-ai" target="_blank">
+  <img width="100%" src="./assets/proj-nexus.svg" alt="Nexus AI — Local OS Automation and Zero-Cloud Privacy Enclave" />
+</a>
+
 ### `04` &nbsp; Nexus AI
 **Local OS-Level AI Automation & Execution Engine**
 
-- Engineered a privacy-first local AI execution engine that converts natural-language **voice and text commands** into automated OS-level workflows on Windows.
-- Designed for **zero cloud data leakage**, orchestrating local LLM inference, system subprocess automation, background task scheduling, and real-time command feedback.
-- Modular full-stack architecture combining a **React / Vite** control interface, **Node.js** bridge, Python AI engine, and containerized local services.
+- Privacy-first local AI execution engine converting natural-language **voice and text commands** into automated OS-level workflows on Windows.
+- Architected for **zero cloud data leakage**, orchestrating local LLM inference, system subprocess automation, background task scheduling, and real-time execution feedback.
+- Modular full-stack architecture uniting a **React / Vite** control interface, **Node.js** bridge, Python AI engine, and containerized local services.
 
 `React` `Vite` `Node.js` `Python` `LLMs` `OS Automation` `Docker`
 
 <br />
 
-<a href="https://github.com/VISHNUGATTU/nexus-ai" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Nexus AI Code" /></a>
+<a href="https://github.com/VISHNUGATTU/nexus-ai" target="_blank"><img src="https://img.shields.io/badge/SOURCE_CODE-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="Nexus AI Code" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/DEPLOYMENT-LOCAL_OS_ENGINE-1E3A8A?style=for-the-badge" alt="Local OS Engine" />
+<img src="https://img.shields.io/badge/LOCAL_OS_ENGINE-059669?style=for-the-badge&labelColor=0B1120" alt="Local OS Engine" />
 
 </td>
 </tr>
 </table>
 
 <div align="center">
+  <br />
   <a href="https://github.com/VISHNUGATTU?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/BROWSE_ALL_PUBLIC_REPOSITORIES-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
+    <img src="https://img.shields.io/badge/BROWSE_ALL_PUBLIC_REPOSITORIES-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="All Repositories" />
   </a>
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Research and Patents
 
-> **1 IEEE Xplore & Scopus-Indexed Research Paper** &nbsp;·&nbsp; **5 Published Indian Patent Applications** (3× Inventor, 2× Co-inventor)
+<div align="center">
+  <img width="100%" src="./assets/patents-research-banner.svg" alt="Innovation Timeline: 5 Published Indian Patent Applications and 1 IEEE IC4-2027 Scopus Paper" />
+</div>
+
+<br />
 
 | Type | Title & Technical Scope | Role | Identifier / Venue | Published | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **IEEE Paper** | **OMNI-CHECK:** Orchestrated Multi-agent Network for Intelligence, Compliance, HR Evaluation, and Control Kernel | Author | **Paper ID 1131** · 3rd IEEE **IC4-2027** (IEEE Xplore & Scopus) | 2027 | [Repo](https://github.com/VISHNUGATTU/OMNI-CHECK) · [App](https://omnicheckai.vercel.app) |
-| **Patent** | **OMNI-CHECK:** Orchestrated Multi-agent Network for Intelligence, Compliance, HR Evaluation, and Control Kernel | Inventor | Indian Patent App. **`202641016876`** | 21 Jan 2027 | [Repo](https://github.com/VISHNUGATTU/OMNI-CHECK) |
-| **Patent** | **Cyber-Physical Culinary Workstation & Health-Guarded Food Commerce System** for Personalized Dietary Disaggregation and Pharmacovigilance | Inventor | Indian Patent App. **`202641459187`** | 29 Dec 2026 | [Repo](https://github.com/VISHNUGATTU/BioSyncAI) |
-| **Patent** | **BIO-SYNC:** Biometric In-silico Organism — Simulation, Yield-curve Neutralization, and Cadence-controller | Inventor | Indian Patent App. **`202641036816`** | 25 Dec 2026 | [App](https://biosyncadmin.vercel.app) |
+| **Patent** | **OMNI-CHECK:** Orchestrated Multi-agent Network for Intelligence, Compliance, HR Evaluation, and Control Kernel | **Inventor** | Indian Patent App. **`202641016876`** | 21 Jan 2027 | [Repo](https://github.com/VISHNUGATTU/OMNI-CHECK) |
+| **Patent** | **Cyber-Physical Culinary Workstation & Health-Guarded Food Commerce System** for Personalized Dietary Disaggregation and Pharmacovigilance | **Inventor** | Indian Patent App. **`202641459187`** | 29 Dec 2026 | [Repo](https://github.com/VISHNUGATTU/BioSyncAI) |
+| **Patent** | **BIO-SYNC:** Biometric In-silico Organism — Simulation, Yield-curve Neutralization, and Cadence-controller | **Inventor** | Indian Patent App. **`202641036816`** | 25 Dec 2026 | [App](https://biosyncadmin.vercel.app) |
 | **Patent** | **VisOra:** An AI-Based Automated Smart Attendance Recognition and Synchronization System | Co-inventor | Indian Patent App. **`202641036876`** | 10 Apr 2026 | [Repo](https://github.com/VISHNUGATTU/VisOra_FullWorking) · [Post](https://www.linkedin.com/posts/vishnu-phani-gattu-0a2881294_patentpublished-computervision-deeplearning-activity-7450575990059089920-4ihD) |
 | **Patent** | **DripSense:** An IoT-based System for Detecting and Alerting Hidden Water Leakages | Co-inventor | Indian Patent App. **`202541102840`** | 28 Nov 2025 | [Post](https://www.linkedin.com/posts/vishnu-phani-gattu-0a2881294_patentpublication-iot-innovation-activity-7420812118347800576-aCdN) |
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Tech Stack
 
 <div align="center">
 
-#### Core Languages, Frameworks & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=python,js,c,html,css,react,vite,tailwind,nodejs,express,fastapi,mongodb,postgres,mysql,redis,pytorch,tensorflow,opencv,sklearn,docker,git,github,postman,vscode,pycharm&perline=13" alt="Core Tech Stack Icons" />
+<img width="100%" src="./assets/tech-constellation.svg" alt="Full-Stack AI Engineering Matrix: AI/ML & Computer Vision, Backend & Distributed Systems, Frontend & Mobile, Cloud/DevOps & BI" />
 
 <br /><br />
 
-#### Specialized AI / CV, Distributed Systems & BI Stack
-
-<img src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=yolo&logoColor=60A5FA" alt="YOLOv8" />
-<img src="https://img.shields.io/badge/InsightFace-0F172A?style=for-the-badge" alt="InsightFace" />
-<img src="https://img.shields.io/badge/FAISS-0F172A?style=for-the-badge" alt="FAISS" />
-<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=60A5FA" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=60A5FA" alt="Pandas" />
-<img src="https://img.shields.io/badge/SciPy-0F172A?style=for-the-badge&logo=scipy&logoColor=60A5FA" alt="SciPy" />
-<br />
-<img src="https://img.shields.io/badge/Celery-0F172A?style=for-the-badge&logo=celery&logoColor=60A5FA" alt="Celery" />
-<img src="https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=60A5FA" alt="React Native" />
-<img src="https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge" alt="Tableau" />
-<img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge" alt="Power BI" />
-<img src="https://img.shields.io/badge/Google_Antigravity-0F172A?style=for-the-badge&logo=google&logoColor=60A5FA" alt="Google Antigravity" />
+<img src="https://skillicons.dev/icons?i=python,js,c,html,css,react,vite,tailwind,nodejs,express,fastapi,mongodb,postgres,mysql,redis,pytorch,tensorflow,opencv,sklearn,docker,git,github,postman,vscode,pycharm&perline=13" alt="Core Tech Stack Icons" />
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Credentials
 
@@ -281,17 +248,17 @@ class VishnuPhaniGattu:
 
 ### Competitive Programming
 
-<a href="https://leetcode.com/u/VishnuSharma19/" target="_blank"><img src="https://img.shields.io/badge/LEETCODE-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/VishnuSharma19/" target="_blank"><img src="https://img.shields.io/badge/LEETCODE-0B1120?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 &nbsp;
-<a href="https://www.codechef.com/users/gattuvishnu" target="_blank"><img src="https://img.shields.io/badge/CODECHEF-0F172A?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://www.codechef.com/users/gattuvishnu" target="_blank"><img src="https://img.shields.io/badge/CODECHEF-0B1120?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 &nbsp;
-<a href="https://codeforces.com/profile/VishnuPhani1905" target="_blank"><img src="https://img.shields.io/badge/CODEFORCES-0F172A?style=for-the-badge&logo=codeforces&logoColor=60A5FA" alt="Codeforces" /></a>
+<a href="https://codeforces.com/profile/VishnuPhani1905" target="_blank"><img src="https://img.shields.io/badge/CODEFORCES-0B1120?style=for-the-badge&logo=codeforces&logoColor=38BDF8" alt="Codeforces" /></a>
 
 </td>
 </tr>
 </table>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## GitHub Activity
 
@@ -305,19 +272,19 @@ class VishnuPhaniGattu:
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/section-divider.svg" alt="" /></p>
 
 ## Connect
 
 <div align="center">
 
-<a href="https://vishnuphani.vercel.app" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617" alt="Portfolio" /></a>
+<a href="https://vishnuphani.vercel.app" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1120" alt="Portfolio" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/vishnuphani-gattu-0a2881294/" target="_blank"><img src="https://img.shields.io/badge/in-LINKEDIN-1E3A8A?style=for-the-badge&labelColor=020617" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/vishnuphani-gattu-0a2881294/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
 &nbsp;
-<a href="mailto:gattuvishnuphani@gmail.com"><img src="https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" alt="Email" /></a>
+<a href="mailto:gattuvishnuphani@gmail.com"><img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email" /></a>
 &nbsp;
-<a href="https://github.com/VISHNUGATTU" target="_blank"><img src="https://img.shields.io/badge/GITHUB-1E3A8A?style=for-the-badge&logo=github&logoColor=white&labelColor=020617" alt="GitHub" /></a>
+<a href="https://github.com/VISHNUGATTU" target="_blank"><img src="https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="GitHub" /></a>
 
 <br /><br />
 
@@ -325,8 +292,8 @@ class VishnuPhaniGattu:
 
 `AI Systems` · `Computer Vision` · `Multi-Agent LLMs` · `Full-Stack Engineering` · `Applied Research`
 
-<br />
+<br /><br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:020617&height=120&section=footer" alt="Footer Wave" />
+<img width="100%" src="./assets/footer-wave.svg" alt="Research -> Architect -> Ship — Vishnu Phani Gattu" />
 
 </div>

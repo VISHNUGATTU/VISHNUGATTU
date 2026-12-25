@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-labelledby="bioTitle bioDesc">
+  <title id="bioTitle">BioSync AI — Clinical Digital Twin and Predictive Healthcare</title>
+  <desc id="bioDesc">Animated medical HUD showing real-time UVA-Padova 7-ODE glucose and ECG waveforms, adaptive EKF recalibration, and SHA-256 custody ledger blocks.</desc>
+
+  <defs>
+    <linearGradient id="bgBio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090B1C"/>
+      <stop offset="55%" stop-color="#11122A"/>
+      <stop offset="100%" stop-color="#0A1727"/>
+    </linearGradient>
+
+    <linearGradient id="glucFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="medGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#A78BFA" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+
+    <filter id="bioGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="bioClip"><rect width="600" height="200" rx="15"/></clipPath>
+
+    <path id="ecgPath" d="M26 118 H78 L88 100 L96 134 L106 84 L115 118 H172 L182 103 L190 130 L199 88 L208 118 H266 L276 101 L284 132 L293 86 L302 118 H346"/>
+    <path id="glucCurve" d="M26 146 C72 142 104 114 146 116 C188 118 214 142 260 132 C294 125 318 116 346 122"/>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      .ecg-trace { stroke-dasharray: 420; stroke-dashoffset: 420; animation: ecgSweep 3.4s linear infinite; }
+      .blk1 { animation: blkGlow 3.6s ease-in-out 0s infinite; }
+      .blk2 { animation: blkGlow 3.6s ease-in-out 1.2s infinite; }
+      .blk3 { animation: blkGlow 3.6s ease-in-out 2.4s infinite; }
+      .ode-spin { transform-origin: 416px 90px; animation: oSpin 14s linear infinite; }
+
+      @keyframes ecgSweep { 0% { stroke-dashoffset: 420; } 75% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -420; } }
+      @keyframes blkGlow { 0%, 60%, 100% { opacity: 0.45; } 25% { opacity: 1; } }
+      @keyframes oSpin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bioClip)">
+    <rect width="600" height="200" fill="url(#bgBio)"/>
+    <rect width="600" height="200" fill="url(#medGrid)"/>
+    <ellipse cx="480" cy="40" rx="180" ry="120" fill="#7C3AED" opacity="0.16"/>
+
+    <!-- Top Header Strip -->
+    <rect width="600" height="42" fill="#0D1226" fill-opacity="0.9"/>
+    <line x1="0" y1="42" x2="600" y2="42" stroke="#A78BFA" stroke-opacity="0.28"/>
+    <rect x="16" y="11" width="32" height="20" rx="6" fill="#7C3AED" fill-opacity="0.25" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="32" y="24.5" text-anchor="middle" fill="#DDD6FE" class="mono" font-size="10.5" font-weight="700">01</text>
+    <text x="58" y="25.5" fill="#F8FAFC" class="sans" font-size="14.5" font-weight="800" letter-spacing="0.4">BIOSYNC AI</text>
+    <text x="156" y="25" fill="#94A3B8" class="mono" font-size="10">CLINICAL DIGITAL TWIN</text>
+    <rect x="478" y="11" width="106" height="20" rx="6" fill="#1E1B4B" stroke="#A78BFA" stroke-opacity="0.5"/>
+    <text x="531" y="24.5" text-anchor="middle" fill="#C4B5FD" class="mono" font-size="9" font-weight="700">7-ODE · RK4</text>
+
+    <!-- Left Clinical Waveform Monitor -->
+    <rect x="16" y="54" width="340" height="130" rx="12" fill="#070B18" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.32"/>
+    <text x="28" y="72" fill="#A78BFA" class="mono" font-size="9" font-weight="700" letter-spacing="1">LIVE CGM &amp; WINDKESSEL TELEMETRY</text>
+    <text x="344" y="72" text-anchor="end" fill="#34D399" class="mono" font-size="9" font-weight="700">TIR 92% · EKF</text>
+
+    <!-- Glucose area curve -->
+    <path d="M26 146 C72 142 104 114 146 116 C188 118 214 142 260 132 C294 125 318 116 346 122 L346 170 L26 170 Z" fill="url(#glucFill)"/>
+    <use href="#glucCurve" fill="none" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+    <!-- ECG baseline & glowing animated sweep -->
+    <use href="#ecgPath" fill="none" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.6" stroke-linejoin="round"/>
+    <use href="#ecgPath" class="ecg-trace" fill="none" stroke="#E9D5FF" stroke-width="2" stroke-linejoin="round" filter="url(#bioGlow)"/>
+
+    <!-- Moving telemetry probe along glucose curve -->
+    <circle r="3.6" fill="#38BDF8" filter="url(#bioGlow)">
+      <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#glucCurve"/></animateMotion>
+    </circle>
+
+    <text x="28" y="175" fill="#64748B" class="mono" font-size="8.5">UVA-PADOVA METABOLIC SOLVER · SAGE-HUSA KALMAN FILTER</text>
+
+    <!-- Right Diagnostics: ODE Core + SHA-256 Ledger -->
+    <g>
+      <!-- ODE Solver Wheel -->
+      <rect x="370" y="54" width="214" height="72" rx="12" fill="#0D1428" stroke="#38BDF8" stroke-opacity="0.34"/>
+      <g class="ode-spin" fill="none" stroke="#67E8F9" stroke-width="1.3">
+        <circle cx="416" cy="90" r="22" stroke-dasharray="14 6"/>
+        <circle cx="416" cy="90" r="13" stroke="#A78BFA" stroke-dasharray="5 5"/>
+      </g>
+      <circle cx="416" cy="90" r="4.5" fill="#67E8F9" filter="url(#bioGlow)"/>
+      <text x="452" y="81" fill="#F8FAFC" class="mono" font-size="10.5" font-weight="700">YOLOv8 + OCR</text>
+      <text x="452" y="97" fill="#94A3B8" class="mono" font-size="8.8">Meal Decomposition</text>
+      <text x="452" y="112" fill="#67E8F9" class="mono" font-size="8.8">SSE GPS · STAT Alert</text>
+
+      <!-- SHA-256 Tamper-Evident Custody Chain -->
+      <rect x="370" y="136" width="214" height="48" rx="11" fill="#0D1428" stroke="#34D399" stroke-opacity="0.36"/>
+      <text x="382" y="152" fill="#6EE7B7" class="mono" font-size="8.5" font-weight="700" letter-spacing="0.8">SHA-256 CUSTODY LEDGER</text>
+      <line x1="432" y1="168" x2="452" y2="168" stroke="#34D399" stroke-width="1.4"/>
+      <line x1="502" y1="168" x2="522" y2="168" stroke="#34D399" stroke-width="1.4"/>
+      <g class="mono" font-size="8" font-weight="700" text-anchor="middle">
+        <g class="blk1"><rect x="382" y="159" width="50" height="18" rx="5" fill="#064E3B" stroke="#34D399"/><text x="407" y="171" fill="#A7F3D0">#8F2A</text></g>
+        <g class="blk2"><rect x="452" y="159" width="50" height="18" rx="5" fill="#064E3B" stroke="#34D399"/><text x="477" y="171" fill="#A7F3D0">#C41E</text></g>
+        <g class="blk3"><rect x="522" y="159" width="50" height="18" rx="5" fill="#064E3B" stroke="#34D399"/><text x="547" y="171" fill="#A7F3D0">#9B07</text></g>
+      </g>
+    </g>
+
+    <rect x="0.8" y="0.8" width="598.4" height="198.4" rx="14.5" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.3"/>
+  </g>
+</svg>
